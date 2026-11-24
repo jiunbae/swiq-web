@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -348,7 +365,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">Community · 공유 세트</span>
@@ -363,7 +380,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p class="note">If Swiq is installed, this link opens the shared set directly.</p>
       <div class="tf-line">
         <span>아직 앱이 없다면</span>
-        <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/id6790717022">App Store에서 받기</a>
+        <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-shared">App Store에서 받기</a>
       </div>
     </div>
   </div>

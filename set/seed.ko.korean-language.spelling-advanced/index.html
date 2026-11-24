@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>맞춤법 심화 퀴즈 | Swiq</title>
-<meta name="description" content="뜻이 헷갈리는 단어와 심화 맞춤법. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="뜻이 헷갈리는 단어와 심화 맞춤법. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="맞춤법 심화 퀴즈 | Swiq">
-<meta property="og:description" content="뜻이 헷갈리는 단어와 심화 맞춤법. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="뜻이 헷갈리는 단어와 심화 맞춤법. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.korean-language.spelling-advanced/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.korean-language.spelling-advanced.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="맞춤법 심화 퀴즈 | Swiq">
-<meta name="twitter:description" content="뜻이 헷갈리는 단어와 심화 맞춤법. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="뜻이 헷갈리는 단어와 심화 맞춤법. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.korean-language.spelling-advanced.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"맞춤법 심화","description":"뜻이 헷갈리는 단어와 심화 맞춤법. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.korean-language.spelling-advanced/","inLanguage":"ko","about":{"@type":"Thing","name":"국어"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"'드러내다'는 '겉으로 나타내다'라는 뜻의 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '드러내다'는 감정 등을 겉으로 나타낼 때 씁니다. '들어내다'는 물건을 밖으로 옮기는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'결재'와 '결제'는 뜻이 같아 아무 때나 바꿔 써도 된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '결재'는 승인, '결제'는 대금 지불로 뜻이 다릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'봬요'는 '뵈어요'의 준말로 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '뵈어요'가 줄면 '봬요'가 됩니다. '뵈요'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'낫다'와 '낳다'는 같은 뜻의 단어다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '낫다'는 병이 회복되거나 더 좋다는 뜻, '낳다'는 아이를 출산한다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'삼가다'는 '조심하다'라는 뜻의 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '삼가다'가 표준이며 '삼가해 주세요'가 아니라 '삼가 주세요'가 맞습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'몇일'은 '며칠'의 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '며칠'입니다. '몇일'은 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'편지를 부치다'의 '부치다'는 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 편지를 보낼 때는 '부치다', 풀로 붙일 때는 '붙이다'를 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'이따가'와 '있다가'는 언제나 같은 표기로 통일해 쓴다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '이따가'는 조금 뒤에, '있다가'는 어떤 상태로 있다가라는 뜻으로 구분합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'왠지'는 '왜인지'의 뜻으로 쓰는 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '왠지'는 '왜인지'가 줄어든 말로 올바른 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'띠어쓰기'는 '띄어쓰기'의 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '띄어쓰기'입니다. '띠어쓰기'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'지그시'는 '슬며시 힘을 주는 모양'이라는 뜻의 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '지그시'는 살며시 힘을 주는 모양, '지긋이'는 나이가 꽤 든 모양입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'설레임'은 '설렘'의 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '설레다'의 명사형은 '설렘'입니다. '설레임'은 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'정답을 맞히다'의 '맞히다'는 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 문제의 답을 옳게 대는 것은 '맞히다'입니다. '맞추다'는 둘을 나란히 놓고 비교할 때 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고무줄을 당겨 길게 할 때는 '늘리다'가 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 길이를 본디보다 길게 할 때는 '늘이다'를 씁니다. '늘리다'는 수나 양을 많게 할 때 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'사업을 벌이다'의 '벌이다'는 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 일을 시작하거나 펼칠 때는 '벌이다'가 맞습니다. '벌리다'는 사이를 넓힐 때 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"부모께 걱정을 끼칠 때 '속을 썩히다'가 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 걱정을 끼치는 것은 '속을 썩이다'입니다. '썩히다'는 물건을 부패시키거나 재능을 묵힐 때 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"초조해할 때 쓰는 '마음을 졸이다'는 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 초조해하는 것은 '마음을 졸이다'가 맞습니다. '조리다'는 생선조림처럼 국물을 바짝 끓일 때 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'약속은 반듯이 지켜야 한다'가 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '틀림없이 꼭'의 뜻은 '반드시'입니다. '반듯이'는 '비뚤어지지 않고 바르게'라는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'나라를 위해 목숨을 바치다'의 '바치다'는 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 정성이나 목숨을 드릴 때는 '바치다'가 맞습니다. '받치다'는 물건 밑을 괼 때 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"지난 일을 회상할 때는 '얼마나 춥든지'처럼 '-든지'를 쓴다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 지난 일의 회상에는 '-던지'를 써서 '얼마나 춥던지'가 맞습니다. '-든지'는 선택을 나타냅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"자격이나 지위를 나타낼 때는 '학생으로서'처럼 '로서'를 쓴다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 자격·지위에는 '로서', 수단·도구에는 '로써'를 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"직접 겪은 일을 회상해 말할 때는 '경치가 참 좋대'처럼 '-대'를 쓴다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 직접 경험한 일의 회상에는 '-데'를 써서 '참 좋데'가 맞습니다. '-대'는 남에게 들은 말을 전할 때 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'넉넉하지 않다'의 준말은 '넉넉지 않다'로 적는다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 안울림소리 받침 뒤에서는 '하'가 통째로 줄어 '넉넉지', '생각건대'처럼 적습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'내노라하다'는 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '내로라하다'입니다. '나이로라'가 줄어든 말로 '내노라'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"기쁨과 노여움 등을 아우르는 말은 '희로애락'이 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '희로애락(喜怒哀樂)'이 맞습니다. 발음을 부드럽게 하는 활음조 현상으로 '노'가 '로'로 적힙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"어찌할 수 없는 절박한 처지를 뜻하는 말은 '절대절명'이 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '절체절명(絕體絕命)'입니다. 몸도 목숨도 다했다는 뜻으로 '절대절명'은 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"귀 앞쪽에 난 수염을 뜻하는 '구레나룻'은 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '구레나룻'이 표준어이며 '구렛나루'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'어줍잖다'는 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '어쭙잖다'입니다. '어줍잖다'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'얽히고설키다'는 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '얽히고설키다'가 표준어입니다. '얽히고섥히다', '얼키고설키다'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'두말할 것 없이 당연히'를 뜻하는 말은 '으례'가 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '으레'입니다. 모음이 단순화한 형태를 표준으로 삼아 '으례'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"꽤 넓다는 뜻의 '널따랗다'는 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 겹받침의 끝소리가 드러나지 않으면 소리대로 적어 '널따랗다'가 맞습니다. '넓다랗다'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"뒤에서 일을 보살펴 주는 일을 뜻하는 '뒤치닥거리'는 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '뒤치다꺼리'입니다. '뒤치닥거리'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'눈살을 찌푸리다'의 '눈살'은 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 두 눈썹 사이의 주름은 '눈살'로 적습니다. 발음은 [눈쌀]이지만 '눈쌀'은 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'날마다 계속하여'를 뜻할 때 '허구헌 날'이 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '허구한 날'입니다. '허구하다(許久--)'의 활용형이라 '허구헌'은 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'얼마큼'은 '얼마만큼'의 준말로 바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '얼마큼'은 '얼마만큼'이 줄어든 표준어입니다. '얼만큼'은 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"흐리던 하늘이 맑아질 때 '날씨가 개이다'가 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '개다'입니다. '날씨가 개다', '갠 하늘'이 맞고 '개이다'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다음 중 사이시옷이 바르게 쓰인 것은? (1) 개수가 (2) 촛점 (3) 나뭇잎 (4) 나무잎","acceptedAnswer":{"@type":"Answer","text":"3. 나뭇잎 — 해설: '나뭇잎'이 맞고 '초점'은 사이시옷을 쓰지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'희한하다'와 '희안하다' 중 바른 표기는? (1) 희안하다 (2) 희환하다 (3) 희얀하다 (4) 희한하다","acceptedAnswer":{"@type":"Answer","text":"4. 희한하다 — 해설: '희한(稀罕)하다'가 바릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'가늠·가름·갈음' 중 어느 것이 바른 표기일까요? (1) 가늠하다 (2) 가름하다 (3) 갈음하다 (4) 모두 뜻이 달라 상황에 따라 다르다","acceptedAnswer":{"@type":"Answer","text":"4. 모두 뜻이 달라 상황에 따라 다르다 — 해설: 가늠(짐작)·가름(나눔)·갈음(대체)은 모두 다른 말입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'담그다'와 '담구다' 중 바른 기본형은? (1) 담가다 (2) 담그다 (3) 담구다 (4) 담기다","acceptedAnswer":{"@type":"Answer","text":"2. 담그다 — 해설: 기본형은 '담그다'이며 '담가'로 활용합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'부딪치다'와 '부딪히다' 중 바른 표기는? (1) 둘 다 쓸 수 있다 (2) 부딪기다 (3) 부딪치다 (4) 부딪히다","acceptedAnswer":{"@type":"Answer","text":"1. 둘 다 쓸 수 있다 — 해설: 능동은 '부딪치다', 피동은 '부딪히다'로 상황에 따라 다릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'짜깁기'와 '짜집기' 중 바른 표기는? (1) 짜집기 (2) 짜깁이 (3) 짜집이 (4) 짜깁기","acceptedAnswer":{"@type":"Answer","text":"4. 짜깁기 — 해설: '짜깁기'가 바른 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'있다가'와 '이따가' 중 시간이 지난 뒤를 뜻하는 것은?","acceptedAnswer":{"@type":"Answer","text":"이따가 — 해설: '있다가'는 어떤 곳에 머무르다가라는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'붙이다'와 '부치다' 중 편지를 보낼 때 쓰는 말은?","acceptedAnswer":{"@type":"Answer","text":"부치다 — 해설: '붙이다'는 붙게 하는 것입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'느리다'와 '늘이다' 중 길이를 길게 하는 것은?","acceptedAnswer":{"@type":"Answer","text":"늘이다 — 해설: '느리다'는 속도가 더딘 것입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'지그시'와 '지긋이' 중 나이가 많다는 뜻은?","acceptedAnswer":{"@type":"Answer","text":"지긋이 — 해설: '지그시'는 슬며시 힘을 주는 모양입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'맞추다'와 '맞히다' 중 정답을 알아낸다는 뜻은?","acceptedAnswer":{"@type":"Answer","text":"맞히다 — 해설: '맞추다'는 서로 대어 보는 것입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'-든지'와 '-던지' 중 선택을 나타내는 것은?","acceptedAnswer":{"@type":"Answer","text":"든지 / -든지 — 해설: '-던지'는 과거의 일을 회상할 때 씁니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">국어</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.korean-language.spelling-advanced">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.korean-language.spelling-advanced">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.korean-language.spelling-advanced">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.korean-language.spelling-advanced.swiq" download="seed.ko.korean-language.spelling-advanced.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.korean-language.spelling-advanced.json" download="seed.ko.korean-language.spelling-advanced.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;드러내다&#x27;는 &#x27;겉으로 나타내다&#x27;라는 뜻의 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;드러내다&#x27;는 감정 등을 겉으로 나타낼 때 씁니다. &#x27;들어내다&#x27;는 물건을 밖으로 옮기는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;결재&#x27;와 &#x27;결제&#x27;는 뜻이 같아 아무 때나 바꿔 써도 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;결재&#x27;는 승인, &#x27;결제&#x27;는 대금 지불로 뜻이 다릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;봬요&#x27;는 &#x27;뵈어요&#x27;의 준말로 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;뵈어요&#x27;가 줄면 &#x27;봬요&#x27;가 됩니다. &#x27;뵈요&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;낫다&#x27;와 &#x27;낳다&#x27;는 같은 뜻의 단어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;낫다&#x27;는 병이 회복되거나 더 좋다는 뜻, &#x27;낳다&#x27;는 아이를 출산한다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;삼가다&#x27;는 &#x27;조심하다&#x27;라는 뜻의 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;삼가다&#x27;가 표준이며 &#x27;삼가해 주세요&#x27;가 아니라 &#x27;삼가 주세요&#x27;가 맞습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;몇일&#x27;은 &#x27;며칠&#x27;의 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;며칠&#x27;입니다. &#x27;몇일&#x27;은 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;편지를 부치다&#x27;의 &#x27;부치다&#x27;는 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 편지를 보낼 때는 &#x27;부치다&#x27;, 풀로 붙일 때는 &#x27;붙이다&#x27;를 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;이따가&#x27;와 &#x27;있다가&#x27;는 언제나 같은 표기로 통일해 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;이따가&#x27;는 조금 뒤에, &#x27;있다가&#x27;는 어떤 상태로 있다가라는 뜻으로 구분합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;왠지&#x27;는 &#x27;왜인지&#x27;의 뜻으로 쓰는 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;왠지&#x27;는 &#x27;왜인지&#x27;가 줄어든 말로 올바른 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;띠어쓰기&#x27;는 &#x27;띄어쓰기&#x27;의 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;띄어쓰기&#x27;입니다. &#x27;띠어쓰기&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;지그시&#x27;는 &#x27;슬며시 힘을 주는 모양&#x27;이라는 뜻의 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;지그시&#x27;는 살며시 힘을 주는 모양, &#x27;지긋이&#x27;는 나이가 꽤 든 모양입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;설레임&#x27;은 &#x27;설렘&#x27;의 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;설레다&#x27;의 명사형은 &#x27;설렘&#x27;입니다. &#x27;설레임&#x27;은 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;정답을 맞히다&#x27;의 &#x27;맞히다&#x27;는 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 문제의 답을 옳게 대는 것은 &#x27;맞히다&#x27;입니다. &#x27;맞추다&#x27;는 둘을 나란히 놓고 비교할 때 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고무줄을 당겨 길게 할 때는 &#x27;늘리다&#x27;가 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 길이를 본디보다 길게 할 때는 &#x27;늘이다&#x27;를 씁니다. &#x27;늘리다&#x27;는 수나 양을 많게 할 때 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;사업을 벌이다&#x27;의 &#x27;벌이다&#x27;는 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 일을 시작하거나 펼칠 때는 &#x27;벌이다&#x27;가 맞습니다. &#x27;벌리다&#x27;는 사이를 넓힐 때 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 부모께 걱정을 끼칠 때 &#x27;속을 썩히다&#x27;가 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 걱정을 끼치는 것은 &#x27;속을 썩이다&#x27;입니다. &#x27;썩히다&#x27;는 물건을 부패시키거나 재능을 묵힐 때 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 초조해할 때 쓰는 &#x27;마음을 졸이다&#x27;는 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 초조해하는 것은 &#x27;마음을 졸이다&#x27;가 맞습니다. &#x27;조리다&#x27;는 생선조림처럼 국물을 바짝 끓일 때 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;약속은 반듯이 지켜야 한다&#x27;가 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;틀림없이 꼭&#x27;의 뜻은 &#x27;반드시&#x27;입니다. &#x27;반듯이&#x27;는 &#x27;비뚤어지지 않고 바르게&#x27;라는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;나라를 위해 목숨을 바치다&#x27;의 &#x27;바치다&#x27;는 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 정성이나 목숨을 드릴 때는 &#x27;바치다&#x27;가 맞습니다. &#x27;받치다&#x27;는 물건 밑을 괼 때 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 지난 일을 회상할 때는 &#x27;얼마나 춥든지&#x27;처럼 &#x27;-든지&#x27;를 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 지난 일의 회상에는 &#x27;-던지&#x27;를 써서 &#x27;얼마나 춥던지&#x27;가 맞습니다. &#x27;-든지&#x27;는 선택을 나타냅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 자격이나 지위를 나타낼 때는 &#x27;학생으로서&#x27;처럼 &#x27;로서&#x27;를 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 자격·지위에는 &#x27;로서&#x27;, 수단·도구에는 &#x27;로써&#x27;를 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 직접 겪은 일을 회상해 말할 때는 &#x27;경치가 참 좋대&#x27;처럼 &#x27;-대&#x27;를 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 직접 경험한 일의 회상에는 &#x27;-데&#x27;를 써서 &#x27;참 좋데&#x27;가 맞습니다. &#x27;-대&#x27;는 남에게 들은 말을 전할 때 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;넉넉하지 않다&#x27;의 준말은 &#x27;넉넉지 않다&#x27;로 적는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 안울림소리 받침 뒤에서는 &#x27;하&#x27;가 통째로 줄어 &#x27;넉넉지&#x27;, &#x27;생각건대&#x27;처럼 적습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;내노라하다&#x27;는 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;내로라하다&#x27;입니다. &#x27;나이로라&#x27;가 줄어든 말로 &#x27;내노라&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 기쁨과 노여움 등을 아우르는 말은 &#x27;희로애락&#x27;이 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;희로애락(喜怒哀樂)&#x27;이 맞습니다. 발음을 부드럽게 하는 활음조 현상으로 &#x27;노&#x27;가 &#x27;로&#x27;로 적힙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 어찌할 수 없는 절박한 처지를 뜻하는 말은 &#x27;절대절명&#x27;이 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;절체절명(絕體絕命)&#x27;입니다. 몸도 목숨도 다했다는 뜻으로 &#x27;절대절명&#x27;은 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 귀 앞쪽에 난 수염을 뜻하는 &#x27;구레나룻&#x27;은 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;구레나룻&#x27;이 표준어이며 &#x27;구렛나루&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;어줍잖다&#x27;는 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;어쭙잖다&#x27;입니다. &#x27;어줍잖다&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;얽히고설키다&#x27;는 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;얽히고설키다&#x27;가 표준어입니다. &#x27;얽히고섥히다&#x27;, &#x27;얼키고설키다&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;두말할 것 없이 당연히&#x27;를 뜻하는 말은 &#x27;으례&#x27;가 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;으레&#x27;입니다. 모음이 단순화한 형태를 표준으로 삼아 &#x27;으례&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 꽤 넓다는 뜻의 &#x27;널따랗다&#x27;는 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 겹받침의 끝소리가 드러나지 않으면 소리대로 적어 &#x27;널따랗다&#x27;가 맞습니다. &#x27;넓다랗다&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 뒤에서 일을 보살펴 주는 일을 뜻하는 &#x27;뒤치닥거리&#x27;는 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;뒤치다꺼리&#x27;입니다. &#x27;뒤치닥거리&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;눈살을 찌푸리다&#x27;의 &#x27;눈살&#x27;은 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 두 눈썹 사이의 주름은 &#x27;눈살&#x27;로 적습니다. 발음은 [눈쌀]이지만 &#x27;눈쌀&#x27;은 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;날마다 계속하여&#x27;를 뜻할 때 &#x27;허구헌 날&#x27;이 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;허구한 날&#x27;입니다. &#x27;허구하다(許久--)&#x27;의 활용형이라 &#x27;허구헌&#x27;은 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;얼마큼&#x27;은 &#x27;얼마만큼&#x27;의 준말로 바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;얼마큼&#x27;은 &#x27;얼마만큼&#x27;이 줄어든 표준어입니다. &#x27;얼만큼&#x27;은 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 흐리던 하늘이 맑아질 때 &#x27;날씨가 개이다&#x27;가 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;개다&#x27;입니다. &#x27;날씨가 개다&#x27;, &#x27;갠 하늘&#x27;이 맞고 &#x27;개이다&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 다음 중 사이시옷이 바르게 쓰인 것은?</p><ol class="clist-choices"><li>개수가</li><li>촛점</li><li>나뭇잎</li><li>나무잎</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 나뭇잎</p><p class="clist-expl"><b>해설</b> &#x27;나뭇잎&#x27;이 맞고 &#x27;초점&#x27;은 사이시옷을 쓰지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;희한하다&#x27;와 &#x27;희안하다&#x27; 중 바른 표기는?</p><ol class="clist-choices"><li>희안하다</li><li>희환하다</li><li>희얀하다</li><li>희한하다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 희한하다</p><p class="clist-expl"><b>해설</b> &#x27;희한(稀罕)하다&#x27;가 바릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;가늠·가름·갈음&#x27; 중 어느 것이 바른 표기일까요?</p><ol class="clist-choices"><li>가늠하다</li><li>가름하다</li><li>갈음하다</li><li>모두 뜻이 달라 상황에 따라 다르다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 모두 뜻이 달라 상황에 따라 다르다</p><p class="clist-expl"><b>해설</b> 가늠(짐작)·가름(나눔)·갈음(대체)은 모두 다른 말입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;담그다&#x27;와 &#x27;담구다&#x27; 중 바른 기본형은?</p><ol class="clist-choices"><li>담가다</li><li>담그다</li><li>담구다</li><li>담기다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 담그다</p><p class="clist-expl"><b>해설</b> 기본형은 &#x27;담그다&#x27;이며 &#x27;담가&#x27;로 활용합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;부딪치다&#x27;와 &#x27;부딪히다&#x27; 중 바른 표기는?</p><ol class="clist-choices"><li>둘 다 쓸 수 있다</li><li>부딪기다</li><li>부딪치다</li><li>부딪히다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 둘 다 쓸 수 있다</p><p class="clist-expl"><b>해설</b> 능동은 &#x27;부딪치다&#x27;, 피동은 &#x27;부딪히다&#x27;로 상황에 따라 다릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;짜깁기&#x27;와 &#x27;짜집기&#x27; 중 바른 표기는?</p><ol class="clist-choices"><li>짜집기</li><li>짜깁이</li><li>짜집이</li><li>짜깁기</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 짜깁기</p><p class="clist-expl"><b>해설</b> &#x27;짜깁기&#x27;가 바른 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;있다가&#x27;와 &#x27;이따가&#x27; 중 시간이 지난 뒤를 뜻하는 것은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 이따가</p><p class="clist-expl"><b>해설</b> &#x27;있다가&#x27;는 어떤 곳에 머무르다가라는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;붙이다&#x27;와 &#x27;부치다&#x27; 중 편지를 보낼 때 쓰는 말은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 부치다</p><p class="clist-expl"><b>해설</b> &#x27;붙이다&#x27;는 붙게 하는 것입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;느리다&#x27;와 &#x27;늘이다&#x27; 중 길이를 길게 하는 것은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 늘이다</p><p class="clist-expl"><b>해설</b> &#x27;느리다&#x27;는 속도가 더딘 것입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;지그시&#x27;와 &#x27;지긋이&#x27; 중 나이가 많다는 뜻은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 지긋이</p><p class="clist-expl"><b>해설</b> &#x27;지그시&#x27;는 슬며시 힘을 주는 모양입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;맞추다&#x27;와 &#x27;맞히다&#x27; 중 정답을 알아낸다는 뜻은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 맞히다</p><p class="clist-expl"><b>해설</b> &#x27;맞추다&#x27;는 서로 대어 보는 것입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;-든지&#x27;와 &#x27;-던지&#x27; 중 선택을 나타내는 것은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 든지 <span class="also">(함께 인정: -든지)</span></p><p class="clist-expl"><b>해설</b> &#x27;-던지&#x27;는 과거의 일을 회상할 때 씁니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

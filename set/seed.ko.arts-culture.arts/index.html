@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>예술·문화 상식 퀴즈 | Swiq</title>
-<meta name="description" content="미술·음악·문학의 기본 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="미술·음악·문학의 기본 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="예술·문화 상식 퀴즈 | Swiq">
-<meta property="og:description" content="미술·음악·문학의 기본 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="미술·음악·문학의 기본 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.arts-culture.arts/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.arts-culture.arts.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="예술·문화 상식 퀴즈 | Swiq">
-<meta name="twitter:description" content="미술·음악·문학의 기본 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="미술·음악·문학의 기본 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.arts-culture.arts.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"예술·문화 상식","description":"미술·음악·문학의 기본 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.arts-culture.arts/","inLanguage":"ko","about":{"@type":"Thing","name":"예술·문화"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"'모나리자'는 레오나르도 다빈치가 그린 그림이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '모나리자'는 르네상스 화가 레오나르도 다빈치의 대표작입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"베토벤은 청력을 잃은 뒤에도 작곡을 계속한 작곡가다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 베토벤은 점차 귀가 들리지 않게 된 뒤에도 교향곡 등 많은 곡을 작곡했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"셰익스피어는 '햄릿'을 쓴 영국의 극작가다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 셰익스피어는 '햄릿', '로미오와 줄리엣' 등을 쓴 영국의 대표 극작가입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고흐의 대표작 중 하나는 '별이 빛나는 밤'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '별이 빛나는 밤'은 네덜란드 화가 빈센트 반 고흐의 대표작입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"발레는 무용(춤)의 한 종류다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 발레는 서양에서 발전한 대표적인 무용 예술입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"판소리는 한국의 전통 공연 예술이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 판소리는 소리꾼이 북장단에 맞춰 이야기를 노래로 풀어내는 한국 전통 예술입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'해바라기'를 그린 대표 화가는 피카소다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '해바라기' 연작을 그린 화가는 빈센트 반 고흐입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"오케스트라에서 지휘자는 직접 악기를 연주해 소리를 낸다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 지휘자는 악기를 연주하지 않고, 연주자들의 박자와 표현을 이끌어 조율하는 역할을 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"바이올린은 입으로 부는 관악기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바이올린은 활로 줄을 켜서 소리를 내는 현악기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"시스티나 성당의 천장화 '천지창조'는 라파엘로가 그렸다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '천지창조' 천장화는 미켈란젤로가 그린 작품입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"가야금은 입으로 부는 관악기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 가야금은 줄을 뜯어 소리를 내는 한국의 전통 현악기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"피아노는 줄이 전혀 없는 전자 악기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 피아노는 건반을 누르면 안쪽의 현(줄)을 때려 소리를 내는 악기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"첼로는 활로 줄을 켜서 소리를 내는 현악기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 첼로는 바이올린보다 크고 낮은 소리를 내는 대표적인 현악기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"플루트는 줄을 켜서 소리를 내는 현악기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 플루트는 입으로 불어 소리를 내는 목관악기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"오페라는 배우가 대사를 노래로 부르며 극을 이끌어가는 무대 예술이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 오페라는 음악과 노래를 중심으로 이야기를 펼치는 서양의 대표적인 무대 예술입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"피아노곡 '월광 소나타'를 작곡한 사람은 모차르트다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '월광 소나타'는 베토벤이 작곡한 피아노 소나타입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조각상 '생각하는 사람'은 프랑스 조각가 로댕의 작품이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '생각하는 사람'은 오귀스트 로댕이 만든 세계적으로 유명한 조각 작품입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"그림 '절규'를 그린 화가는 폴 고갱이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '절규'는 노르웨이 화가 에드바르 뭉크의 대표작입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"아리랑은 한국의 대표적인 민요다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 아리랑은 지역마다 여러 가락으로 전해 내려오는 한국의 대표 민요입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소설 '어린 왕자'를 쓴 작가는 톨스토이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '어린 왕자'는 프랑스 작가 생텍쥐페리가 쓴 작품입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사물놀이는 꽹과리, 징, 장구, 북 네 가지 악기로 연주한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 사물놀이는 꽹과리·징·장구·북 네 악기가 어우러지는 한국 전통 타악 연주입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성악에서 소프라노는 남성의 가장 낮은 음역을 가리킨다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 소프라노는 여성의 가장 높은 음역입니다. 남성의 낮은 음역은 베이스라고 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"해금은 활로 줄을 켜서 소리를 내는 한국의 전통 악기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 해금은 두 줄을 활로 켜서 연주하는 한국 전통 현악기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"그림 '진주 귀걸이를 한 소녀'는 렘브란트의 작품이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '진주 귀걸이를 한 소녀'는 네덜란드 화가 요하네스 페르메이르(베르메르)의 작품입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"트럼펫은 금관악기에 속한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 트럼펫은 금속으로 만들어 입술의 진동으로 소리를 내는 대표적인 금관악기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"판화는 원판 하나로 단 한 장의 그림만 찍어낼 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 판화는 새긴 원판에 잉크를 묻혀 같은 그림을 여러 장 찍어낼 수 있는 기법입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"그림 '비너스의 탄생'은 보티첼리가 그렸다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '비너스의 탄생'은 이탈리아 르네상스 화가 산드로 보티첼리의 대표작입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소설 '돈키호테'를 쓴 작가는 셰익스피어다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '돈키호테'는 스페인 작가 세르반테스가 쓴 소설입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미술에서 색의 삼원색은 빨강, 노랑, 파랑이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 미술에서는 빨강·노랑·파랑을 색의 삼원색으로 배우며, 이를 섞어 다양한 색을 만듭니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고전 소설 '홍길동전'을 지은 사람은 김시습이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '홍길동전'은 조선 시대 허균이 지은 한글 소설로 알려져 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"유화는 기름 성분으로 갠 물감을 사용해 그리는 그림이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 유화는 안료를 기름에 개어 그리는 기법으로, 두껍게 덧칠하며 표현할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"하프는 두드려서 소리를 내는 타악기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 하프는 여러 줄을 손가락으로 뜯어 소리를 내는 현악기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'심청전'은 효를 주제로 한 한국의 고전 소설이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '심청전'은 아버지를 위해 헌신하는 심청의 효를 그린 한국 고전 소설입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소설 '레 미제라블'은 괴테가 쓴 작품이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '레 미제라블'은 프랑스 작가 빅토르 위고의 소설입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"뮤지컬은 노래, 춤, 연기가 어우러진 공연 예술이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 뮤지컬은 음악과 무용, 연기를 결합해 이야기를 전하는 종합 무대 예술입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"수채화는 물을 전혀 사용하지 않고 그리는 그림이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 수채화는 물감을 물에 풀어 투명하게 표현하는 그림 기법입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'모나리자'를 그린 화가는? (1) 레오나르도 다빈치 (2) 미켈란젤로 (3) 라파엘로 (4) 도나텔로","acceptedAnswer":{"@type":"Answer","text":"1. 레오나르도 다빈치 — 해설: 16세기 초 작품으로 루브르 박물관에 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'별이 빛나는 밤'을 그린 화가는? (1) 뭉크 (2) 반 고흐 (3) 모네 (4) 고갱","acceptedAnswer":{"@type":"Answer","text":"2. 반 고흐 — 해설: 1889년 생레미 요양원에서 그렸습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"피카소가 창시한 미술 사조는? (1) 초현실주의 (2) 바로크 (3) 입체주의 (4) 인상주의","acceptedAnswer":{"@type":"Answer","text":"3. 입체주의 — 해설: 브라크와 함께 큐비즘을 열었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'합창'이 들어간 교향곡 9번을 작곡한 사람은? (1) 모차르트 (2) 바흐 (3) 슈베르트 (4) 베토벤","acceptedAnswer":{"@type":"Answer","text":"4. 베토벤 — 해설: 베토벤이 청력을 잃은 뒤인 1824년 완성했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"판소리에서 북을 치며 추임새를 넣는 사람을 무엇이라 하나요? (1) 고수 (2) 명창 (3) 소리꾼 (4) 악사","acceptedAnswer":{"@type":"Answer","text":"1. 고수 — 해설: 소리하는 사람은 창자, 북을 치는 사람은 고수입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'햄릿'을 쓴 극작가는? (1) 입센 (2) 셰익스피어 (3) 몰리에르 (4) 괴테","acceptedAnswer":{"@type":"Answer","text":"2. 셰익스피어 — 해설: 1600년경 쓰인 셰익스피어의 비극입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다비드상을 조각한 예술가는?","acceptedAnswer":{"@type":"Answer","text":"미켈란젤로 — 해설: 1504년 피렌체에서 완성했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인상주의라는 이름의 유래가 된 그림을 그린 화가는?","acceptedAnswer":{"@type":"Answer","text":"모네 / 클로드 모네 — 해설: '인상, 해돋이'에서 사조 이름이 나왔습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"바티칸 시스티나 성당 천장화를 그린 예술가는?","acceptedAnswer":{"@type":"Answer","text":"미켈란젤로 — 해설: 1508년부터 1512년까지 그렸습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"우리나라 전통 가면극을 무엇이라 부르나요?","acceptedAnswer":{"@type":"Answer","text":"탈춤 / 가면극 / 탈놀이 — 해설: 봉산탈춤·하회별신굿탈놀이 등이 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'오만과 편견'을 쓴 영국 소설가는?","acceptedAnswer":{"@type":"Answer","text":"제인 오스틴 / 오스틴 — 해설: 1813년 출간되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"루브르 박물관이 있는 도시는?","acceptedAnswer":{"@type":"Answer","text":"파리 — 해설: 세계에서 가장 많은 관람객이 찾는 미술관입니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">예술·문화</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.arts-culture.arts">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.arts-culture.arts">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.arts-culture.arts">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.arts-culture.arts.swiq" download="seed.ko.arts-culture.arts.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.arts-culture.arts.json" download="seed.ko.arts-culture.arts.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;모나리자&#x27;는 레오나르도 다빈치가 그린 그림이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;모나리자&#x27;는 르네상스 화가 레오나르도 다빈치의 대표작입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 베토벤은 청력을 잃은 뒤에도 작곡을 계속한 작곡가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 베토벤은 점차 귀가 들리지 않게 된 뒤에도 교향곡 등 많은 곡을 작곡했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 셰익스피어는 &#x27;햄릿&#x27;을 쓴 영국의 극작가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 셰익스피어는 &#x27;햄릿&#x27;, &#x27;로미오와 줄리엣&#x27; 등을 쓴 영국의 대표 극작가입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고흐의 대표작 중 하나는 &#x27;별이 빛나는 밤&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;별이 빛나는 밤&#x27;은 네덜란드 화가 빈센트 반 고흐의 대표작입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 발레는 무용(춤)의 한 종류다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 발레는 서양에서 발전한 대표적인 무용 예술입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 판소리는 한국의 전통 공연 예술이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 판소리는 소리꾼이 북장단에 맞춰 이야기를 노래로 풀어내는 한국 전통 예술입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;해바라기&#x27;를 그린 대표 화가는 피카소다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;해바라기&#x27; 연작을 그린 화가는 빈센트 반 고흐입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 오케스트라에서 지휘자는 직접 악기를 연주해 소리를 낸다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 지휘자는 악기를 연주하지 않고, 연주자들의 박자와 표현을 이끌어 조율하는 역할을 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 바이올린은 입으로 부는 관악기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바이올린은 활로 줄을 켜서 소리를 내는 현악기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 시스티나 성당의 천장화 &#x27;천지창조&#x27;는 라파엘로가 그렸다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;천지창조&#x27; 천장화는 미켈란젤로가 그린 작품입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 가야금은 입으로 부는 관악기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 가야금은 줄을 뜯어 소리를 내는 한국의 전통 현악기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 피아노는 줄이 전혀 없는 전자 악기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 피아노는 건반을 누르면 안쪽의 현(줄)을 때려 소리를 내는 악기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 첼로는 활로 줄을 켜서 소리를 내는 현악기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 첼로는 바이올린보다 크고 낮은 소리를 내는 대표적인 현악기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 플루트는 줄을 켜서 소리를 내는 현악기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 플루트는 입으로 불어 소리를 내는 목관악기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 오페라는 배우가 대사를 노래로 부르며 극을 이끌어가는 무대 예술이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 오페라는 음악과 노래를 중심으로 이야기를 펼치는 서양의 대표적인 무대 예술입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 피아노곡 &#x27;월광 소나타&#x27;를 작곡한 사람은 모차르트다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;월광 소나타&#x27;는 베토벤이 작곡한 피아노 소나타입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 조각상 &#x27;생각하는 사람&#x27;은 프랑스 조각가 로댕의 작품이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;생각하는 사람&#x27;은 오귀스트 로댕이 만든 세계적으로 유명한 조각 작품입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 그림 &#x27;절규&#x27;를 그린 화가는 폴 고갱이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;절규&#x27;는 노르웨이 화가 에드바르 뭉크의 대표작입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 아리랑은 한국의 대표적인 민요다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 아리랑은 지역마다 여러 가락으로 전해 내려오는 한국의 대표 민요입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 소설 &#x27;어린 왕자&#x27;를 쓴 작가는 톨스토이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;어린 왕자&#x27;는 프랑스 작가 생텍쥐페리가 쓴 작품입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사물놀이는 꽹과리, 징, 장구, 북 네 가지 악기로 연주한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 사물놀이는 꽹과리·징·장구·북 네 악기가 어우러지는 한국 전통 타악 연주입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성악에서 소프라노는 남성의 가장 낮은 음역을 가리킨다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 소프라노는 여성의 가장 높은 음역입니다. 남성의 낮은 음역은 베이스라고 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 해금은 활로 줄을 켜서 소리를 내는 한국의 전통 악기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 해금은 두 줄을 활로 켜서 연주하는 한국 전통 현악기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 그림 &#x27;진주 귀걸이를 한 소녀&#x27;는 렘브란트의 작품이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;진주 귀걸이를 한 소녀&#x27;는 네덜란드 화가 요하네스 페르메이르(베르메르)의 작품입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 트럼펫은 금관악기에 속한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 트럼펫은 금속으로 만들어 입술의 진동으로 소리를 내는 대표적인 금관악기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 판화는 원판 하나로 단 한 장의 그림만 찍어낼 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 판화는 새긴 원판에 잉크를 묻혀 같은 그림을 여러 장 찍어낼 수 있는 기법입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 그림 &#x27;비너스의 탄생&#x27;은 보티첼리가 그렸다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;비너스의 탄생&#x27;은 이탈리아 르네상스 화가 산드로 보티첼리의 대표작입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 소설 &#x27;돈키호테&#x27;를 쓴 작가는 셰익스피어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;돈키호테&#x27;는 스페인 작가 세르반테스가 쓴 소설입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 미술에서 색의 삼원색은 빨강, 노랑, 파랑이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 미술에서는 빨강·노랑·파랑을 색의 삼원색으로 배우며, 이를 섞어 다양한 색을 만듭니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고전 소설 &#x27;홍길동전&#x27;을 지은 사람은 김시습이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;홍길동전&#x27;은 조선 시대 허균이 지은 한글 소설로 알려져 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 유화는 기름 성분으로 갠 물감을 사용해 그리는 그림이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 유화는 안료를 기름에 개어 그리는 기법으로, 두껍게 덧칠하며 표현할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 하프는 두드려서 소리를 내는 타악기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 하프는 여러 줄을 손가락으로 뜯어 소리를 내는 현악기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;심청전&#x27;은 효를 주제로 한 한국의 고전 소설이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;심청전&#x27;은 아버지를 위해 헌신하는 심청의 효를 그린 한국 고전 소설입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 소설 &#x27;레 미제라블&#x27;은 괴테가 쓴 작품이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;레 미제라블&#x27;은 프랑스 작가 빅토르 위고의 소설입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 뮤지컬은 노래, 춤, 연기가 어우러진 공연 예술이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 뮤지컬은 음악과 무용, 연기를 결합해 이야기를 전하는 종합 무대 예술입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 수채화는 물을 전혀 사용하지 않고 그리는 그림이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 수채화는 물감을 물에 풀어 투명하게 표현하는 그림 기법입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;모나리자&#x27;를 그린 화가는?</p><ol class="clist-choices"><li>레오나르도 다빈치</li><li>미켈란젤로</li><li>라파엘로</li><li>도나텔로</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 레오나르도 다빈치</p><p class="clist-expl"><b>해설</b> 16세기 초 작품으로 루브르 박물관에 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;별이 빛나는 밤&#x27;을 그린 화가는?</p><ol class="clist-choices"><li>뭉크</li><li>반 고흐</li><li>모네</li><li>고갱</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 반 고흐</p><p class="clist-expl"><b>해설</b> 1889년 생레미 요양원에서 그렸습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 피카소가 창시한 미술 사조는?</p><ol class="clist-choices"><li>초현실주의</li><li>바로크</li><li>입체주의</li><li>인상주의</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 입체주의</p><p class="clist-expl"><b>해설</b> 브라크와 함께 큐비즘을 열었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;합창&#x27;이 들어간 교향곡 9번을 작곡한 사람은?</p><ol class="clist-choices"><li>모차르트</li><li>바흐</li><li>슈베르트</li><li>베토벤</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 베토벤</p><p class="clist-expl"><b>해설</b> 베토벤이 청력을 잃은 뒤인 1824년 완성했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 판소리에서 북을 치며 추임새를 넣는 사람을 무엇이라 하나요?</p><ol class="clist-choices"><li>고수</li><li>명창</li><li>소리꾼</li><li>악사</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 고수</p><p class="clist-expl"><b>해설</b> 소리하는 사람은 창자, 북을 치는 사람은 고수입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;햄릿&#x27;을 쓴 극작가는?</p><ol class="clist-choices"><li>입센</li><li>셰익스피어</li><li>몰리에르</li><li>괴테</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 셰익스피어</p><p class="clist-expl"><b>해설</b> 1600년경 쓰인 셰익스피어의 비극입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> 다비드상을 조각한 예술가는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 미켈란젤로</p><p class="clist-expl"><b>해설</b> 1504년 피렌체에서 완성했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> 인상주의라는 이름의 유래가 된 그림을 그린 화가는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 모네 <span class="also">(함께 인정: 클로드 모네)</span></p><p class="clist-expl"><b>해설</b> &#x27;인상, 해돋이&#x27;에서 사조 이름이 나왔습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> 바티칸 시스티나 성당 천장화를 그린 예술가는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 미켈란젤로</p><p class="clist-expl"><b>해설</b> 1508년부터 1512년까지 그렸습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> 우리나라 전통 가면극을 무엇이라 부르나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 탈춤 <span class="also">(함께 인정: 가면극, 탈놀이)</span></p><p class="clist-expl"><b>해설</b> 봉산탈춤·하회별신굿탈놀이 등이 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;오만과 편견&#x27;을 쓴 영국 소설가는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 제인 오스틴 <span class="also">(함께 인정: 오스틴)</span></p><p class="clist-expl"><b>해설</b> 1813년 출간되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> 루브르 박물관이 있는 도시는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 파리</p><p class="clist-expl"><b>해설</b> 세계에서 가장 많은 관람객이 찾는 미술관입니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

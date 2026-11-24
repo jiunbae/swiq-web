@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>지리·지정학 심화 퀴즈 | Swiq</title>
-<meta name="description" content="세계 지형·해협·지정학의 요충지. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="세계 지형·해협·지정학의 요충지. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="지리·지정학 심화 퀴즈 | Swiq">
-<meta property="og:description" content="세계 지형·해협·지정학의 요충지. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="세계 지형·해협·지정학의 요충지. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.geography.geopolitics/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.geography.geopolitics.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="지리·지정학 심화 퀴즈 | Swiq">
-<meta name="twitter:description" content="세계 지형·해협·지정학의 요충지. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="세계 지형·해협·지정학의 요충지. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.geography.geopolitics.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"지리·지정학 심화","description":"세계 지형·해협·지정학의 요충지. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.geography.geopolitics/","inLanguage":"ko","about":{"@type":"Thing","name":"지리"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"세계에서 가장 긴 강은 나일강 또는 아마존강으로 꼽히며, 두 강 모두 6,000km가 넘는다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 나일강과 아마존강은 측정 방식에 따라 세계 최장으로 꼽히며 둘 다 6,000km를 넘습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"수에즈 운하는 지중해와 홍해를 연결하여 유럽과 아시아를 잇는 주요 항로다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 수에즈 운하는 지중해와 홍해를 이어 아프리카를 돌지 않고 유럽-아시아를 잇는 요충지입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"파나마 운하는 대서양과 태평양을 연결한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 파나마 운하는 대서양과 태평양을 잇는 중앙아메리카의 핵심 수로입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"에베레스트산은 히말라야 산맥에 있으며 지구에서 해발고도가 가장 높은 산이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 에베레스트는 해발 약 8,849m로 지구에서 해발고도가 가장 높은 산입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"적도는 지구를 남반구와 북반구로 나누는 위도 0도의 선이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 적도는 위도 0도로 지구를 남반구와 북반구로 가르는 기준선입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사하라 사막은 남아메리카에 위치한 세계 최대의 열대우림이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 사하라는 북아프리카에 있는 세계 최대의 '사막'입니다. 남미의 열대우림은 아마존입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"호르무즈 해협은 페르시아만의 원유 수송에서 전략적으로 매우 중요한 통로다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 호르무즈 해협은 걸프 지역 원유 수출의 관문으로 세계 에너지 안보의 요충지입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"환태평양 조산대(불의 고리)는 지진과 화산 활동이 거의 없는 지질학적으로 안정된 지역이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '불의 고리'는 오히려 지진과 화산 활동이 세계에서 가장 활발하게 집중되는 지대입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"지중해와 홍해를 연결하는 운하는? (1) 수에즈 운하 (2) 파나마 운하 (3) 코린토스 운하 (4) 킬 운하","acceptedAnswer":{"@type":"Answer","text":"1. 수에즈 운하 — 해설: 수에즈 운하가 지중해와 홍해를 잇습니다. 파나마 운하는 대서양-태평양을 잇습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세계에서 면적이 가장 넓은 나라는? (1) 미국 (2) 러시아 (3) 캐나다 (4) 중국","acceptedAnswer":{"@type":"Answer","text":"2. 러시아 — 해설: 러시아는 약 1,710만 km²로 세계에서 면적이 가장 넓은 나라입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세계에서 해발고도가 가장 높은 산의 이름은?","acceptedAnswer":{"@type":"Answer","text":"에베레스트 / 에베레스트산 / everest / mount everest / 초모랑마 — 해설: 에베레스트산은 해발 약 8,849m로 지구에서 가장 높은 산입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"아시아와 유럽에 걸쳐 있으며 세계에서 국토 면적이 가장 넓은 나라는?","acceptedAnswer":{"@type":"Answer","text":"러시아 / russia / 러시아 연방 — 해설: 러시아는 유라시아에 걸친, 세계에서 면적이 가장 넓은 나라입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"믈라카(말라카) 해협은 인도양과 태평양을 잇는 세계 최대급 해상 물류 요충지다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 말레이반도와 수마트라섬 사이의 믈라카 해협은 세계 해상 교역량의 약 4분의 1이 지나는 핵심 항로로, 싱가포르가 그 길목에 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다뉴브강(도나우강)은 북해로 흘러든다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 다뉴브강은 독일에서 발원해 동쪽으로 흘러 흑해로 흘러듭니다. 북해로 흘러드는 대표적인 강은 라인강입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세계에서 두 번째로 높은 산 K2가 속한 산맥은? (1) 로키산맥 (2) 안데스산맥 (3) 카라코람산맥 (4) 알프스산맥","acceptedAnswer":{"@type":"Answer","text":"3. 카라코람산맥 — 해설: K2(8,611m)는 히말라야가 아니라 파키스탄·중국 국경의 카라코람산맥에 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"보스포루스 해협은 흑해와 마르마라해를 이으며 이스탄불 시내를 관통한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 보스포루스 해협은 이스탄불을 유럽 쪽과 아시아 쪽으로 나누며, 흑해 연안국의 해상 출입로라는 지정학적 요충지입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"지구 육지의 대부분은 남반구에 몰려 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 지구 육지의 약 3분의 2는 북반구에 있습니다. 남반구는 바다의 비중이 훨씬 큽니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"남아메리카 대륙 서쪽을 따라 남북으로 뻗은, 세계에서 가장 긴 산맥의 이름은?","acceptedAnswer":{"@type":"Answer","text":"안데스 / 안데스산맥 / 안데스 산맥 / andes — 해설: 안데스산맥은 길이 약 7,000km로 세계에서 가장 긴 산맥이며, 남미 서해안을 따라 7개국에 걸쳐 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"마리아나 해구는 세계에서 가장 깊은 해구다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 서태평양의 마리아나 해구는 가장 깊은 지점(챌린저 해연)이 약 11,000m에 달해 지구에서 가장 깊은 곳입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"히말라야산맥은 대륙판의 충돌과 무관하게 형성되었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 히말라야는 인도판이 유라시아판과 충돌하면서 솟아오른 산맥으로, 지금도 조금씩 높아지고 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"바스쿠 다 가마의 인도 항로 개척으로 유명해진, 아프리카 남단 부근의 곶은? (1) 베르데곶 (2) 아굴라스곶 (3) 혼곶 (4) 희망봉","acceptedAnswer":{"@type":"Answer","text":"4. 희망봉 — 해설: 희망봉은 남아프리카공화국 케이프반도의 곶으로, 대항해시대 유럽-아시아 항로의 상징적 요충지였습니다. 실제 아프리카 최남단은 아굴라스곶입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"베링 해협은 아시아 대륙과 북아메리카 대륙을 갈라놓는다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 베링 해협은 러시아 추코트반도와 미국 알래스카 사이의 폭 약 85km 해협으로, 두 대륙과 태평양·북극해를 가르는 경계입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"동아프리카 지구대(그레이트 리프트 밸리)는 판이 서로 충돌하는 수렴 경계에서 만들어졌다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 동아프리카 지구대는 판이 서로 벌어지는 발산 경계로, 대륙이 갈라지며 생긴 거대한 골짜기입니다. 충돌 경계의 예는 히말라야입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세계에서 가장 깊은 호수로 꼽히는 시베리아의 호수는?","acceptedAnswer":{"@type":"Answer","text":"바이칼호 / 바이칼 / 바이칼 호수 / baikal / lake baikal — 해설: 바이칼호는 최대 수심 약 1,642m로 세계에서 가장 깊은 호수이며, 지구 지표 담수의 약 20%를 담고 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"카슈미르 지역은 인도와 파키스탄이 영유권을 다투는 분쟁 지역이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 카슈미르는 1947년 분리 독립 이후 인도와 파키스탄이 영유권을 다퉈 온 대표적 분쟁 지역으로, 중국도 일부를 통제하고 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"지구 담수의 대부분은 강과 호수에 저장되어 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 지구 담수의 대부분은 빙하·빙상과 지하수에 있으며, 강과 호수 같은 지표수는 담수 전체의 1%에도 못 미칩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"해발 약 3,600m로 '세계에서 가장 높은 곳의 수도'로 흔히 꼽히는 볼리비아의 행정 수도는? (1) 라파스 (2) 키토 (3) 보고타 (4) 리마","acceptedAnswer":{"@type":"Answer","text":"1. 라파스 — 해설: 라파스는 안데스 고원에 자리한 볼리비아의 행정 수도로, 세계 주요 수도 중 가장 높은 곳에 있습니다. 헌법상 수도는 수크레입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사헬 지대는 사하라 사막 남쪽 가장자리를 따라 띠 모양으로 펼쳐진 반건조 지역이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 사헬은 사하라와 사바나 사이의 반건조 전이 지대로, 사막화와 식량 불안이 겹치는 지정학적 취약 지역입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"지브롤터는 스페인의 영토다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 이베리아반도 남단의 지브롤터는 1713년 위트레흐트 조약 이후 영국의 해외 영토이며, 스페인이 반환을 요구해 온 분쟁 지역입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미국과 멕시코의 국경 상당 부분을 이루는 강의 이름은?","acceptedAnswer":{"@type":"Answer","text":"리오그란데 / 리오그란데강 / 리오 그란데 / 리오브라보 / rio grande — 해설: 리오그란데강은 미국 텍사스와 멕시코 사이 약 2,000km의 국경을 이루는 강으로, 멕시코에서는 리오브라보라고 부릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"쿠릴 열도 남부는 러시아와 일본 사이의 영토 분쟁 지역이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 쿠릴 열도 남부 4개 섬(일본명 북방영토)은 제2차 세계대전 이후 러시아가 실효 지배하고 일본이 반환을 요구하는 분쟁 지역입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"몰디브는 평균 해발고도가 높은 산악 국가다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 몰디브는 평균 해발고도가 약 1.5m로 세계에서 가장 낮은 나라입니다. 그래서 해수면 상승에 가장 취약한 국가로 꼽힙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"이집트 영토이지만 지리적으로는 아시아에 속하며, 아시아와 아프리카를 잇는 반도는? (1) 이베리아반도 (2) 시나이반도 (3) 아라비아반도 (4) 발칸반도","acceptedAnswer":{"@type":"Answer","text":"2. 시나이반도 — 해설: 시나이반도는 이집트 영토이지만 수에즈 지협 동쪽에 있어 지리적으로 아시아에 속하며, 두 대륙을 잇는 육교 역할을 해 왔습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"바다에 닿으려면 국경을 두 번 넘어야 하는 '이중내륙국'은 리히텐슈타인과 우즈베키스탄 두 나라뿐이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 이중내륙국은 내륙국으로만 둘러싸인 내륙국으로, 세계에서 리히텐슈타인과 우즈베키스탄 둘뿐입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다르다넬스 해협은 홍해와 지중해를 연결한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 다르다넬스 해협은 에게해와 마르마라해를 잇는 튀르키예의 해협으로, 보스포루스와 함께 흑해로 가는 관문을 이룹니다. 홍해와 지중해를 잇는 것은 수에즈 운하입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'세계의 지붕'이라 불리는, 평균 해발 4,500m의 세계 최대 고원은?","acceptedAnswer":{"@type":"Answer","text":"티베트고원 / 티베트 고원 / 티베트 / 칭짱고원 / tibetan plateau — 해설: 티베트고원은 평균 해발 약 4,500m, 면적 약 250만 km²의 세계 최대·최고 고원으로, 아시아 주요 강들의 발원지입니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">지리</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.geography.geopolitics">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.geography.geopolitics">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.geography.geopolitics">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.geography.geopolitics.swiq" download="seed.ko.geography.geopolitics.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.geography.geopolitics.json" download="seed.ko.geography.geopolitics.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 세계에서 가장 긴 강은 나일강 또는 아마존강으로 꼽히며, 두 강 모두 6,000km가 넘는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 나일강과 아마존강은 측정 방식에 따라 세계 최장으로 꼽히며 둘 다 6,000km를 넘습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 수에즈 운하는 지중해와 홍해를 연결하여 유럽과 아시아를 잇는 주요 항로다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 수에즈 운하는 지중해와 홍해를 이어 아프리카를 돌지 않고 유럽-아시아를 잇는 요충지입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 파나마 운하는 대서양과 태평양을 연결한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 파나마 운하는 대서양과 태평양을 잇는 중앙아메리카의 핵심 수로입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 에베레스트산은 히말라야 산맥에 있으며 지구에서 해발고도가 가장 높은 산이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 에베레스트는 해발 약 8,849m로 지구에서 해발고도가 가장 높은 산입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 적도는 지구를 남반구와 북반구로 나누는 위도 0도의 선이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 적도는 위도 0도로 지구를 남반구와 북반구로 가르는 기준선입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사하라 사막은 남아메리카에 위치한 세계 최대의 열대우림이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 사하라는 북아프리카에 있는 세계 최대의 &#x27;사막&#x27;입니다. 남미의 열대우림은 아마존입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 호르무즈 해협은 페르시아만의 원유 수송에서 전략적으로 매우 중요한 통로다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 호르무즈 해협은 걸프 지역 원유 수출의 관문으로 세계 에너지 안보의 요충지입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 환태평양 조산대(불의 고리)는 지진과 화산 활동이 거의 없는 지질학적으로 안정된 지역이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;불의 고리&#x27;는 오히려 지진과 화산 활동이 세계에서 가장 활발하게 집중되는 지대입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 지중해와 홍해를 연결하는 운하는?</p><ol class="clist-choices"><li>수에즈 운하</li><li>파나마 운하</li><li>코린토스 운하</li><li>킬 운하</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 수에즈 운하</p><p class="clist-expl"><b>해설</b> 수에즈 운하가 지중해와 홍해를 잇습니다. 파나마 운하는 대서양-태평양을 잇습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 세계에서 면적이 가장 넓은 나라는?</p><ol class="clist-choices"><li>미국</li><li>러시아</li><li>캐나다</li><li>중국</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 러시아</p><p class="clist-expl"><b>해설</b> 러시아는 약 1,710만 km²로 세계에서 면적이 가장 넓은 나라입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">주관식</span> 세계에서 해발고도가 가장 높은 산의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 에베레스트 <span class="also">(함께 인정: 에베레스트산, everest, mount everest, 초모랑마)</span></p><p class="clist-expl"><b>해설</b> 에베레스트산은 해발 약 8,849m로 지구에서 가장 높은 산입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">주관식</span> 아시아와 유럽에 걸쳐 있으며 세계에서 국토 면적이 가장 넓은 나라는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 러시아 <span class="also">(함께 인정: russia, 러시아 연방)</span></p><p class="clist-expl"><b>해설</b> 러시아는 유라시아에 걸친, 세계에서 면적이 가장 넓은 나라입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 믈라카(말라카) 해협은 인도양과 태평양을 잇는 세계 최대급 해상 물류 요충지다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 말레이반도와 수마트라섬 사이의 믈라카 해협은 세계 해상 교역량의 약 4분의 1이 지나는 핵심 항로로, 싱가포르가 그 길목에 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 다뉴브강(도나우강)은 북해로 흘러든다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 다뉴브강은 독일에서 발원해 동쪽으로 흘러 흑해로 흘러듭니다. 북해로 흘러드는 대표적인 강은 라인강입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 세계에서 두 번째로 높은 산 K2가 속한 산맥은?</p><ol class="clist-choices"><li>로키산맥</li><li>안데스산맥</li><li>카라코람산맥</li><li>알프스산맥</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 카라코람산맥</p><p class="clist-expl"><b>해설</b> K2(8,611m)는 히말라야가 아니라 파키스탄·중국 국경의 카라코람산맥에 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 보스포루스 해협은 흑해와 마르마라해를 이으며 이스탄불 시내를 관통한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 보스포루스 해협은 이스탄불을 유럽 쪽과 아시아 쪽으로 나누며, 흑해 연안국의 해상 출입로라는 지정학적 요충지입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 지구 육지의 대부분은 남반구에 몰려 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 지구 육지의 약 3분의 2는 북반구에 있습니다. 남반구는 바다의 비중이 훨씬 큽니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">주관식</span> 남아메리카 대륙 서쪽을 따라 남북으로 뻗은, 세계에서 가장 긴 산맥의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 안데스 <span class="also">(함께 인정: 안데스산맥, 안데스 산맥, andes)</span></p><p class="clist-expl"><b>해설</b> 안데스산맥은 길이 약 7,000km로 세계에서 가장 긴 산맥이며, 남미 서해안을 따라 7개국에 걸쳐 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 마리아나 해구는 세계에서 가장 깊은 해구다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 서태평양의 마리아나 해구는 가장 깊은 지점(챌린저 해연)이 약 11,000m에 달해 지구에서 가장 깊은 곳입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 히말라야산맥은 대륙판의 충돌과 무관하게 형성되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 히말라야는 인도판이 유라시아판과 충돌하면서 솟아오른 산맥으로, 지금도 조금씩 높아지고 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 바스쿠 다 가마의 인도 항로 개척으로 유명해진, 아프리카 남단 부근의 곶은?</p><ol class="clist-choices"><li>베르데곶</li><li>아굴라스곶</li><li>혼곶</li><li>희망봉</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 희망봉</p><p class="clist-expl"><b>해설</b> 희망봉은 남아프리카공화국 케이프반도의 곶으로, 대항해시대 유럽-아시아 항로의 상징적 요충지였습니다. 실제 아프리카 최남단은 아굴라스곶입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 베링 해협은 아시아 대륙과 북아메리카 대륙을 갈라놓는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 베링 해협은 러시아 추코트반도와 미국 알래스카 사이의 폭 약 85km 해협으로, 두 대륙과 태평양·북극해를 가르는 경계입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 동아프리카 지구대(그레이트 리프트 밸리)는 판이 서로 충돌하는 수렴 경계에서 만들어졌다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 동아프리카 지구대는 판이 서로 벌어지는 발산 경계로, 대륙이 갈라지며 생긴 거대한 골짜기입니다. 충돌 경계의 예는 히말라야입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">주관식</span> 세계에서 가장 깊은 호수로 꼽히는 시베리아의 호수는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 바이칼호 <span class="also">(함께 인정: 바이칼, 바이칼 호수, baikal, lake baikal)</span></p><p class="clist-expl"><b>해설</b> 바이칼호는 최대 수심 약 1,642m로 세계에서 가장 깊은 호수이며, 지구 지표 담수의 약 20%를 담고 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 카슈미르 지역은 인도와 파키스탄이 영유권을 다투는 분쟁 지역이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 카슈미르는 1947년 분리 독립 이후 인도와 파키스탄이 영유권을 다퉈 온 대표적 분쟁 지역으로, 중국도 일부를 통제하고 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 지구 담수의 대부분은 강과 호수에 저장되어 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 지구 담수의 대부분은 빙하·빙상과 지하수에 있으며, 강과 호수 같은 지표수는 담수 전체의 1%에도 못 미칩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 해발 약 3,600m로 &#x27;세계에서 가장 높은 곳의 수도&#x27;로 흔히 꼽히는 볼리비아의 행정 수도는?</p><ol class="clist-choices"><li>라파스</li><li>키토</li><li>보고타</li><li>리마</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 라파스</p><p class="clist-expl"><b>해설</b> 라파스는 안데스 고원에 자리한 볼리비아의 행정 수도로, 세계 주요 수도 중 가장 높은 곳에 있습니다. 헌법상 수도는 수크레입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사헬 지대는 사하라 사막 남쪽 가장자리를 따라 띠 모양으로 펼쳐진 반건조 지역이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 사헬은 사하라와 사바나 사이의 반건조 전이 지대로, 사막화와 식량 불안이 겹치는 지정학적 취약 지역입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 지브롤터는 스페인의 영토다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 이베리아반도 남단의 지브롤터는 1713년 위트레흐트 조약 이후 영국의 해외 영토이며, 스페인이 반환을 요구해 온 분쟁 지역입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">주관식</span> 미국과 멕시코의 국경 상당 부분을 이루는 강의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 리오그란데 <span class="also">(함께 인정: 리오그란데강, 리오 그란데, 리오브라보, rio grande)</span></p><p class="clist-expl"><b>해설</b> 리오그란데강은 미국 텍사스와 멕시코 사이 약 2,000km의 국경을 이루는 강으로, 멕시코에서는 리오브라보라고 부릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 쿠릴 열도 남부는 러시아와 일본 사이의 영토 분쟁 지역이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 쿠릴 열도 남부 4개 섬(일본명 북방영토)은 제2차 세계대전 이후 러시아가 실효 지배하고 일본이 반환을 요구하는 분쟁 지역입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 몰디브는 평균 해발고도가 높은 산악 국가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 몰디브는 평균 해발고도가 약 1.5m로 세계에서 가장 낮은 나라입니다. 그래서 해수면 상승에 가장 취약한 국가로 꼽힙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 이집트 영토이지만 지리적으로는 아시아에 속하며, 아시아와 아프리카를 잇는 반도는?</p><ol class="clist-choices"><li>이베리아반도</li><li>시나이반도</li><li>아라비아반도</li><li>발칸반도</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 시나이반도</p><p class="clist-expl"><b>해설</b> 시나이반도는 이집트 영토이지만 수에즈 지협 동쪽에 있어 지리적으로 아시아에 속하며, 두 대륙을 잇는 육교 역할을 해 왔습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 바다에 닿으려면 국경을 두 번 넘어야 하는 &#x27;이중내륙국&#x27;은 리히텐슈타인과 우즈베키스탄 두 나라뿐이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 이중내륙국은 내륙국으로만 둘러싸인 내륙국으로, 세계에서 리히텐슈타인과 우즈베키스탄 둘뿐입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 다르다넬스 해협은 홍해와 지중해를 연결한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 다르다넬스 해협은 에게해와 마르마라해를 잇는 튀르키예의 해협으로, 보스포루스와 함께 흑해로 가는 관문을 이룹니다. 홍해와 지중해를 잇는 것은 수에즈 운하입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;세계의 지붕&#x27;이라 불리는, 평균 해발 4,500m의 세계 최대 고원은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 티베트고원 <span class="also">(함께 인정: 티베트 고원, 티베트, 칭짱고원, tibetan plateau)</span></p><p class="clist-expl"><b>해설</b> 티베트고원은 평균 해발 약 4,500m, 면적 약 250만 km²의 세계 최대·최고 고원으로, 아시아 주요 강들의 발원지입니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

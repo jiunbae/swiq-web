@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Technology — quiz | Swiq</title>
-<meta name="description" content="Computers and the internet basics. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="description" content="Computers and the internet basics. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="Technology — quiz | Swiq">
-<meta property="og:description" content="Computers and the internet basics. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta property="og:description" content="Computers and the internet basics. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.en.it-tech.tech/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.it-tech.tech.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Technology — quiz | Swiq">
-<meta name="twitter:description" content="Computers and the internet basics. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="twitter:description" content="Computers and the internet basics. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.it-tech.tech.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"Technology","description":"Computers and the internet basics. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.","url":"https://swiq.jiun.dev/set/seed.en.it-tech.tech/","inLanguage":"en","about":{"@type":"Thing","name":"IT & Tech"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"CPU stands for Central Processing Unit.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: CPU is short for Central Processing Unit, the main processor of a computer."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'www' stands for World Wide Web.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: www stands for World Wide Web, the system of web pages on the internet."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Email addresses usually contain the '@' symbol.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: An email address places the '@' symbol between the user name and the domain."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Wi-Fi lets devices connect to the internet without cables.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Wi-Fi uses radio signals to connect devices to a network without wires."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1 gigabyte (GB) is larger than 1 megabyte (MB).","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: 1 GB is about 1,000 MB, so it is much larger than 1 MB."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Android and iOS are operating systems for smartphones.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Android (Google) and iOS (Apple) are the two most widely used smartphone operating systems."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"RAM keeps all its data even after the computer is turned off.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: RAM is volatile memory; its contents are lost when the power is off."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"HTML is an antivirus program.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: HTML is a markup language used to build web pages, not an antivirus program."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"One byte is smaller than one bit.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: One byte equals eight bits, so a byte is larger than a bit."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"iOS is an operating system made by Google.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: iOS is made by Apple; Google makes Android."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A 'URL' is a type of computer virus.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A URL is a web address that points to a page or file, not a virus."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The internet was invented in the year 1500.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The internet grew out of networks developed in the 20th century, not in 1500."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A mouse and a keyboard are input devices.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Input devices like the mouse and keyboard send information from the user into the computer."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A computer virus is a biological illness that can infect people.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A computer virus is malicious software that spreads between computers; it cannot infect people."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Google is a widely used internet search engine.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Google is the world's most widely used search engine for finding information on the web."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A firewall is a physical wall built to keep computers warm.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A firewall is security software or hardware that blocks unauthorized network traffic."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"PDF is a common file format for documents.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: PDF (Portable Document Format) is widely used to share documents that look the same on any device."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Cloud storage keeps your files in actual clouds in the sky.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Cloud storage saves files on remote servers in data centers, accessed over the internet."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Bluetooth connects devices wirelessly over short distances.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Bluetooth uses short-range radio waves to link devices like headphones and phones without cables."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Deleting a file always destroys it instantly beyond any recovery.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Deleted files often go to a recycle bin first, and even afterwards they can sometimes be recovered with special tools."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"USB stands for Universal Serial Bus.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: USB (Universal Serial Bus) is a standard for connecting devices and transferring data and power."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Private (incognito) browsing makes you completely anonymous on the internet.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Incognito mode only stops the browser from saving your local history; websites and network providers can still see your activity."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A web browser is a program used to visit websites.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Browsers such as Chrome, Safari, and Firefox display web pages and let you navigate the internet."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A megapixel measures how loud a speaker can be.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A megapixel is one million pixels and measures image resolution, not loudness."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Computers ultimately store data as ones and zeros.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: All digital data is stored in binary form, using only the digits 1 and 0."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Linux is a type of computer hardware.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Linux is an operating system, like Windows or macOS, not a piece of hardware."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"An SSD has no spinning parts, unlike a traditional hard disk drive.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: An SSD stores data on flash memory chips with no moving parts, which makes it faster and more durable than a spinning hard disk."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Bluetooth and Wi-Fi are exactly the same technology.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: They are different wireless standards: Bluetooth links nearby devices, while Wi-Fi connects devices to a network over longer ranges."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The 'CC' field in an email sends a copy of the message to additional recipients.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: CC stands for 'carbon copy'; everyone in the CC field receives a copy of the email."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A 'bug' in software means an insect is trapped inside the computer.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A software bug is an error in a program's code; the term was popularized after a moth was found in an early computer."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A screenshot is an image of what is currently shown on a screen.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Taking a screenshot captures the current contents of the display as an image file."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The 'HTTP' at the start of a web address stands for 'High Tech Transfer Protocol'.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: HTTP stands for HyperText Transfer Protocol, the protocol used to load web pages."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A QR code can be scanned with a smartphone camera.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A QR code is a square barcode that smartphone cameras can scan to open links or read information."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'AI' stands for 'Automatic Internet'.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: AI stands for Artificial Intelligence, technology that lets computers perform tasks that normally require human intelligence."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A strong password helps protect an account from unauthorized access.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Passwords verify a user's identity; long, unique passwords make accounts much harder to break into."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The first electronic computers were small enough to fit in a pocket.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Early computers like ENIAC filled entire rooms and weighed many tons; pocket-sized computing came decades later."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What does CPU stand for? (1) Central Processing Unit (2) Computer Personal Unit (3) Central Program Utility (4) Control Processing Unit","acceptedAnswer":{"@type":"Answer","text":"1. Central Processing Unit — Explanation: The CPU executes a program's instructions."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which company created the Android operating system? (1) Samsung (2) Google (3) Apple (4) Microsoft","acceptedAnswer":{"@type":"Answer","text":"2. Google — Explanation: Google acquired Android Inc. in 2005 and now develops the OS."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What does 'HTTP' transfer? (1) Encrypted keys (2) Radio signals (3) Hypertext (4) Hardware","acceptedAnswer":{"@type":"Answer","text":"3. Hypertext — Explanation: HTTP is the Hypertext Transfer Protocol used by the web."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which of these is a version control system? (1) Docker (2) Nginx (3) Redis (4) Git","acceptedAnswer":{"@type":"Answer","text":"4. Git — Explanation: Git tracks changes to source code; the others solve different problems."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What does 'open source' software mean? (1) Its source code is publicly available (2) It is always free of bugs (3) It runs only on Linux (4) It cannot be sold commercially","acceptedAnswer":{"@type":"Answer","text":"1. Its source code is publicly available — Explanation: Open source means the source code is published under a licence allowing inspection and reuse."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which unit is largest? (1) Kilobyte (2) Terabyte (3) Gigabyte (4) Megabyte","acceptedAnswer":{"@type":"Answer","text":"2. Terabyte — Explanation: Kilobyte \u003c Megabyte \u003c Gigabyte \u003c Terabyte."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What does 'RAM' stand for?","acceptedAnswer":{"@type":"Answer","text":"Random Access Memory — Explanation: RAM is fast, volatile working memory."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What programming language is primarily used to style web pages?","acceptedAnswer":{"@type":"Answer","text":"CSS — Explanation: CSS, Cascading Style Sheets, controls presentation."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What does 'URL' stand for?","acceptedAnswer":{"@type":"Answer","text":"Uniform Resource Locator — Explanation: A URL is the address of a resource on the web."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which company makes the iPhone?","acceptedAnswer":{"@type":"Answer","text":"Apple / Apple Inc — Explanation: Apple released the first iPhone in 2007."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What does 'AI' stand for?","acceptedAnswer":{"@type":"Answer","text":"Artificial Intelligence — Explanation: Artificial intelligence refers to systems performing tasks that normally require human intelligence."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the name of the network protocol that assigns IP addresses automatically?","acceptedAnswer":{"@type":"Answer","text":"DHCP — Explanation: DHCP, the Dynamic Host Configuration Protocol."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/?lang=en">← All sets</a>
   <span class="cat-badge">IT &amp; Tech</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">If the app is installed, ‘Open in the app’ opens this set directly.</p>
     <div class="tf-line">
       <span>Don’t have the app yet?</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">Get it on App Store</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.en.it-tech.tech">Get it on App Store</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>43 more cards are in the app. If you have it, the button below opens this set; after installing, come back to this page and tap it again.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.en.it-tech.tech">Open this set in the app</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">Get it on App Store</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.en.it-tech.tech">Get it on App Store</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">Looks like the app isn&#x27;t installed. Get it on App Store, then come back and tap again.</p>
     </div>
-    <p class="lock">Answers &amp; explanations are not in this page; they load only when you answer. View the full content in the app or download files.</p>
+    <p class="lock">Every card&#x27;s answer and explanation is under &#x27;All cards&#x27; below. The same content is in the download files, which open in the app.</p>
     <p class="dl-line">Files:
       <a href="seed.en.it-tech.tech.swiq" download="seed.en.it-tech.tech.swiq">Download .swiq</a> ·
       <a href="seed.en.it-tech.tech.json" download="seed.en.it-tech.tech.json">Download .json</a> ·
       <a href="/format/">Format</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">All 48 cards</h2>
+    <p class="sub">Tap a card to show its answer.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> CPU stands for Central Processing Unit.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> CPU is short for Central Processing Unit, the main processor of a computer.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;www&#x27; stands for World Wide Web.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> www stands for World Wide Web, the system of web pages on the internet.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> Email addresses usually contain the &#x27;@&#x27; symbol.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> An email address places the &#x27;@&#x27; symbol between the user name and the domain.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> Wi-Fi lets devices connect to the internet without cables.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Wi-Fi uses radio signals to connect devices to a network without wires.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 1 gigabyte (GB) is larger than 1 megabyte (MB).</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> 1 GB is about 1,000 MB, so it is much larger than 1 MB.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> Android and iOS are operating systems for smartphones.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Android (Google) and iOS (Apple) are the two most widely used smartphone operating systems.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> RAM keeps all its data even after the computer is turned off.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> RAM is volatile memory; its contents are lost when the power is off.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> HTML is an antivirus program.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> HTML is a markup language used to build web pages, not an antivirus program.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> One byte is smaller than one bit.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> One byte equals eight bits, so a byte is larger than a bit.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> iOS is an operating system made by Google.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> iOS is made by Apple; Google makes Android.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> A &#x27;URL&#x27; is a type of computer virus.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A URL is a web address that points to a page or file, not a virus.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> The internet was invented in the year 1500.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The internet grew out of networks developed in the 20th century, not in 1500.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> A mouse and a keyboard are input devices.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Input devices like the mouse and keyboard send information from the user into the computer.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> A computer virus is a biological illness that can infect people.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A computer virus is malicious software that spreads between computers; it cannot infect people.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> Google is a widely used internet search engine.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Google is the world&#x27;s most widely used search engine for finding information on the web.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> A firewall is a physical wall built to keep computers warm.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A firewall is security software or hardware that blocks unauthorized network traffic.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> PDF is a common file format for documents.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> PDF (Portable Document Format) is widely used to share documents that look the same on any device.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> Cloud storage keeps your files in actual clouds in the sky.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Cloud storage saves files on remote servers in data centers, accessed over the internet.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> Bluetooth connects devices wirelessly over short distances.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Bluetooth uses short-range radio waves to link devices like headphones and phones without cables.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> Deleting a file always destroys it instantly beyond any recovery.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Deleted files often go to a recycle bin first, and even afterwards they can sometimes be recovered with special tools.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> USB stands for Universal Serial Bus.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> USB (Universal Serial Bus) is a standard for connecting devices and transferring data and power.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> Private (incognito) browsing makes you completely anonymous on the internet.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Incognito mode only stops the browser from saving your local history; websites and network providers can still see your activity.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> A web browser is a program used to visit websites.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Browsers such as Chrome, Safari, and Firefox display web pages and let you navigate the internet.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> A megapixel measures how loud a speaker can be.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A megapixel is one million pixels and measures image resolution, not loudness.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> Computers ultimately store data as ones and zeros.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> All digital data is stored in binary form, using only the digits 1 and 0.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> Linux is a type of computer hardware.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Linux is an operating system, like Windows or macOS, not a piece of hardware.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> An SSD has no spinning parts, unlike a traditional hard disk drive.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> An SSD stores data on flash memory chips with no moving parts, which makes it faster and more durable than a spinning hard disk.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> Bluetooth and Wi-Fi are exactly the same technology.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> They are different wireless standards: Bluetooth links nearby devices, while Wi-Fi connects devices to a network over longer ranges.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> The &#x27;CC&#x27; field in an email sends a copy of the message to additional recipients.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> CC stands for &#x27;carbon copy&#x27;; everyone in the CC field receives a copy of the email.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> A &#x27;bug&#x27; in software means an insect is trapped inside the computer.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A software bug is an error in a program&#x27;s code; the term was popularized after a moth was found in an early computer.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> A screenshot is an image of what is currently shown on a screen.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Taking a screenshot captures the current contents of the display as an image file.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> The &#x27;HTTP&#x27; at the start of a web address stands for &#x27;High Tech Transfer Protocol&#x27;.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> HTTP stands for HyperText Transfer Protocol, the protocol used to load web pages.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> A QR code can be scanned with a smartphone camera.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A QR code is a square barcode that smartphone cameras can scan to open links or read information.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;AI&#x27; stands for &#x27;Automatic Internet&#x27;.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> AI stands for Artificial Intelligence, technology that lets computers perform tasks that normally require human intelligence.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> A strong password helps protect an account from unauthorized access.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Passwords verify a user&#x27;s identity; long, unique passwords make accounts much harder to break into.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> The first electronic computers were small enough to fit in a pocket.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Early computers like ENIAC filled entire rooms and weighed many tons; pocket-sized computing came decades later.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> What does CPU stand for?</p><ol class="clist-choices"><li>Central Processing Unit</li><li>Computer Personal Unit</li><li>Central Program Utility</li><li>Control Processing Unit</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 1. Central Processing Unit</p><p class="clist-expl"><b>Explanation</b> The CPU executes a program&#x27;s instructions.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which company created the Android operating system?</p><ol class="clist-choices"><li>Samsung</li><li>Google</li><li>Apple</li><li>Microsoft</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 2. Google</p><p class="clist-expl"><b>Explanation</b> Google acquired Android Inc. in 2005 and now develops the OS.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> What does &#x27;HTTP&#x27; transfer?</p><ol class="clist-choices"><li>Encrypted keys</li><li>Radio signals</li><li>Hypertext</li><li>Hardware</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 3. Hypertext</p><p class="clist-expl"><b>Explanation</b> HTTP is the Hypertext Transfer Protocol used by the web.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which of these is a version control system?</p><ol class="clist-choices"><li>Docker</li><li>Nginx</li><li>Redis</li><li>Git</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4. Git</p><p class="clist-expl"><b>Explanation</b> Git tracks changes to source code; the others solve different problems.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> What does &#x27;open source&#x27; software mean?</p><ol class="clist-choices"><li>Its source code is publicly available</li><li>It is always free of bugs</li><li>It runs only on Linux</li><li>It cannot be sold commercially</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 1. Its source code is publicly available</p><p class="clist-expl"><b>Explanation</b> Open source means the source code is published under a licence allowing inspection and reuse.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which unit is largest?</p><ol class="clist-choices"><li>Kilobyte</li><li>Terabyte</li><li>Gigabyte</li><li>Megabyte</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 2. Terabyte</p><p class="clist-expl"><b>Explanation</b> Kilobyte &lt; Megabyte &lt; Gigabyte &lt; Terabyte.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What does &#x27;RAM&#x27; stand for?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Random Access Memory</p><p class="clist-expl"><b>Explanation</b> RAM is fast, volatile working memory.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What programming language is primarily used to style web pages?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> CSS</p><p class="clist-expl"><b>Explanation</b> CSS, Cascading Style Sheets, controls presentation.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What does &#x27;URL&#x27; stand for?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Uniform Resource Locator</p><p class="clist-expl"><b>Explanation</b> A URL is the address of a resource on the web.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">Short answer</span> Which company makes the iPhone?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Apple <span class="also">(also accepted: Apple Inc)</span></p><p class="clist-expl"><b>Explanation</b> Apple released the first iPhone in 2007.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What does &#x27;AI&#x27; stand for?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Artificial Intelligence</p><p class="clist-expl"><b>Explanation</b> Artificial intelligence refers to systems performing tasks that normally require human intelligence.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the name of the network protocol that assigns IP addresses automatically?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> DHCP</p><p class="clist-expl"><b>Explanation</b> DHCP, the Dynamic Host Configuration Protocol.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="Content review">
     <h2>Content review</h2>

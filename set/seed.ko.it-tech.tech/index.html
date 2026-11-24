@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>IT·기술 상식 퀴즈 | Swiq</title>
-<meta name="description" content="컴퓨터와 인터넷 기초 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="컴퓨터와 인터넷 기초 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="IT·기술 상식 퀴즈 | Swiq">
-<meta property="og:description" content="컴퓨터와 인터넷 기초 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="컴퓨터와 인터넷 기초 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.it-tech.tech/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.it-tech.tech.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="IT·기술 상식 퀴즈 | Swiq">
-<meta name="twitter:description" content="컴퓨터와 인터넷 기초 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="컴퓨터와 인터넷 기초 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.it-tech.tech.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"IT·기술 상식","description":"컴퓨터와 인터넷 기초 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.it-tech.tech/","inLanguage":"ko","about":{"@type":"Thing","name":"IT·기술"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"컴퓨터에서 CPU는 '중앙처리장치'를 뜻한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: CPU는 Central Processing Unit의 약자로 중앙처리장치를 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'www'는 월드 와이드 웹(World Wide Web)의 약자다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: www는 World Wide Web의 약자로, 인터넷상의 웹 서비스를 가리킵니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"이메일 주소에는 보통 '@' 기호가 들어간다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 이메일 주소는 사용자명과 도메인 사이에 '@' 기호를 넣습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"저장 용량 단위에서 1GB는 1MB보다 크다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1GB는 약 1,000MB에 해당해 1MB보다 훨씬 큽니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"와이파이(Wi-Fi)는 무선으로 인터넷에 연결하는 기술이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 와이파이는 케이블 없이 전파로 기기를 인터넷에 연결하는 무선 통신 기술입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"스마트폰 운영체제로 안드로이드와 iOS가 널리 쓰인다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 안드로이드(구글)와 iOS(애플)가 대표적인 스마트폰 운영체제입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"CPU는 '중앙 저장 장치'의 약자다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: CPU는 중앙 '처리' 장치입니다. 저장은 메모리나 디스크가 담당합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"RAM에 저장된 내용은 전원을 꺼도 그대로 유지된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: RAM은 휘발성 메모리라 전원이 꺼지면 저장된 내용이 사라집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1바이트(Byte)는 1비트(bit)보다 작다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 1바이트는 8비트로 이루어져 있어 1비트보다 큽니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"HTML은 컴퓨터를 바이러스로부터 지키는 백신 프로그램이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: HTML은 웹 문서를 작성하는 언어(마크업 언어)로, 백신 프로그램이 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"iOS는 구글이 만든 운영체제다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: iOS는 애플이 만든 아이폰용 운영체제입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인터넷과 웹(WWW)은 완전히 같은 말로 차이가 전혀 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 인터넷은 컴퓨터들을 잇는 통신망 전체이고, 웹은 그 위에서 동작하는 서비스의 하나입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"USB는 컴퓨터와 주변기기를 연결하는 표준 연결 규격이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: USB(Universal Serial Bus)는 키보드, 마우스, 저장장치 등을 연결하는 표준 규격입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"모니터는 데이터를 영구히 저장하는 저장 장치다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 모니터는 화면을 보여주는 출력 장치입니다. 저장은 하드디스크나 SSD가 담당합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"블루투스는 가까운 거리의 기기를 무선으로 연결하는 기술이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 블루투스는 이어폰, 스피커 등 근거리 기기를 케이블 없이 연결하는 무선 통신 기술입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"엑셀(Excel)은 사진을 편집하는 그래픽 프로그램이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 엑셀은 표 계산과 데이터 정리에 쓰는 스프레드시트 프로그램입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"웹 주소의 'https'에서 s는 보안이 강화된 통신을 뜻한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: https의 s는 secure의 약자로, 주고받는 데이터를 암호화해 보호하는 방식입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"비밀번호는 짧고 단순할수록 안전하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 비밀번호는 길고 문자·숫자·기호를 섞어 복잡하게 만들수록 추측하기 어려워 안전합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"디지털 화면을 이루는 가장 작은 점 단위를 픽셀이라고 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 픽셀(화소)은 화면 이미지를 구성하는 최소 단위의 점입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"카페 등의 공용 와이파이는 집에서 쓰는 개인 와이파이보다 항상 더 안전하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 공용 와이파이는 누구나 접속할 수 있어 정보 탈취 위험이 있으므로 개인 와이파이보다 안전하다고 볼 수 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"SSD는 하드디스크(HDD)보다 일반적으로 데이터를 읽고 쓰는 속도가 빠르다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: SSD는 회전하는 원판 없이 반도체에 저장하므로 HDD보다 속도가 훨씬 빠릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"URL은 컴퓨터 내부 부품의 이름이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: URL은 웹 페이지의 위치를 나타내는 인터넷 주소입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"QR코드는 카메라로 찍어 정보를 읽을 수 있는 격자무늬 코드다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: QR코드는 흑백 격자무늬에 주소나 정보를 담아 카메라로 스캔해 읽는 2차원 코드입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"저장 용량 단위에서 1TB는 1GB보다 작다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 1TB는 약 1,000GB에 해당해 1GB보다 훨씬 큰 단위입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"컴퓨터 바이러스는 프로그램 형태로 다른 파일에 스스로를 복제해 퍼질 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 컴퓨터 바이러스는 자신을 복제해 다른 파일이나 컴퓨터로 퍼지는 악성 프로그램입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"캡차(CAPTCHA)는 컴퓨터의 처리 속도를 높여 주는 프로그램이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 캡차는 접속자가 자동 프로그램(봇)이 아니라 사람인지 확인하기 위한 테스트입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"클라우드 저장소는 인터넷을 통해 파일을 원격 서버에 보관하는 서비스다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 클라우드 저장소는 내 기기가 아닌 인터넷상의 서버에 파일을 저장해 어디서든 접근하게 해 줍니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소프트웨어는 손으로 만질 수 있는 컴퓨터 부품을 뜻한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 소프트웨어는 프로그램과 데이터를 뜻하며, 만질 수 있는 부품은 하드웨어입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"이진법은 0과 1 두 개의 숫자만 사용하는 수 체계다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 컴퓨터는 0과 1만 쓰는 이진법으로 모든 데이터를 표현하고 처리합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"모르는 사람이 보낸 이메일 첨부파일은 안전하므로 바로 열어도 된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 출처가 불분명한 첨부파일에는 악성코드가 숨어 있을 수 있어 함부로 열면 안 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"GPS는 인공위성 신호를 이용해 현재 위치를 파악하는 시스템이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: GPS는 여러 인공위성의 신호를 받아 지구상의 위치를 계산하는 위성 항법 시스템입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다운로드는 내 컴퓨터의 파일을 인터넷 서버로 올려 보내는 것을 뜻한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 다운로드는 서버의 파일을 내 기기로 받아오는 것이고, 올려 보내는 것은 업로드입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"스팸 메일은 받는 사람이 원하지 않는데도 무더기로 보내지는 광고성 메일이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 스팸 메일은 수신자의 동의 없이 대량으로 발송되는 광고·홍보성 메일을 말합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"PDF는 동영상을 저장하는 파일 형식이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: PDF는 어떤 기기에서든 같은 모양으로 보이도록 만든 문서 파일 형식입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"리눅스는 서버 컴퓨터에서 널리 쓰이는 운영체제다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 리눅스는 무료로 공개된 오픈소스 운영체제로, 전 세계 서버에서 폭넓게 사용됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"컴퓨터를 재부팅하면 하드디스크에 저장된 모든 파일이 삭제된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 재부팅해도 하드디스크나 SSD에 저장된 파일은 그대로 남습니다. 사라지는 것은 RAM의 임시 데이터입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"CPU는 무엇의 약자일까요? (1) 중앙처리장치 (2) 중앙저장장치 (3) 고속연산기 (4) 제어전송장치","acceptedAnswer":{"@type":"Answer","text":"1. 중앙처리장치 — 해설: Central Processing Unit, 곧 중앙처리장치입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"안드로이드 운영체제를 만든 회사는? (1) 삼성 (2) 구글 (3) 애플 (4) 마이크로소프트","acceptedAnswer":{"@type":"Answer","text":"2. 구글 — 해설: 구글이 2005년 안드로이드를 인수해 개발하고 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다음 중 저장 용량이 가장 큰 단위는? (1) 메가바이트 (2) 킬로바이트 (3) 테라바이트 (4) 기가바이트","acceptedAnswer":{"@type":"Answer","text":"3. 테라바이트 — 해설: KB \u003c MB \u003c GB \u003c TB 순입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소스 코드가 공개되어 누구나 살펴보고 고칠 수 있는 소프트웨어를? (1) 프리웨어 (2) 셰어웨어 (3) 번들웨어 (4) 오픈소스","acceptedAnswer":{"@type":"Answer","text":"4. 오픈소스 — 해설: 오픈소스는 소스 공개와 재사용 허용이 핵심입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"여러 사람이 코드 변경 이력을 관리할 때 쓰는 도구는? (1) 깃(Git) (2) 도커 (3) 엔진엑스 (4) 레디스","acceptedAnswer":{"@type":"Answer","text":"1. 깃(Git) — 해설: Git은 분산 버전 관리 시스템입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"컴퓨터가 켜져 있을 때만 내용이 유지되는 기억장치는? (1) USB 메모리 (2) RAM (3) SSD (4) HDD","acceptedAnswer":{"@type":"Answer","text":"2. RAM — 해설: RAM은 휘발성이라 전원이 꺼지면 내용이 사라집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"웹 페이지의 주소를 뜻하는 세 글자 영어 약자는?","acceptedAnswer":{"@type":"Answer","text":"URL — 해설: Uniform Resource Locator입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"웹 페이지의 모양과 색을 꾸미는 데 쓰는 언어는?","acceptedAnswer":{"@type":"Answer","text":"CSS — 해설: Cascading Style Sheets입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인공지능을 뜻하는 두 글자 영어 약자는?","acceptedAnswer":{"@type":"Answer","text":"AI — 해설: Artificial Intelligence입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"아이폰을 만드는 회사는?","acceptedAnswer":{"@type":"Answer","text":"애플 / Apple — 해설: 2007년 첫 아이폰을 출시했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1바이트는 몇 비트일까요? (숫자만)","acceptedAnswer":{"@type":"Answer","text":"8 / 여덟 / 8비트 — 해설: 1바이트 = 8비트입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"프로그램끼리 주고받는 규약을 뜻하는 세 글자 영어 약자는?","acceptedAnswer":{"@type":"Answer","text":"API — 해설: Application Programming Interface입니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">IT·기술</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.it-tech.tech">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.it-tech.tech">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.it-tech.tech">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.it-tech.tech.swiq" download="seed.ko.it-tech.tech.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.it-tech.tech.json" download="seed.ko.it-tech.tech.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 컴퓨터에서 CPU는 &#x27;중앙처리장치&#x27;를 뜻한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> CPU는 Central Processing Unit의 약자로 중앙처리장치를 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;www&#x27;는 월드 와이드 웹(World Wide Web)의 약자다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> www는 World Wide Web의 약자로, 인터넷상의 웹 서비스를 가리킵니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 이메일 주소에는 보통 &#x27;@&#x27; 기호가 들어간다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 이메일 주소는 사용자명과 도메인 사이에 &#x27;@&#x27; 기호를 넣습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 저장 용량 단위에서 1GB는 1MB보다 크다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1GB는 약 1,000MB에 해당해 1MB보다 훨씬 큽니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 와이파이(Wi-Fi)는 무선으로 인터넷에 연결하는 기술이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 와이파이는 케이블 없이 전파로 기기를 인터넷에 연결하는 무선 통신 기술입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 스마트폰 운영체제로 안드로이드와 iOS가 널리 쓰인다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 안드로이드(구글)와 iOS(애플)가 대표적인 스마트폰 운영체제입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> CPU는 &#x27;중앙 저장 장치&#x27;의 약자다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> CPU는 중앙 &#x27;처리&#x27; 장치입니다. 저장은 메모리나 디스크가 담당합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> RAM에 저장된 내용은 전원을 꺼도 그대로 유지된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> RAM은 휘발성 메모리라 전원이 꺼지면 저장된 내용이 사라집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 1바이트(Byte)는 1비트(bit)보다 작다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 1바이트는 8비트로 이루어져 있어 1비트보다 큽니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> HTML은 컴퓨터를 바이러스로부터 지키는 백신 프로그램이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> HTML은 웹 문서를 작성하는 언어(마크업 언어)로, 백신 프로그램이 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> iOS는 구글이 만든 운영체제다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> iOS는 애플이 만든 아이폰용 운영체제입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 인터넷과 웹(WWW)은 완전히 같은 말로 차이가 전혀 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 인터넷은 컴퓨터들을 잇는 통신망 전체이고, 웹은 그 위에서 동작하는 서비스의 하나입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> USB는 컴퓨터와 주변기기를 연결하는 표준 연결 규격이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> USB(Universal Serial Bus)는 키보드, 마우스, 저장장치 등을 연결하는 표준 규격입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 모니터는 데이터를 영구히 저장하는 저장 장치다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 모니터는 화면을 보여주는 출력 장치입니다. 저장은 하드디스크나 SSD가 담당합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 블루투스는 가까운 거리의 기기를 무선으로 연결하는 기술이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 블루투스는 이어폰, 스피커 등 근거리 기기를 케이블 없이 연결하는 무선 통신 기술입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 엑셀(Excel)은 사진을 편집하는 그래픽 프로그램이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 엑셀은 표 계산과 데이터 정리에 쓰는 스프레드시트 프로그램입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 웹 주소의 &#x27;https&#x27;에서 s는 보안이 강화된 통신을 뜻한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> https의 s는 secure의 약자로, 주고받는 데이터를 암호화해 보호하는 방식입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 비밀번호는 짧고 단순할수록 안전하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 비밀번호는 길고 문자·숫자·기호를 섞어 복잡하게 만들수록 추측하기 어려워 안전합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 디지털 화면을 이루는 가장 작은 점 단위를 픽셀이라고 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 픽셀(화소)은 화면 이미지를 구성하는 최소 단위의 점입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 카페 등의 공용 와이파이는 집에서 쓰는 개인 와이파이보다 항상 더 안전하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 공용 와이파이는 누구나 접속할 수 있어 정보 탈취 위험이 있으므로 개인 와이파이보다 안전하다고 볼 수 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> SSD는 하드디스크(HDD)보다 일반적으로 데이터를 읽고 쓰는 속도가 빠르다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> SSD는 회전하는 원판 없이 반도체에 저장하므로 HDD보다 속도가 훨씬 빠릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> URL은 컴퓨터 내부 부품의 이름이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> URL은 웹 페이지의 위치를 나타내는 인터넷 주소입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> QR코드는 카메라로 찍어 정보를 읽을 수 있는 격자무늬 코드다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> QR코드는 흑백 격자무늬에 주소나 정보를 담아 카메라로 스캔해 읽는 2차원 코드입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 저장 용량 단위에서 1TB는 1GB보다 작다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 1TB는 약 1,000GB에 해당해 1GB보다 훨씬 큰 단위입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 컴퓨터 바이러스는 프로그램 형태로 다른 파일에 스스로를 복제해 퍼질 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 컴퓨터 바이러스는 자신을 복제해 다른 파일이나 컴퓨터로 퍼지는 악성 프로그램입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 캡차(CAPTCHA)는 컴퓨터의 처리 속도를 높여 주는 프로그램이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 캡차는 접속자가 자동 프로그램(봇)이 아니라 사람인지 확인하기 위한 테스트입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 클라우드 저장소는 인터넷을 통해 파일을 원격 서버에 보관하는 서비스다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 클라우드 저장소는 내 기기가 아닌 인터넷상의 서버에 파일을 저장해 어디서든 접근하게 해 줍니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 소프트웨어는 손으로 만질 수 있는 컴퓨터 부품을 뜻한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 소프트웨어는 프로그램과 데이터를 뜻하며, 만질 수 있는 부품은 하드웨어입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 이진법은 0과 1 두 개의 숫자만 사용하는 수 체계다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 컴퓨터는 0과 1만 쓰는 이진법으로 모든 데이터를 표현하고 처리합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 모르는 사람이 보낸 이메일 첨부파일은 안전하므로 바로 열어도 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 출처가 불분명한 첨부파일에는 악성코드가 숨어 있을 수 있어 함부로 열면 안 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> GPS는 인공위성 신호를 이용해 현재 위치를 파악하는 시스템이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> GPS는 여러 인공위성의 신호를 받아 지구상의 위치를 계산하는 위성 항법 시스템입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 다운로드는 내 컴퓨터의 파일을 인터넷 서버로 올려 보내는 것을 뜻한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 다운로드는 서버의 파일을 내 기기로 받아오는 것이고, 올려 보내는 것은 업로드입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 스팸 메일은 받는 사람이 원하지 않는데도 무더기로 보내지는 광고성 메일이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 스팸 메일은 수신자의 동의 없이 대량으로 발송되는 광고·홍보성 메일을 말합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> PDF는 동영상을 저장하는 파일 형식이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> PDF는 어떤 기기에서든 같은 모양으로 보이도록 만든 문서 파일 형식입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 리눅스는 서버 컴퓨터에서 널리 쓰이는 운영체제다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 리눅스는 무료로 공개된 오픈소스 운영체제로, 전 세계 서버에서 폭넓게 사용됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 컴퓨터를 재부팅하면 하드디스크에 저장된 모든 파일이 삭제된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 재부팅해도 하드디스크나 SSD에 저장된 파일은 그대로 남습니다. 사라지는 것은 RAM의 임시 데이터입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> CPU는 무엇의 약자일까요?</p><ol class="clist-choices"><li>중앙처리장치</li><li>중앙저장장치</li><li>고속연산기</li><li>제어전송장치</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 중앙처리장치</p><p class="clist-expl"><b>해설</b> Central Processing Unit, 곧 중앙처리장치입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 안드로이드 운영체제를 만든 회사는?</p><ol class="clist-choices"><li>삼성</li><li>구글</li><li>애플</li><li>마이크로소프트</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 구글</p><p class="clist-expl"><b>해설</b> 구글이 2005년 안드로이드를 인수해 개발하고 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 다음 중 저장 용량이 가장 큰 단위는?</p><ol class="clist-choices"><li>메가바이트</li><li>킬로바이트</li><li>테라바이트</li><li>기가바이트</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 테라바이트</p><p class="clist-expl"><b>해설</b> KB &lt; MB &lt; GB &lt; TB 순입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 소스 코드가 공개되어 누구나 살펴보고 고칠 수 있는 소프트웨어를?</p><ol class="clist-choices"><li>프리웨어</li><li>셰어웨어</li><li>번들웨어</li><li>오픈소스</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 오픈소스</p><p class="clist-expl"><b>해설</b> 오픈소스는 소스 공개와 재사용 허용이 핵심입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 여러 사람이 코드 변경 이력을 관리할 때 쓰는 도구는?</p><ol class="clist-choices"><li>깃(Git)</li><li>도커</li><li>엔진엑스</li><li>레디스</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 깃(Git)</p><p class="clist-expl"><b>해설</b> Git은 분산 버전 관리 시스템입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 컴퓨터가 켜져 있을 때만 내용이 유지되는 기억장치는?</p><ol class="clist-choices"><li>USB 메모리</li><li>RAM</li><li>SSD</li><li>HDD</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. RAM</p><p class="clist-expl"><b>해설</b> RAM은 휘발성이라 전원이 꺼지면 내용이 사라집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> 웹 페이지의 주소를 뜻하는 세 글자 영어 약자는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> URL</p><p class="clist-expl"><b>해설</b> Uniform Resource Locator입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> 웹 페이지의 모양과 색을 꾸미는 데 쓰는 언어는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> CSS</p><p class="clist-expl"><b>해설</b> Cascading Style Sheets입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> 인공지능을 뜻하는 두 글자 영어 약자는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> AI</p><p class="clist-expl"><b>해설</b> Artificial Intelligence입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> 아이폰을 만드는 회사는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 애플 <span class="also">(함께 인정: Apple)</span></p><p class="clist-expl"><b>해설</b> 2007년 첫 아이폰을 출시했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> 1바이트는 몇 비트일까요? (숫자만)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 8 <span class="also">(함께 인정: 여덟, 8비트)</span></p><p class="clist-expl"><b>해설</b> 1바이트 = 8비트입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> 프로그램끼리 주고받는 규약을 뜻하는 세 글자 영어 약자는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> API</p><p class="clist-expl"><b>해설</b> Application Programming Interface입니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

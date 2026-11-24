@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>영단어 고급 회상 문제 | 영단어 개념 점검 · Swiq</title>
-<meta name="description" content="고급 어휘를 뜻으로 떠올려 입력. 개념 점검 36문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta name="description" content="고급 어휘를 뜻으로 떠올려 입력. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="영단어 고급 회상 문제 | 영단어 개념 점검 · Swiq">
-<meta property="og:description" content="고급 어휘를 뜻으로 떠올려 입력. 개념 점검 36문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta property="og:description" content="고급 어휘를 뜻으로 떠올려 입력. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.english-vocab.recall-advanced/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.english-vocab.recall-advanced.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="영단어 고급 회상 문제 | 영단어 개념 점검 · Swiq">
-<meta name="twitter:description" content="고급 어휘를 뜻으로 떠올려 입력. 개념 점검 36문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta name="twitter:description" content="고급 어휘를 뜻으로 떠올려 입력. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.english-vocab.recall-advanced.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"영단어 고급 회상","description":"고급 어휘를 뜻으로 떠올려 입력. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.english-vocab.recall-advanced/","inLanguage":"ko","about":{"@type":"Thing","name":"영어 어휘"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"'뜻이 분명하지 않은, 모호한'을 뜻하는 영어 형용사를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"ambiguous / vague / obscure / equivocal — 해설: ambiguous와 equivocal은 여러 해석이 가능한 모호함, vague와 obscure는 불명확함을 나타낼 수 있습니다. 이 넓은 뜻풀이에서는 네 단어를 인정하지만 모든 문맥에서 같은 뜻은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'쉽게 뜻을 굽히거나 포기하지 않는'을 뜻하는 영어 형용사를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"stubborn / persistent / tenacious / obstinate — 해설: stubborn과 obstinate는 고집스럽게 뜻을 굽히지 않는 성향, persistent와 tenacious는 끈질기게 계속하는 성향을 나타낼 수 있습니다. 이 문항에서는 네 단어를 인정합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'풍부한, 많은'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"abundant / plentiful / ample — 해설: abundant는 넉넉하고 풍부하게 존재하는 상태를 뜻합니다. plentiful, ample도 정답으로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'영구적이지 않은, 일시적인'을 뜻하는 영어 형용사를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"temporary / transient / transitory / momentary — 해설: temporary, transient, transitory는 일시적인 것을 뜻합니다. momentary는 그중 매우 짧은 순간에 초점을 두며, 이 문항의 넓은 뜻풀이에서도 인정합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'필수적인, 없어서는 안 될'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"essential / indispensable — 해설: essential은 꼭 필요하고 본질적인 것을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'분석하다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"analyze / analyse — 해설: analyze(영국식 analyse)는 대상을 나누어 자세히 살피는 것을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'중요한, 결정적인, 아주 중대한'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"crucial / critical — 해설: crucial은 결과를 좌우할 만큼 중대하고 결정적인 것을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'다른 것과 구별되는, 별개의'를 뜻하는 영어 형용사를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"distinct / separate — 해설: distinct와 separate 모두 구별되거나 별개임을 나타낼 수 있습니다. distinct의 분명하다는 뜻이 모든 문맥에서 separate와 같은 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'~을 유지하다, 지탱하다, 지속시키다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"sustain / maintain — 해설: sustain은 어떤 상태나 활동을 계속 유지·지탱하는 것을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'명백한, 분명한'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"obvious / apparent / evident — 해설: obvious는 누가 봐도 분명하고 뚜렷한 것을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'사람이나 단체를 돕기 위해 돈·물품 등을 기부하다'를 뜻하는 영어 동사의 원형을 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"contribute / donate — 해설: contribute와 donate 모두 돈이나 물품 등을 기부한다는 뜻으로 쓸 수 있습니다. contribute는 결과에 기여한다는 뜻도 있지만 모든 용법에서 donate와 바꿀 수 있는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'수량이나 시간이 대략, 약'이라는 뜻의 영어 부사를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"approximately / roughly / about — 해설: approximately, roughly, about은 정확한 수량이나 시간에 가깝다는 뜻입니다. 어떤 상태에 거의 이른다는 almost와 항상 바꿔 쓸 수는 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'설득하다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"persuade / convince — 해설: persuade는 상대가 어떤 일을 하도록 설득하는 것을 뜻합니다. convince도 정답으로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'평가하다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"evaluate / assess — 해설: evaluate는 가치나 수준을 따져 평가하는 것을 뜻합니다. assess도 정답입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"문맥에 따라 '정교한' 또는 '세련된'을 뜻하는 영어 형용사를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"sophisticated / refined / elaborate — 해설: sophisticated는 정교한 기술이나 세련된 취향, refined는 세련된 태도나 개선된 상태, elaborate는 세부가 정교한 것을 나타낼 수 있습니다. 이 문항은 두 뜻 중 하나에 맞는 단어를 인정하며 세 단어가 모든 문맥에서 같은 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'강화하다, 보강하다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"reinforce / strengthen — 해설: reinforce는 기존의 것을 더 튼튼하게 강화·보강하는 것을 뜻합니다. strengthen도 정답입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'가속하다, 속도를 높이다'를 뜻하는 영어 동사 원형 또는 구동사를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"accelerate / speed up — 해설: accelerate와 speed up은 속도를 높인다는 뜻입니다. speed up은 두 단어를 띄어 쓰는 구동사입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'동시에 일어나는'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"simultaneous / concurrent — 해설: simultaneous는 두 가지 이상의 일이 같은 시각에 일어나는 것을 뜻합니다. 부사형은 simultaneously입니다. concurrent도 정답으로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'주저하다, 망설이다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"hesitate / waver — 해설: hesitate는 결정을 내리지 못하고 머뭇거리는 것을 뜻합니다. 명사형은 hesitation입니다. waver도 정답으로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'보존하다, 지키다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"preserve / conserve — 해설: preserve는 훼손되지 않게 보존하는 것을 뜻합니다. conserve도 정답으로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'가혹한, 혹독한'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"harsh / severe — 해설: harsh는 날씨·처벌·말투 등이 가혹하고 혹독한 것을 나타냅니다. severe도 정답입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'번영하다, 번창하다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"prosper / thrive / flourish — 해설: prosper는 사업이나 나라가 잘되어 번창하는 것을 뜻합니다. thrive, flourish도 정답입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'가정하다, 추정하다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"assume / presume — 해설: assume은 확실한 근거 없이 그러리라 가정·추정하는 것을 뜻합니다. presume도 정답입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'드러내다, 폭로하다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"reveal / disclose — 해설: reveal은 숨겨져 있던 것을 드러내는 것을 뜻합니다. disclose도 정답으로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'통합하다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"integrate / unify / consolidate / merge — 해설: integrate는 여러 부분을 하나로 통합하는 것을 뜻합니다. 명사형은 integration입니다. unify, consolidate, merge도 정답으로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'엄청나게 큰, 거대한'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"enormous / immense / huge — 해설: enormous는 크기나 양이 엄청나게 큰 것을 나타냅니다. immense, huge도 정답입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'상황에 맞게 바뀔 수 있는, 융통성 있는'을 뜻하는 영어 형용사를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"flexible / adaptable — 해설: flexible과 adaptable은 상황에 맞게 바뀔 수 있음을 나타냅니다. flexible의 물체가 잘 구부러진다는 뜻까지 adaptable과 같은 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'말이나 일의 진행을 방해하다'를 뜻하는 영어 동사의 원형을 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"interrupt / disrupt / disturb — 해설: interrupt는 진행을 잠시 끊는 것, disrupt는 정상적인 진행을 흐트러뜨리는 것, disturb는 하던 일을 방해하는 것을 뜻할 수 있습니다. 이 넓은 발문에서는 모두 인정하지만 쓰임은 구별해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'뛰어난, 두드러진'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"outstanding / remarkable — 해설: outstanding은 보통보다 매우 뛰어난 것을, remarkable은 특별하여 주목할 만한 것을 나타냅니다. 이 문항에서는 두 단어를 인정하지만 remarkable이 항상 긍정적인 우수함을 뜻하는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'축적하다, 모으다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"accumulate / amass / collect / gather — 해설: accumulate는 시간이 지나며 조금씩 쌓아 모으는 것을 뜻합니다. amass, collect, gather도 정답으로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'겸손한'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"humble / modest — 해설: humble은 자신을 낮추는 겸손함을 나타냅니다. modest도 정답으로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'외부의 강요 없이 자발적으로 하는'을 뜻하는 영어 형용사를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"voluntary / spontaneous — 해설: voluntary는 강요받지 않고 스스로 하는 것, spontaneous는 강요나 사전 계획 없이 자연스럽게 나오는 것을 뜻할 수 있습니다. 이 문항에서는 둘 다 인정하며 계획 여부에 관한 뉘앙스는 구별합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'통찰(력)'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"insight — 해설: insight는 본질을 꿰뚫어 보는 통찰력을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'확장하다, 확대하다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"expand / extend / enlarge / broaden — 해설: expand는 크기나 범위를 넓혀 확장하는 것을 뜻합니다. 명사형은 expansion입니다. extend, enlarge, broaden도 정답으로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'고의적인, 의도적인'을 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"deliberate / intentional — 해설: deliberate는 우연이 아니라 일부러 하는 고의적인 것을 나타냅니다. intentional도 정답입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'극복하다'를 뜻하는 영단어를 입력하세요.","acceptedAnswer":{"@type":"Answer","text":"overcome / surmount — 해설: overcome은 어려움이나 장애물을 이겨 내는 것을 뜻합니다. surmount도 정답으로 인정됩니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">영어 어휘</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.english-vocab.recall-advanced">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.english-vocab.recall-advanced">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.english-vocab.recall-advanced">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.english-vocab.recall-advanced.swiq" download="seed.ko.english-vocab.recall-advanced.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.english-vocab.recall-advanced.json" download="seed.ko.english-vocab.recall-advanced.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;뜻이 분명하지 않은, 모호한&#x27;을 뜻하는 영어 형용사를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> ambiguous <span class="also">(함께 인정: vague, obscure, equivocal)</span></p><p class="clist-expl"><b>해설</b> ambiguous와 equivocal은 여러 해석이 가능한 모호함, vague와 obscure는 불명확함을 나타낼 수 있습니다. 이 넓은 뜻풀이에서는 네 단어를 인정하지만 모든 문맥에서 같은 뜻은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;쉽게 뜻을 굽히거나 포기하지 않는&#x27;을 뜻하는 영어 형용사를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> stubborn <span class="also">(함께 인정: persistent, tenacious, obstinate)</span></p><p class="clist-expl"><b>해설</b> stubborn과 obstinate는 고집스럽게 뜻을 굽히지 않는 성향, persistent와 tenacious는 끈질기게 계속하는 성향을 나타낼 수 있습니다. 이 문항에서는 네 단어를 인정합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;풍부한, 많은&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> abundant <span class="also">(함께 인정: plentiful, ample)</span></p><p class="clist-expl"><b>해설</b> abundant는 넉넉하고 풍부하게 존재하는 상태를 뜻합니다. plentiful, ample도 정답으로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;영구적이지 않은, 일시적인&#x27;을 뜻하는 영어 형용사를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> temporary <span class="also">(함께 인정: transient, transitory, momentary)</span></p><p class="clist-expl"><b>해설</b> temporary, transient, transitory는 일시적인 것을 뜻합니다. momentary는 그중 매우 짧은 순간에 초점을 두며, 이 문항의 넓은 뜻풀이에서도 인정합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;필수적인, 없어서는 안 될&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> essential <span class="also">(함께 인정: indispensable)</span></p><p class="clist-expl"><b>해설</b> essential은 꼭 필요하고 본질적인 것을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;분석하다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> analyze <span class="also">(함께 인정: analyse)</span></p><p class="clist-expl"><b>해설</b> analyze(영국식 analyse)는 대상을 나누어 자세히 살피는 것을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;중요한, 결정적인, 아주 중대한&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> crucial <span class="also">(함께 인정: critical)</span></p><p class="clist-expl"><b>해설</b> crucial은 결과를 좌우할 만큼 중대하고 결정적인 것을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;다른 것과 구별되는, 별개의&#x27;를 뜻하는 영어 형용사를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> distinct <span class="also">(함께 인정: separate)</span></p><p class="clist-expl"><b>해설</b> distinct와 separate 모두 구별되거나 별개임을 나타낼 수 있습니다. distinct의 분명하다는 뜻이 모든 문맥에서 separate와 같은 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;~을 유지하다, 지탱하다, 지속시키다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> sustain <span class="also">(함께 인정: maintain)</span></p><p class="clist-expl"><b>해설</b> sustain은 어떤 상태나 활동을 계속 유지·지탱하는 것을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;명백한, 분명한&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> obvious <span class="also">(함께 인정: apparent, evident)</span></p><p class="clist-expl"><b>해설</b> obvious는 누가 봐도 분명하고 뚜렷한 것을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;사람이나 단체를 돕기 위해 돈·물품 등을 기부하다&#x27;를 뜻하는 영어 동사의 원형을 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> contribute <span class="also">(함께 인정: donate)</span></p><p class="clist-expl"><b>해설</b> contribute와 donate 모두 돈이나 물품 등을 기부한다는 뜻으로 쓸 수 있습니다. contribute는 결과에 기여한다는 뜻도 있지만 모든 용법에서 donate와 바꿀 수 있는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;수량이나 시간이 대략, 약&#x27;이라는 뜻의 영어 부사를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> approximately <span class="also">(함께 인정: roughly, about)</span></p><p class="clist-expl"><b>해설</b> approximately, roughly, about은 정확한 수량이나 시간에 가깝다는 뜻입니다. 어떤 상태에 거의 이른다는 almost와 항상 바꿔 쓸 수는 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;설득하다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> persuade <span class="also">(함께 인정: convince)</span></p><p class="clist-expl"><b>해설</b> persuade는 상대가 어떤 일을 하도록 설득하는 것을 뜻합니다. convince도 정답으로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;평가하다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> evaluate <span class="also">(함께 인정: assess)</span></p><p class="clist-expl"><b>해설</b> evaluate는 가치나 수준을 따져 평가하는 것을 뜻합니다. assess도 정답입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">주관식</span> 문맥에 따라 &#x27;정교한&#x27; 또는 &#x27;세련된&#x27;을 뜻하는 영어 형용사를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> sophisticated <span class="also">(함께 인정: refined, elaborate)</span></p><p class="clist-expl"><b>해설</b> sophisticated는 정교한 기술이나 세련된 취향, refined는 세련된 태도나 개선된 상태, elaborate는 세부가 정교한 것을 나타낼 수 있습니다. 이 문항은 두 뜻 중 하나에 맞는 단어를 인정하며 세 단어가 모든 문맥에서 같은 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;강화하다, 보강하다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> reinforce <span class="also">(함께 인정: strengthen)</span></p><p class="clist-expl"><b>해설</b> reinforce는 기존의 것을 더 튼튼하게 강화·보강하는 것을 뜻합니다. strengthen도 정답입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;가속하다, 속도를 높이다&#x27;를 뜻하는 영어 동사 원형 또는 구동사를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> accelerate <span class="also">(함께 인정: speed up)</span></p><p class="clist-expl"><b>해설</b> accelerate와 speed up은 속도를 높인다는 뜻입니다. speed up은 두 단어를 띄어 쓰는 구동사입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;동시에 일어나는&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> simultaneous <span class="also">(함께 인정: concurrent)</span></p><p class="clist-expl"><b>해설</b> simultaneous는 두 가지 이상의 일이 같은 시각에 일어나는 것을 뜻합니다. 부사형은 simultaneously입니다. concurrent도 정답으로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;주저하다, 망설이다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> hesitate <span class="also">(함께 인정: waver)</span></p><p class="clist-expl"><b>해설</b> hesitate는 결정을 내리지 못하고 머뭇거리는 것을 뜻합니다. 명사형은 hesitation입니다. waver도 정답으로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;보존하다, 지키다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> preserve <span class="also">(함께 인정: conserve)</span></p><p class="clist-expl"><b>해설</b> preserve는 훼손되지 않게 보존하는 것을 뜻합니다. conserve도 정답으로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;가혹한, 혹독한&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> harsh <span class="also">(함께 인정: severe)</span></p><p class="clist-expl"><b>해설</b> harsh는 날씨·처벌·말투 등이 가혹하고 혹독한 것을 나타냅니다. severe도 정답입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;번영하다, 번창하다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> prosper <span class="also">(함께 인정: thrive, flourish)</span></p><p class="clist-expl"><b>해설</b> prosper는 사업이나 나라가 잘되어 번창하는 것을 뜻합니다. thrive, flourish도 정답입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;가정하다, 추정하다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> assume <span class="also">(함께 인정: presume)</span></p><p class="clist-expl"><b>해설</b> assume은 확실한 근거 없이 그러리라 가정·추정하는 것을 뜻합니다. presume도 정답입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;드러내다, 폭로하다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> reveal <span class="also">(함께 인정: disclose)</span></p><p class="clist-expl"><b>해설</b> reveal은 숨겨져 있던 것을 드러내는 것을 뜻합니다. disclose도 정답으로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;통합하다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> integrate <span class="also">(함께 인정: unify, consolidate, merge)</span></p><p class="clist-expl"><b>해설</b> integrate는 여러 부분을 하나로 통합하는 것을 뜻합니다. 명사형은 integration입니다. unify, consolidate, merge도 정답으로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;엄청나게 큰, 거대한&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> enormous <span class="also">(함께 인정: immense, huge)</span></p><p class="clist-expl"><b>해설</b> enormous는 크기나 양이 엄청나게 큰 것을 나타냅니다. immense, huge도 정답입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;상황에 맞게 바뀔 수 있는, 융통성 있는&#x27;을 뜻하는 영어 형용사를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> flexible <span class="also">(함께 인정: adaptable)</span></p><p class="clist-expl"><b>해설</b> flexible과 adaptable은 상황에 맞게 바뀔 수 있음을 나타냅니다. flexible의 물체가 잘 구부러진다는 뜻까지 adaptable과 같은 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;말이나 일의 진행을 방해하다&#x27;를 뜻하는 영어 동사의 원형을 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> interrupt <span class="also">(함께 인정: disrupt, disturb)</span></p><p class="clist-expl"><b>해설</b> interrupt는 진행을 잠시 끊는 것, disrupt는 정상적인 진행을 흐트러뜨리는 것, disturb는 하던 일을 방해하는 것을 뜻할 수 있습니다. 이 넓은 발문에서는 모두 인정하지만 쓰임은 구별해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;뛰어난, 두드러진&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> outstanding <span class="also">(함께 인정: remarkable)</span></p><p class="clist-expl"><b>해설</b> outstanding은 보통보다 매우 뛰어난 것을, remarkable은 특별하여 주목할 만한 것을 나타냅니다. 이 문항에서는 두 단어를 인정하지만 remarkable이 항상 긍정적인 우수함을 뜻하는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;축적하다, 모으다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> accumulate <span class="also">(함께 인정: amass, collect, gather)</span></p><p class="clist-expl"><b>해설</b> accumulate는 시간이 지나며 조금씩 쌓아 모으는 것을 뜻합니다. amass, collect, gather도 정답으로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;겸손한&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> humble <span class="also">(함께 인정: modest)</span></p><p class="clist-expl"><b>해설</b> humble은 자신을 낮추는 겸손함을 나타냅니다. modest도 정답으로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;외부의 강요 없이 자발적으로 하는&#x27;을 뜻하는 영어 형용사를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> voluntary <span class="also">(함께 인정: spontaneous)</span></p><p class="clist-expl"><b>해설</b> voluntary는 강요받지 않고 스스로 하는 것, spontaneous는 강요나 사전 계획 없이 자연스럽게 나오는 것을 뜻할 수 있습니다. 이 문항에서는 둘 다 인정하며 계획 여부에 관한 뉘앙스는 구별합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;통찰(력)&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> insight</p><p class="clist-expl"><b>해설</b> insight는 본질을 꿰뚫어 보는 통찰력을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;확장하다, 확대하다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> expand <span class="also">(함께 인정: extend, enlarge, broaden)</span></p><p class="clist-expl"><b>해설</b> expand는 크기나 범위를 넓혀 확장하는 것을 뜻합니다. 명사형은 expansion입니다. extend, enlarge, broaden도 정답으로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;고의적인, 의도적인&#x27;을 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> deliberate <span class="also">(함께 인정: intentional)</span></p><p class="clist-expl"><b>해설</b> deliberate는 우연이 아니라 일부러 하는 고의적인 것을 나타냅니다. intentional도 정답입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;극복하다&#x27;를 뜻하는 영단어를 입력하세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> overcome <span class="also">(함께 인정: surmount)</span></p><p class="clist-expl"><b>해설</b> overcome은 어려움이나 장애물을 이겨 내는 것을 뜻합니다. surmount도 정답으로 인정됩니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

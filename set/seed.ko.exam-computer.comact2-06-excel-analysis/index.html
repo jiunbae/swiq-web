@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>컴활 2급 필기 6 — 수식·함수·차트·분석·출력 문제 | 컴활 필기 개념 점검 · Swiq</title>
-<meta name="description" content="셀 참조와 오류 값, 자주 쓰는 함수의 동작, 차트 종류와 요소, 정렬·필터·부분합·피벗 테이블·목표값 찾기, 페이지 설정과 인쇄를 정리합니다. 개념 점검 36문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta name="description" content="셀 참조와 오류 값, 자주 쓰는 함수의 동작, 차트 종류와 요소, 정렬·필터·부분합·피벗 테이블·목표값 찾기, 페이지 설정과 인쇄를 정리합니다. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="컴활 2급 필기 6 — 수식·함수·차트·분석·출력 문제 | 컴활 필기 개념 점검 · Swiq">
-<meta property="og:description" content="셀 참조와 오류 값, 자주 쓰는 함수의 동작, 차트 종류와 요소, 정렬·필터·부분합·피벗 테이블·목표값 찾기, 페이지 설정과 인쇄를 정리합니다. 개념 점검 36문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta property="og:description" content="셀 참조와 오류 값, 자주 쓰는 함수의 동작, 차트 종류와 요소, 정렬·필터·부분합·피벗 테이블·목표값 찾기, 페이지 설정과 인쇄를 정리합니다. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.exam-computer.comact2-06-excel-analysis/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.exam-computer.comact2-06-excel-analysis.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="컴활 2급 필기 6 — 수식·함수·차트·분석·출력 문제 | 컴활 필기 개념 점검 · Swiq">
-<meta name="twitter:description" content="셀 참조와 오류 값, 자주 쓰는 함수의 동작, 차트 종류와 요소, 정렬·필터·부분합·피벗 테이블·목표값 찾기, 페이지 설정과 인쇄를 정리합니다. 개념 점검 36문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta name="twitter:description" content="셀 참조와 오류 값, 자주 쓰는 함수의 동작, 차트 종류와 요소, 정렬·필터·부분합·피벗 테이블·목표값 찾기, 페이지 설정과 인쇄를 정리합니다. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.exam-computer.comact2-06-excel-analysis.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"컴활 2급 필기 6 — 수식·함수·차트·분석·출력","description":"셀 참조와 오류 값, 자주 쓰는 함수의 동작, 차트 종류와 요소, 정렬·필터·부분합·피벗 테이블·목표값 찾기, 페이지 설정과 인쇄를 정리합니다. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.exam-computer.comact2-06-excel-analysis/","inLanguage":"ko","about":{"@type":"Thing","name":"컴퓨터 자격증"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"Excel에서 새 수식은 기본적으로 상대 참조를 사용하므로, B2 셀의 =A1을 B3 셀로 복사하면 수식이 자동으로 =A2로 바뀝니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Microsoft 지원 문서는 \"기본적으로 새 수식은 상대 참조를 사용한다\"고 설명하며, 예로 \"B2 셀의 상대 참조를 B3 셀로 복사하거나 채우면 =A1에서 =A2로 자동 조정된다\"고 밝힙니다. 상대 참조는 수식이 있는 셀과 참조 대상 셀의 상대적 위치를 기준으로 하므로, 수식을 아래로 한 행 옮기면 참조도 한 행 아래로 이동합니다. Excel 기준으로 상대 참조는 복사 방향에 따라 행·열이 함께 조정된다고 기억해 두세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"절대 참조 $A$1은 수식을 다른 셀로 복사하면 복사한 위치에 맞추어 참조가 자동으로 조정됩니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Microsoft 지원 문서는 \"$A$1과 같은 절대 셀 참조는 항상 특정 위치의 셀을 가리키며, 수식이 있는 셀의 위치가 바뀌어도 절대 참조는 그대로 유지된다\"고 설명합니다. 행과 열 앞에 모두 $ 기호가 붙은 절대 참조는 수식을 어디로 복사하거나 채워도 조정되지 않습니다. 복사할 때 조정되는 것은 상대 참조이며, $A1이나 A$1처럼 한쪽만 고정한 것은 혼합 참조입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"=SUM(Sheet2:Sheet13!B5)와 같은 3차원 참조는 Sheet2부터 Sheet13까지 사이에 있는 모든 워크시트의 B5 셀 값을 더합니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Microsoft 지원 문서는 3차원 참조가 \"셀 또는 범위 참조 앞에 워크시트 이름의 범위를 붙인 것\"이며, \"=SUM(Sheet2:Sheet13!B5)는 Sheet2와 Sheet13을 포함해 그 사이의 모든 워크시트에 있는 B5 셀 값을 모두 더한다\"고 설명합니다. 시작 시트와 끝 시트 사이에 저장된 모든 시트가 포함되므로, 중간에 시트를 삽입하면 그 시트도 계산에 들어간다는 점을 함께 알아 두세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다른 워크시트의 셀을 참조할 때는 시트 이름과 셀 범위 사이를 콜론(:)으로 구분합니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Microsoft 지원 문서는 같은 통합 문서의 Marketing 시트 B1:B10 범위를 참조하는 예를 들며 \"느낌표(!)가 워크시트 참조와 셀 범위 참조를 구분한다\"고 설명합니다. 콜론(:)은 B1:B10처럼 범위의 시작 셀과 끝 셀을 잇는 연산자입니다. 또한 시트 이름에 공백이나 숫자가 있으면 ='January Revenue'!A1처럼 시트 이름을 작은따옴표로 감싸야 한다는 점도 함께 기억해 두세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Excel에서 #REF! 오류는 수식이 참조하던 셀이 삭제되거나 다른 내용으로 덮어써져서 참조가 유효하지 않을 때 주로 나타납니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Microsoft 지원 문서는 \"#REF! 오류는 수식이 유효하지 않은 셀을 참조할 때 표시되며, 수식이 참조하던 셀이 삭제되거나 덮어써졌을 때 가장 흔히 발생한다\"고 설명합니다. 예를 들어 =SUM(B2,C2,D2)에서 C열을 삭제하면 #REF!가 나타나지만, =SUM(B2:D2)처럼 범위 참조를 쓰면 열을 삭제해도 Excel이 범위를 자동으로 조정합니다. 실수로 삭제했다면 Ctrl+Z로 되돌릴 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"=5/0처럼 어떤 수를 0으로 나누면 Excel은 #N/A 오류를 표시합니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Microsoft 지원 문서는 \"Excel은 숫자를 0으로 나눌 때 #DIV/0! 오류를 표시하며, =5/0 같은 간단한 수식을 입력할 때 발생한다\"고 설명합니다. 반면 #N/A는 \"수식이 찾도록 요청받은 것을 찾을 수 없다\"는 뜻으로, 주로 VLOOKUP·HLOOKUP·MATCH 같은 찾기 함수에서 찾을 값이 없을 때 나타납니다. 0으로 나누는 오류는 =IF(A3,A2/A3,0)이나 =IFERROR(A2/A3,0)으로 처리할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"VLOOKUP 함수에서 range_lookup 인수를 생략하면 기본적으로 근사 일치(TRUE) 방식으로 값을 찾습니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Microsoft 지원 문서는 range_lookup에 대해 \"근사 일치 - 1/TRUE는 표의 첫 열이 숫자 또는 알파벳순으로 정렬되어 있다고 가정하고 가장 가까운 값을 찾으며, 지정하지 않으면 이것이 기본 방법\"이라고 설명합니다. 정확히 일치하는 값만 찾으려면 =VLOOKUP(\"Smith\",A1:B100,2,FALSE)처럼 네 번째 인수에 0 또는 FALSE를 지정해야 합니다. 정렬되지 않은 표에서 TRUE를 쓰면 잘못된 결과가 나올 수 있으므로 주의하세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"VLOOKUP 함수의 찾을 값(lookup_value)은 table_array로 지정한 범위의 마지막 열에 있어야 합니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Microsoft 지원 문서는 \"찾을 값은 table_array 인수로 지정한 셀 범위의 첫 번째 열에 있어야 하며, 예를 들어 table_array가 B2:D7이면 lookup_value는 B열에 있어야 한다\"고 설명합니다. VLOOKUP은 첫 열에서 값을 찾은 뒤 col_index_num으로 지정한 열(맨 왼쪽 열이 1)의 값을 반환하므로, 찾을 값이 첫 열이 아닌 곳에 있으면 INDEX/MATCH 조합이나 XLOOKUP을 사용해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"COUNTIF 함수의 조건(criteria)은 대소문자를 구분하지 않으므로 \"apples\"와 \"APPLES\"는 같은 셀을 셉니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Microsoft 지원 문서는 COUNTIF 사용 시 유의점으로 \"COUNTIF는 텍스트 문자열의 대소문자를 무시하며, 조건은 대소문자를 구분하지 않는다. 즉 'apples'와 'APPLES'는 같은 셀에 일치한다\"고 설명합니다. 또한 물음표(?)는 한 문자, 별표(*)는 여러 문자를 대신하는 와일드카드로 조건에 사용할 수 있으며, 255자보다 긴 문자열을 조건으로 쓰면 잘못된 결과가 나올 수 있다는 점도 함께 알아 두세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"COUNTA 함수는 인수 목록에서 숫자가 들어 있는 셀의 개수만 셉니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Microsoft 지원 문서의 함수 목록은 COUNT를 \"인수 목록에 숫자가 몇 개 있는지 센다\", COUNTA를 \"인수 목록에 값이 몇 개 있는지 센다\"로 구분해 설명합니다. 즉 숫자만 세는 것은 COUNT이고, COUNTA는 숫자·텍스트·논리값 등 비어 있지 않은 모든 값을 셉니다. 빈 셀의 개수를 세는 COUNTBLANK와 함께 세 함수의 차이를 정확히 구분해 두세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원형 차트는 하나의 데이터 계열에 있는 항목들의 크기를 전체 합에 대한 비율로 나타내므로, 데이터 계열이 하나일 때 사용하는 것이 적합합니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Microsoft 지원 문서는 \"원형 차트는 한 데이터 계열에 있는 항목의 크기를 항목 합계에 비례하여 보여 주며, 원형 차트의 데이터 요소는 전체 원에 대한 백분율로 표시된다\"고 설명하고, 원형 차트를 고려할 조건으로 \"데이터 계열이 하나만 있을 때\"를 듭니다. 워크시트의 한 열이나 한 행에 정리된 데이터를 원형 차트로 그릴 수 있으며, 조각을 수동으로 끌어내 강조할 수도 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"도넛형 차트는 원형 차트와 마찬가지로 데이터 계열을 하나만 표시할 수 있습니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Microsoft 지원 문서는 \"도넛형 차트는 원형 차트처럼 부분과 전체의 관계를 보여 주지만, 둘 이상의 데이터 계열을 포함할 수 있다\"고 설명합니다. 도넛형 차트는 데이터를 고리 모양으로 표시하며 각 고리가 하나의 데이터 계열을 나타내고, 데이터 레이블에 백분율을 표시하면 각 고리의 합이 100%가 됩니다. 원형 차트는 계열 하나, 도넛형 차트는 여러 계열이 가능하다는 차이를 기억해 두세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"분산형(XY) 차트는 가로(x)와 세로(y)가 모두 값 축인 두 개의 값 축을 가지며, x값과 y값을 하나의 데이터 요소로 결합하여 표시합니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Microsoft 지원 문서는 \"분산형 차트는 가로(x) 값 축과 세로(y) 값 축, 두 개의 값 축을 가지며, x값과 y값을 하나의 데이터 요소로 결합해 불규칙한 간격이나 군집으로 표시한다\"고 설명합니다. 세로 막대형이나 꺾은선형 차트의 가로축이 항목(범주) 축인 것과 달리, 분산형 차트는 과학·통계 데이터처럼 숫자 값끼리 비교할 때 사용합니다. 세 번째 값으로 거품 크기를 나타내는 거품형 차트도 같은 계열입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"스파크라인은 워크시트 위에 떠 있는 별도의 차트 개체로, 하나의 셀 안에는 삽입할 수 없습니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Microsoft 지원 문서는 \"스파크라인은 워크시트의 단일 셀 안에 들어가는 작은 차트로, 데이터의 추세를 시각적으로 나타내는 데 사용한다\"고 설명합니다. 즉 스파크라인은 별도 차트 개체가 아니라 셀 안에 표시되는 미니 차트이며, [삽입] 탭 [스파크라인] 그룹에서 꺾은선형·열·승패 중 하나를 선택하고 데이터 범위를 지정해 만듭니다. 계절 변화나 경기 순환 같은 중요한 항목에 주목하게 하는 데 유용합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"피벗 테이블의 값 영역에 놓인 필드는 기본적으로 합계(SUM)로 표시되지만, Excel이 데이터를 텍스트로 해석하면 개수(COUNT)로 표시됩니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Microsoft 지원 문서는 \"기본적으로 값 영역에 놓인 피벗 테이블 필드는 SUM으로 표시되며, Excel이 데이터를 텍스트로 해석하면 COUNT로 표시된다\"고 설명합니다. 그래서 값 필드에 데이터 형식을 섞지 않는 것이 중요하며, 요약 방식은 [값 필드 설정]에서 평균·최대값 등으로 바꿀 수 있습니다. 또한 필드 목록에서 숫자가 아닌 필드는 행 영역, 날짜·시간 필드는 열 영역, 숫자 필드는 값 영역에 기본으로 추가됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"목표값 찾기는 여러 개의 입력 값을 동시에 바꾸어 원하는 결과를 만드는 기능입니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Microsoft 지원 문서는 \"목표값 찾기는 하나의 변수 입력 값에 대해서만 작동하며, 대출 금액과 월 상환액처럼 둘 이상의 입력 값을 다루려면 해 찾기(Solver) 추가 기능을 사용한다\"고 설명합니다. 목표값 찾기는 수식의 결과값은 알지만 그 결과를 얻기 위한 입력 값을 모를 때 쓰는 기능으로, [수식 셀], [찾는 값], [값을 바꿀 셀] 세 항목을 지정하며 값을 바꿀 셀은 하나만 가능합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Excel 표(테이블)에서는 부분합 명령을 사용할 수 없으며, 부분합을 넣으려면 먼저 표를 일반 범위로 변환해야 합니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Microsoft 지원 문서는 \"부분합은 Excel 표에서 지원되지 않으며, Excel 표에서 작업 중이면 부분합 명령이 흐리게 표시된다. 표에 부분합을 추가하려면 먼저 표를 일반 데이터 범위로 변환한 뒤 부분합을 추가해야 한다\"고 명시합니다. 이때 표 서식을 제외한 표 기능은 모두 사라지며, 대안으로 피벗 테이블을 만들 수도 있습니다. 부분합을 넣기 전에 그룹화할 열을 먼저 정렬해야 한다는 점도 중요합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"워크시트의 눈금선은 화면에 표시되어 있으면 별도 설정 없이 기본적으로 함께 인쇄됩니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Microsoft 지원 문서의 페이지 설정 설명은 \"눈금선 확인란을 선택하면 워크시트 눈금선이 인쇄물에 포함되며, 눈금선은 워크시트에 표시되어 있든 아니든 기본적으로 인쇄되지 않는다\"고 밝힙니다. 눈금선을 인쇄하려면 [페이지 설정] 대화상자 [시트] 탭의 [눈금선]을 선택해야 하고, 행/열 머리글도 같은 탭의 [행/열 머리글] 확인란을 선택해야 인쇄됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Excel 기준으로 A1 셀에 23.7825가 들어 있을 때 =ROUND(A1, 2)의 결과는 무엇입니까? (1) 23.78 (2) 23.79 (3) 23.8 (4) 24","acceptedAnswer":{"@type":"Answer","text":"1. 23.78 — 해설: Microsoft 지원 문서는 ROUND 함수를 \"숫자를 지정한 자릿수로 반올림한다\"고 설명하며, \"A1 셀에 23.7825가 있고 소수 둘째 자리까지 반올림하려면 =ROUND(A1, 2)를 사용하고 결과는 23.78\"이라는 예를 듭니다. 소수 셋째 자리가 2이므로 둘째 자리 8이 그대로 유지됩니다. 항상 올림하려면 ROUNDUP, 항상 내림하려면 ROUNDDOWN을 사용합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"B2:B5에 32, 54, 75, 86이 입력되어 있을 때 =COUNTIF(B2:B5,\">55\")의 결과는 무엇입니까? (1) 1 (2) 2 (3) 3 (4) 4","acceptedAnswer":{"@type":"Answer","text":"2. 2 — 해설: Microsoft 지원 문서의 COUNTIF 예제는 B2:B5에 32, 54, 75, 86이 있는 데이터를 기준으로 \"=COUNTIF(B2:B5,\">55\")는 B2부터 B5까지 값이 55보다 큰 셀의 개수를 세며 결과는 2\"라고 설명합니다. 55보다 큰 값은 75와 86 두 개입니다. COUNTIF의 기본 형태는 =COUNTIF(찾을 범위, 찾을 조건)이며, 비교 연산자를 쓸 때는 \">55\"처럼 큰따옴표로 감쌉니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"ROUND 함수에서 num_digits 인수를 음수로 지정하면 어떻게 반올림됩니까? (1) 가장 가까운 정수로 반올림된다 (2) 지정한 소수 자릿수로 반올림된다 (3) 소수점 왼쪽에서 반올림된다 (4) 오류 값이 반환된다","acceptedAnswer":{"@type":"Answer","text":"3. 소수점 왼쪽에서 반올림된다 — 해설: Microsoft 지원 문서는 \"num_digits가 0보다 크면 지정한 소수 자릿수로 반올림되고, 0이면 가장 가까운 정수로 반올림되며, 0보다 작으면 소수점 왼쪽에서 반올림된다\"고 설명합니다. 예를 들어 num_digits가 -1이면 일의 자리에서 반올림하여 십의 자리 단위로 만듭니다. 양수·0·음수에 따라 반올림 위치가 어떻게 달라지는지 정확히 구분해 두세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Excel(Windows)에서 목표값 찾기 명령은 어느 탭의 어느 그룹에서 실행합니까? (1) [삽입] 탭 [표] 그룹 (2) [수식] 탭 [함수 라이브러리] 그룹 (3) [검토] 탭 [변경 내용] 그룹 (4) [데이터] 탭 [예측] 그룹","acceptedAnswer":{"@type":"Answer","text":"4. [데이터] 탭 [예측] 그룹 — 해설: Microsoft 지원 문서는 \"[데이터] 탭의 [예측] 그룹에서 [가상 분석]을 클릭한 다음 [목표값 찾기]를 클릭한다\"고 안내합니다. 가상 분석 메뉴에는 목표값 찾기 외에 시나리오 관리자와 데이터 표도 함께 들어 있습니다. 목표값 찾기 대화상자에서는 수식 셀, 찾는 값, 값을 바꿀 셀을 지정하며, 값을 바꿀 셀은 수식 셀의 수식이 참조하는 셀이어야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"페이지 나누기 미리 보기에서 실선으로 표시되는 선은 무엇을 의미합니까? (1) 수동으로 추가한 페이지 나누기 (2) Excel이 자동으로 추가한 페이지 나누기 (3) 인쇄 영역의 경계 (4) 틀 고정된 행과 열","acceptedAnswer":{"@type":"Answer","text":"1. 수동으로 추가한 페이지 나누기 — 해설: Microsoft 지원 문서는 \"페이지 나누기 미리 보기에서 점선은 Excel이 자동으로 추가한 페이지 나누기이고, 실선은 수동으로 추가한 페이지 나누기\"라고 설명합니다. Excel은 용지 크기, 여백, 배율 옵션과 수동 페이지 나누기 위치를 바탕으로 자동 페이지 나누기를 넣으며, 자동 페이지 나누기를 드래그해 옮기면 수동 페이지 나누기로 바뀝니다. 페이지 나누기 작업은 [보기] 탭의 페이지 나누기 미리 보기에서 하는 것이 권장됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Excel의 시나리오 하나가 가질 수 있는 변경 셀 값의 최대 개수는 몇 개입니까? (1) 16개 (2) 32개 (3) 64개 (4) 255개","acceptedAnswer":{"@type":"Answer","text":"2. 32개 — 해설: Microsoft 지원 문서는 \"각 시나리오는 최대 32개의 변수 값을 수용할 수 있으며, 32개보다 많은 값을 분석해야 하고 값이 한두 개의 변수만 나타낸다면 데이터 표를 사용할 수 있다\"고 설명합니다. 데이터 표는 행 입력 셀과 열 입력 셀, 즉 한두 개의 변수로 제한되지만 변수 값의 개수는 제한이 없습니다. 시나리오는 저장해 두었다가 전환할 수 있고 시나리오 요약 보고서도 만들 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"데이터 유효성 검사의 [설정] 탭 [제한 대상] 목록에서 선택할 수 없는 항목은 무엇입니까? (1) 정수 (2) 목록 (3) 셀 색 (4) 텍스트 길이","acceptedAnswer":{"@type":"Answer","text":"3. 셀 색 — 해설: Microsoft 지원 문서는 [데이터] > [데이터 유효성 검사]의 [설정] 탭 [제한 대상]에서 \"정수(정수만 허용), 소수점(소수만 허용), 목록(드롭다운 목록에서 선택), 날짜(날짜만 허용), 시간(시간만 허용), 텍스트 길이(텍스트 길이 제한), 사용자 지정(사용자 지정 수식)\"을 선택할 수 있다고 설명합니다. 셀 색은 제한 대상이 아니라 정렬이나 필터의 기준입니다. 또한 [설명 메시지] 탭과 [오류 메시지] 탭에서 안내와 경고를 설정할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"데이터 통합([데이터] > [통합]) 대화상자의 [함수] 목록에서 기본으로 선택되어 있는 함수는 무엇입니까? (1) 개수(COUNT) (2) 평균(AVERAGE) (3) 최대값(MAX) (4) 합계(SUM)","acceptedAnswer":{"@type":"Answer","text":"4. 합계(SUM) — 해설: Microsoft 지원 문서는 \"[데이터] > [통합](데이터 도구 그룹)을 클릭하고 [함수] 상자에서 데이터를 통합할 요약 함수를 선택하며, 기본 함수는 SUM\"이라고 설명합니다. 통합은 여러 시트나 통합 문서의 데이터를 마스터 워크시트로 모으는 기능으로, 위치 기준 통합과 항목(범주) 기준 통합이 있습니다. [원본 데이터에 연결] 확인란을 선택하면 원본이 바뀔 때 자동으로 갱신되지만, 원본과 대상이 같은 시트에 있으면 연결을 만들 수 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Excel 차트에 추가할 수 있는 추세선 종류가 아닌 것은 무엇입니까? (1) 원형 (2) 선형 (3) 다항식 (4) 이동 평균","acceptedAnswer":{"@type":"Answer","text":"1. 원형 — 해설: Microsoft 지원 문서는 [차트 디자인] 탭 > [차트 요소 추가] > [추세선]에서 \"지수, 선형, 로그, 다항식, 거듭제곱, 이동 평균\" 가운데 선택할 수 있다고 설명합니다. 추세선에 이름을 지정하고 예측(앞으로·뒤로) 옵션도 정할 수 있습니다. '원형'은 추세선의 종류가 아니라 차트 종류이며, 원형 차트처럼 값 축이 없는 차트에는 추세선을 넣을 수 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"=SUM(Sheet2:Sheet13!B5)처럼 여러 워크시트의 같은 셀이나 범위를 워크시트 이름의 범위로 한 번에 참조하는 방식을 무엇이라고 합니까?","acceptedAnswer":{"@type":"Answer","text":"3차원 참조 / 3차원참조 / 3-D 참조 / 3d 참조 / 3-d reference / 3d reference / 3차원 참조 방식 — 해설: Microsoft 지원 문서는 \"통합 문서 내 여러 워크시트의 같은 셀이나 셀 범위를 분석하려면 3차원 참조를 사용한다. 3차원 참조는 셀 또는 범위 참조 앞에 워크시트 이름의 범위를 붙인 것\"이라고 설명합니다. Excel은 시작 시트와 끝 시트 사이에 저장된 모든 워크시트를 포함하며, 3차원 참조는 이름 정의에도 사용할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"VLOOKUP이나 MATCH 함수에서 찾을 값이 원본 데이터에 없어서 수식이 요청받은 것을 찾지 못할 때 표시되는 오류 값은 무엇입니까?","acceptedAnswer":{"@type":"Answer","text":"#N/A / N/A / #N/A 오류 / N/A 오류 / #NA / NA 오류 — 해설: Microsoft 지원 문서는 \"#N/A 오류는 일반적으로 수식이 찾도록 요청받은 것을 찾을 수 없음을 나타내며, 가장 흔한 원인은 XLOOKUP·VLOOKUP·HLOOKUP·LOOKUP·MATCH 함수에서 참조 값을 찾지 못하는 경우\"라고 설명합니다. 예를 들어 찾기 표에 'Banana'가 없으면 VLOOKUP은 #N/A를 반환하며, 찾을 값이 원본에 있는지 확인하거나 =IFERROR(수식,0)처럼 오류 처리기를 사용해 해결합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"수식이 오류로 평가되면 사용자가 지정한 값을 반환하고, 오류가 아니면 수식 결과를 그대로 반환하는 논리 함수는 무엇입니까?","acceptedAnswer":{"@type":"Answer","text":"IFERROR / IFERROR 함수 / IFERROR() — 해설: Microsoft 지원 문서의 함수 목록은 IFERROR를 \"수식이 오류로 평가되면 지정한 값을 반환하고, 그렇지 않으면 수식의 결과를 반환하는\" 논리 함수로 설명합니다. #DIV/0! 오류 문서도 =IFERROR(A2/A3,0)처럼 나눗셈을 IFERROR 안에 넣어 오류 대신 0을 표시하는 방법을 소개합니다. IF와 달리 조건식 없이 오류 여부만으로 분기한다는 점이 특징입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"표 범위의 첫 번째 열에서 값을 찾은 뒤, 같은 행에서 지정한 열 번호(col_index_num)의 값을 반환하는 찾기 함수는 무엇입니까?","acceptedAnswer":{"@type":"Answer","text":"VLOOKUP / VLOOKUP 함수 / VLOOKUP() — 해설: Microsoft 지원 문서는 \"표나 범위에서 행 기준으로 무언가를 찾아야 할 때 VLOOKUP을 사용한다\"고 설명하며, 구문은 VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])입니다. col_index_num은 \"table_array의 맨 왼쪽 열을 1로 하여 반환할 값이 있는 열 번호\"입니다. 표의 첫 행에서 찾아 열 방향으로 값을 반환하는 HLOOKUP과 구분해 두세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"텍스트 값에서 각 단어의 첫 글자를 대문자로 바꾸고 나머지는 소문자로 만드는 Excel 텍스트 함수는 무엇입니까?","acceptedAnswer":{"@type":"Answer","text":"PROPER / PROPER 함수 / PROPER() — 해설: Microsoft 지원 문서의 함수 목록은 PROPER를 \"텍스트 값의 각 단어 첫 글자를 대문자로 만드는\" 텍스트 함수로 설명합니다. 같은 목록에서 UPPER는 텍스트를 모두 대문자로, LOWER는 모두 소문자로 변환하고, TRIM은 텍스트에서 공백을 제거합니다. 대소문자 변환 함수 세 가지의 차이를 정확히 구분해 두세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"지정한 범위 안에서 비어 있는 셀의 개수를 세는 Excel 통계 함수는 무엇입니까?","acceptedAnswer":{"@type":"Answer","text":"COUNTBLANK / COUNTBLANK 함수 / COUNTBLANK() — 해설: Microsoft 지원 문서의 함수 목록은 COUNTBLANK를 \"범위 내 빈 셀의 개수를 세는\" 통계 함수로 설명합니다. 같은 목록에서 COUNT는 인수 목록의 숫자 개수, COUNTA는 값이 들어 있는 셀 개수를 셉니다. 세 함수는 이름이 비슷하지만 세는 대상이 완전히 다르므로, 빈 셀은 COUNTBLANK, 숫자는 COUNT, 비어 있지 않은 모든 값은 COUNTA로 정리해 두세요."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"워크시트의 단일 셀 안에 들어가는 작은 차트로, 데이터의 추세를 시각적으로 보여 주는 Excel 기능을 무엇이라고 합니까?","acceptedAnswer":{"@type":"Answer","text":"스파크라인 / 스파크 라인 / sparkline / sparklines — 해설: Microsoft 지원 문서는 \"스파크라인은 워크시트의 단일 셀 안에 들어가는 작은 차트로, 데이터의 추세를 시각적으로 나타내고 보여 주는 데 사용할 수 있다\"고 설명합니다. [삽입] 탭 [스파크라인] 그룹에서 꺾은선형·열·승패 중 하나를 고르고 데이터 범위를 지정해 만들며, 만든 뒤에도 종류·스타일·서식을 바꾸고 꺾은선형 스파크라인에는 표식을 표시할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"수식의 결과값은 알지만 그 결과를 얻기 위해 필요한 입력 값을 모를 때, 입력 값을 거꾸로 찾아 주는 Excel의 가상 분석 기능은 무엇입니까?","acceptedAnswer":{"@type":"Answer","text":"목표값 찾기 / 목표값찾기 / 목표 값 찾기 / goal seek / goalseek — 해설: Microsoft 지원 문서는 \"수식에서 원하는 결과는 알지만 그 결과를 얻기 위해 수식에 필요한 입력 값을 모른다면 목표값 찾기 기능을 사용한다\"고 설명합니다. 시나리오 문서도 \"목표값 찾기는 결과를 가지고 거꾸로 추정하여 그 결과를 만드는 입력 값을 찾는다는 점에서 시나리오·데이터 표와 다르다\"고 밝힙니다. [데이터] 탭 [예측] 그룹의 [가상 분석] 메뉴에서 실행합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"워크시트가 여러 페이지에 걸쳐 인쇄될 때 특정 행이나 열을 모든 페이지에 제목으로 반복해서 인쇄하는 [페이지 설정] 대화상자 [시트] 탭의 옵션을 무엇이라고 합니까?","acceptedAnswer":{"@type":"Answer","text":"인쇄 제목 / 인쇄제목 / print titles / print title / 반복할 행 / 반복할 행/열 — 해설: Microsoft 지원 문서의 페이지 설정 설명은 \"인쇄 제목 아래에서 옵션을 선택하면 인쇄된 워크시트의 모든 페이지에 같은 열이나 행을 제목으로 인쇄할 수 있다. 각 페이지의 가로 제목으로 특정 행을 원하면 [반복할 행], 세로 제목을 원하면 [반복할 열]을 선택한다\"고 안내합니다. 예를 들어 첫 행의 열 머리글을 매 페이지 위에 인쇄하려면 반복할 행에 $1:$1을 지정합니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">컴퓨터 자격증</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.exam-computer.comact2-06-excel-analysis">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.exam-computer.comact2-06-excel-analysis">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.exam-computer.comact2-06-excel-analysis">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.exam-computer.comact2-06-excel-analysis.swiq" download="seed.ko.exam-computer.comact2-06-excel-analysis.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.exam-computer.comact2-06-excel-analysis.json" download="seed.ko.exam-computer.comact2-06-excel-analysis.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> Excel에서 새 수식은 기본적으로 상대 참조를 사용하므로, B2 셀의 =A1을 B3 셀로 복사하면 수식이 자동으로 =A2로 바뀝니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;기본적으로 새 수식은 상대 참조를 사용한다&quot;고 설명하며, 예로 &quot;B2 셀의 상대 참조를 B3 셀로 복사하거나 채우면 =A1에서 =A2로 자동 조정된다&quot;고 밝힙니다. 상대 참조는 수식이 있는 셀과 참조 대상 셀의 상대적 위치를 기준으로 하므로, 수식을 아래로 한 행 옮기면 참조도 한 행 아래로 이동합니다. Excel 기준으로 상대 참조는 복사 방향에 따라 행·열이 함께 조정된다고 기억해 두세요.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 절대 참조 $A$1은 수식을 다른 셀로 복사하면 복사한 위치에 맞추어 참조가 자동으로 조정됩니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;$A$1과 같은 절대 셀 참조는 항상 특정 위치의 셀을 가리키며, 수식이 있는 셀의 위치가 바뀌어도 절대 참조는 그대로 유지된다&quot;고 설명합니다. 행과 열 앞에 모두 $ 기호가 붙은 절대 참조는 수식을 어디로 복사하거나 채워도 조정되지 않습니다. 복사할 때 조정되는 것은 상대 참조이며, $A1이나 A$1처럼 한쪽만 고정한 것은 혼합 참조입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> =SUM(Sheet2:Sheet13!B5)와 같은 3차원 참조는 Sheet2부터 Sheet13까지 사이에 있는 모든 워크시트의 B5 셀 값을 더합니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 3차원 참조가 &quot;셀 또는 범위 참조 앞에 워크시트 이름의 범위를 붙인 것&quot;이며, &quot;=SUM(Sheet2:Sheet13!B5)는 Sheet2와 Sheet13을 포함해 그 사이의 모든 워크시트에 있는 B5 셀 값을 모두 더한다&quot;고 설명합니다. 시작 시트와 끝 시트 사이에 저장된 모든 시트가 포함되므로, 중간에 시트를 삽입하면 그 시트도 계산에 들어간다는 점을 함께 알아 두세요.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 다른 워크시트의 셀을 참조할 때는 시트 이름과 셀 범위 사이를 콜론(:)으로 구분합니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 같은 통합 문서의 Marketing 시트 B1:B10 범위를 참조하는 예를 들며 &quot;느낌표(!)가 워크시트 참조와 셀 범위 참조를 구분한다&quot;고 설명합니다. 콜론(:)은 B1:B10처럼 범위의 시작 셀과 끝 셀을 잇는 연산자입니다. 또한 시트 이름에 공백이나 숫자가 있으면 =&#x27;January Revenue&#x27;!A1처럼 시트 이름을 작은따옴표로 감싸야 한다는 점도 함께 기억해 두세요.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> Excel에서 #REF! 오류는 수식이 참조하던 셀이 삭제되거나 다른 내용으로 덮어써져서 참조가 유효하지 않을 때 주로 나타납니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;#REF! 오류는 수식이 유효하지 않은 셀을 참조할 때 표시되며, 수식이 참조하던 셀이 삭제되거나 덮어써졌을 때 가장 흔히 발생한다&quot;고 설명합니다. 예를 들어 =SUM(B2,C2,D2)에서 C열을 삭제하면 #REF!가 나타나지만, =SUM(B2:D2)처럼 범위 참조를 쓰면 열을 삭제해도 Excel이 범위를 자동으로 조정합니다. 실수로 삭제했다면 Ctrl+Z로 되돌릴 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> =5/0처럼 어떤 수를 0으로 나누면 Excel은 #N/A 오류를 표시합니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;Excel은 숫자를 0으로 나눌 때 #DIV/0! 오류를 표시하며, =5/0 같은 간단한 수식을 입력할 때 발생한다&quot;고 설명합니다. 반면 #N/A는 &quot;수식이 찾도록 요청받은 것을 찾을 수 없다&quot;는 뜻으로, 주로 VLOOKUP·HLOOKUP·MATCH 같은 찾기 함수에서 찾을 값이 없을 때 나타납니다. 0으로 나누는 오류는 =IF(A3,A2/A3,0)이나 =IFERROR(A2/A3,0)으로 처리할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> VLOOKUP 함수에서 range_lookup 인수를 생략하면 기본적으로 근사 일치(TRUE) 방식으로 값을 찾습니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 range_lookup에 대해 &quot;근사 일치 - 1/TRUE는 표의 첫 열이 숫자 또는 알파벳순으로 정렬되어 있다고 가정하고 가장 가까운 값을 찾으며, 지정하지 않으면 이것이 기본 방법&quot;이라고 설명합니다. 정확히 일치하는 값만 찾으려면 =VLOOKUP(&quot;Smith&quot;,A1:B100,2,FALSE)처럼 네 번째 인수에 0 또는 FALSE를 지정해야 합니다. 정렬되지 않은 표에서 TRUE를 쓰면 잘못된 결과가 나올 수 있으므로 주의하세요.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> VLOOKUP 함수의 찾을 값(lookup_value)은 table_array로 지정한 범위의 마지막 열에 있어야 합니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;찾을 값은 table_array 인수로 지정한 셀 범위의 첫 번째 열에 있어야 하며, 예를 들어 table_array가 B2:D7이면 lookup_value는 B열에 있어야 한다&quot;고 설명합니다. VLOOKUP은 첫 열에서 값을 찾은 뒤 col_index_num으로 지정한 열(맨 왼쪽 열이 1)의 값을 반환하므로, 찾을 값이 첫 열이 아닌 곳에 있으면 INDEX/MATCH 조합이나 XLOOKUP을 사용해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> COUNTIF 함수의 조건(criteria)은 대소문자를 구분하지 않으므로 &quot;apples&quot;와 &quot;APPLES&quot;는 같은 셀을 셉니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 COUNTIF 사용 시 유의점으로 &quot;COUNTIF는 텍스트 문자열의 대소문자를 무시하며, 조건은 대소문자를 구분하지 않는다. 즉 &#x27;apples&#x27;와 &#x27;APPLES&#x27;는 같은 셀에 일치한다&quot;고 설명합니다. 또한 물음표(?)는 한 문자, 별표(*)는 여러 문자를 대신하는 와일드카드로 조건에 사용할 수 있으며, 255자보다 긴 문자열을 조건으로 쓰면 잘못된 결과가 나올 수 있다는 점도 함께 알아 두세요.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> COUNTA 함수는 인수 목록에서 숫자가 들어 있는 셀의 개수만 셉니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서의 함수 목록은 COUNT를 &quot;인수 목록에 숫자가 몇 개 있는지 센다&quot;, COUNTA를 &quot;인수 목록에 값이 몇 개 있는지 센다&quot;로 구분해 설명합니다. 즉 숫자만 세는 것은 COUNT이고, COUNTA는 숫자·텍스트·논리값 등 비어 있지 않은 모든 값을 셉니다. 빈 셀의 개수를 세는 COUNTBLANK와 함께 세 함수의 차이를 정확히 구분해 두세요.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 원형 차트는 하나의 데이터 계열에 있는 항목들의 크기를 전체 합에 대한 비율로 나타내므로, 데이터 계열이 하나일 때 사용하는 것이 적합합니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;원형 차트는 한 데이터 계열에 있는 항목의 크기를 항목 합계에 비례하여 보여 주며, 원형 차트의 데이터 요소는 전체 원에 대한 백분율로 표시된다&quot;고 설명하고, 원형 차트를 고려할 조건으로 &quot;데이터 계열이 하나만 있을 때&quot;를 듭니다. 워크시트의 한 열이나 한 행에 정리된 데이터를 원형 차트로 그릴 수 있으며, 조각을 수동으로 끌어내 강조할 수도 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 도넛형 차트는 원형 차트와 마찬가지로 데이터 계열을 하나만 표시할 수 있습니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;도넛형 차트는 원형 차트처럼 부분과 전체의 관계를 보여 주지만, 둘 이상의 데이터 계열을 포함할 수 있다&quot;고 설명합니다. 도넛형 차트는 데이터를 고리 모양으로 표시하며 각 고리가 하나의 데이터 계열을 나타내고, 데이터 레이블에 백분율을 표시하면 각 고리의 합이 100%가 됩니다. 원형 차트는 계열 하나, 도넛형 차트는 여러 계열이 가능하다는 차이를 기억해 두세요.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 분산형(XY) 차트는 가로(x)와 세로(y)가 모두 값 축인 두 개의 값 축을 가지며, x값과 y값을 하나의 데이터 요소로 결합하여 표시합니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;분산형 차트는 가로(x) 값 축과 세로(y) 값 축, 두 개의 값 축을 가지며, x값과 y값을 하나의 데이터 요소로 결합해 불규칙한 간격이나 군집으로 표시한다&quot;고 설명합니다. 세로 막대형이나 꺾은선형 차트의 가로축이 항목(범주) 축인 것과 달리, 분산형 차트는 과학·통계 데이터처럼 숫자 값끼리 비교할 때 사용합니다. 세 번째 값으로 거품 크기를 나타내는 거품형 차트도 같은 계열입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 스파크라인은 워크시트 위에 떠 있는 별도의 차트 개체로, 하나의 셀 안에는 삽입할 수 없습니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;스파크라인은 워크시트의 단일 셀 안에 들어가는 작은 차트로, 데이터의 추세를 시각적으로 나타내는 데 사용한다&quot;고 설명합니다. 즉 스파크라인은 별도 차트 개체가 아니라 셀 안에 표시되는 미니 차트이며, [삽입] 탭 [스파크라인] 그룹에서 꺾은선형·열·승패 중 하나를 선택하고 데이터 범위를 지정해 만듭니다. 계절 변화나 경기 순환 같은 중요한 항목에 주목하게 하는 데 유용합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 피벗 테이블의 값 영역에 놓인 필드는 기본적으로 합계(SUM)로 표시되지만, Excel이 데이터를 텍스트로 해석하면 개수(COUNT)로 표시됩니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;기본적으로 값 영역에 놓인 피벗 테이블 필드는 SUM으로 표시되며, Excel이 데이터를 텍스트로 해석하면 COUNT로 표시된다&quot;고 설명합니다. 그래서 값 필드에 데이터 형식을 섞지 않는 것이 중요하며, 요약 방식은 [값 필드 설정]에서 평균·최대값 등으로 바꿀 수 있습니다. 또한 필드 목록에서 숫자가 아닌 필드는 행 영역, 날짜·시간 필드는 열 영역, 숫자 필드는 값 영역에 기본으로 추가됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 목표값 찾기는 여러 개의 입력 값을 동시에 바꾸어 원하는 결과를 만드는 기능입니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;목표값 찾기는 하나의 변수 입력 값에 대해서만 작동하며, 대출 금액과 월 상환액처럼 둘 이상의 입력 값을 다루려면 해 찾기(Solver) 추가 기능을 사용한다&quot;고 설명합니다. 목표값 찾기는 수식의 결과값은 알지만 그 결과를 얻기 위한 입력 값을 모를 때 쓰는 기능으로, [수식 셀], [찾는 값], [값을 바꿀 셀] 세 항목을 지정하며 값을 바꿀 셀은 하나만 가능합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> Excel 표(테이블)에서는 부분합 명령을 사용할 수 없으며, 부분합을 넣으려면 먼저 표를 일반 범위로 변환해야 합니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;부분합은 Excel 표에서 지원되지 않으며, Excel 표에서 작업 중이면 부분합 명령이 흐리게 표시된다. 표에 부분합을 추가하려면 먼저 표를 일반 데이터 범위로 변환한 뒤 부분합을 추가해야 한다&quot;고 명시합니다. 이때 표 서식을 제외한 표 기능은 모두 사라지며, 대안으로 피벗 테이블을 만들 수도 있습니다. 부분합을 넣기 전에 그룹화할 열을 먼저 정렬해야 한다는 점도 중요합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 워크시트의 눈금선은 화면에 표시되어 있으면 별도 설정 없이 기본적으로 함께 인쇄됩니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서의 페이지 설정 설명은 &quot;눈금선 확인란을 선택하면 워크시트 눈금선이 인쇄물에 포함되며, 눈금선은 워크시트에 표시되어 있든 아니든 기본적으로 인쇄되지 않는다&quot;고 밝힙니다. 눈금선을 인쇄하려면 [페이지 설정] 대화상자 [시트] 탭의 [눈금선]을 선택해야 하고, 행/열 머리글도 같은 탭의 [행/열 머리글] 확인란을 선택해야 인쇄됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">4지선다</span> Excel 기준으로 A1 셀에 23.7825가 들어 있을 때 =ROUND(A1, 2)의 결과는 무엇입니까?</p><ol class="clist-choices"><li>23.78</li><li>23.79</li><li>23.8</li><li>24</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 23.78</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 ROUND 함수를 &quot;숫자를 지정한 자릿수로 반올림한다&quot;고 설명하며, &quot;A1 셀에 23.7825가 있고 소수 둘째 자리까지 반올림하려면 =ROUND(A1, 2)를 사용하고 결과는 23.78&quot;이라는 예를 듭니다. 소수 셋째 자리가 2이므로 둘째 자리 8이 그대로 유지됩니다. 항상 올림하려면 ROUNDUP, 항상 내림하려면 ROUNDDOWN을 사용합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">4지선다</span> B2:B5에 32, 54, 75, 86이 입력되어 있을 때 =COUNTIF(B2:B5,&quot;&gt;55&quot;)의 결과는 무엇입니까?</p><ol class="clist-choices"><li>1</li><li>2</li><li>3</li><li>4</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 2</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서의 COUNTIF 예제는 B2:B5에 32, 54, 75, 86이 있는 데이터를 기준으로 &quot;=COUNTIF(B2:B5,&quot;&gt;55&quot;)는 B2부터 B5까지 값이 55보다 큰 셀의 개수를 세며 결과는 2&quot;라고 설명합니다. 55보다 큰 값은 75와 86 두 개입니다. COUNTIF의 기본 형태는 =COUNTIF(찾을 범위, 찾을 조건)이며, 비교 연산자를 쓸 때는 &quot;&gt;55&quot;처럼 큰따옴표로 감쌉니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">4지선다</span> ROUND 함수에서 num_digits 인수를 음수로 지정하면 어떻게 반올림됩니까?</p><ol class="clist-choices"><li>가장 가까운 정수로 반올림된다</li><li>지정한 소수 자릿수로 반올림된다</li><li>소수점 왼쪽에서 반올림된다</li><li>오류 값이 반환된다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 소수점 왼쪽에서 반올림된다</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;num_digits가 0보다 크면 지정한 소수 자릿수로 반올림되고, 0이면 가장 가까운 정수로 반올림되며, 0보다 작으면 소수점 왼쪽에서 반올림된다&quot;고 설명합니다. 예를 들어 num_digits가 -1이면 일의 자리에서 반올림하여 십의 자리 단위로 만듭니다. 양수·0·음수에 따라 반올림 위치가 어떻게 달라지는지 정확히 구분해 두세요.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">4지선다</span> Excel(Windows)에서 목표값 찾기 명령은 어느 탭의 어느 그룹에서 실행합니까?</p><ol class="clist-choices"><li>[삽입] 탭 [표] 그룹</li><li>[수식] 탭 [함수 라이브러리] 그룹</li><li>[검토] 탭 [변경 내용] 그룹</li><li>[데이터] 탭 [예측] 그룹</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. [데이터] 탭 [예측] 그룹</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;[데이터] 탭의 [예측] 그룹에서 [가상 분석]을 클릭한 다음 [목표값 찾기]를 클릭한다&quot;고 안내합니다. 가상 분석 메뉴에는 목표값 찾기 외에 시나리오 관리자와 데이터 표도 함께 들어 있습니다. 목표값 찾기 대화상자에서는 수식 셀, 찾는 값, 값을 바꿀 셀을 지정하며, 값을 바꿀 셀은 수식 셀의 수식이 참조하는 셀이어야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 페이지 나누기 미리 보기에서 실선으로 표시되는 선은 무엇을 의미합니까?</p><ol class="clist-choices"><li>수동으로 추가한 페이지 나누기</li><li>Excel이 자동으로 추가한 페이지 나누기</li><li>인쇄 영역의 경계</li><li>틀 고정된 행과 열</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 수동으로 추가한 페이지 나누기</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;페이지 나누기 미리 보기에서 점선은 Excel이 자동으로 추가한 페이지 나누기이고, 실선은 수동으로 추가한 페이지 나누기&quot;라고 설명합니다. Excel은 용지 크기, 여백, 배율 옵션과 수동 페이지 나누기 위치를 바탕으로 자동 페이지 나누기를 넣으며, 자동 페이지 나누기를 드래그해 옮기면 수동 페이지 나누기로 바뀝니다. 페이지 나누기 작업은 [보기] 탭의 페이지 나누기 미리 보기에서 하는 것이 권장됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">4지선다</span> Excel의 시나리오 하나가 가질 수 있는 변경 셀 값의 최대 개수는 몇 개입니까?</p><ol class="clist-choices"><li>16개</li><li>32개</li><li>64개</li><li>255개</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 32개</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;각 시나리오는 최대 32개의 변수 값을 수용할 수 있으며, 32개보다 많은 값을 분석해야 하고 값이 한두 개의 변수만 나타낸다면 데이터 표를 사용할 수 있다&quot;고 설명합니다. 데이터 표는 행 입력 셀과 열 입력 셀, 즉 한두 개의 변수로 제한되지만 변수 값의 개수는 제한이 없습니다. 시나리오는 저장해 두었다가 전환할 수 있고 시나리오 요약 보고서도 만들 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 데이터 유효성 검사의 [설정] 탭 [제한 대상] 목록에서 선택할 수 없는 항목은 무엇입니까?</p><ol class="clist-choices"><li>정수</li><li>목록</li><li>셀 색</li><li>텍스트 길이</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 셀 색</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 [데이터] &gt; [데이터 유효성 검사]의 [설정] 탭 [제한 대상]에서 &quot;정수(정수만 허용), 소수점(소수만 허용), 목록(드롭다운 목록에서 선택), 날짜(날짜만 허용), 시간(시간만 허용), 텍스트 길이(텍스트 길이 제한), 사용자 지정(사용자 지정 수식)&quot;을 선택할 수 있다고 설명합니다. 셀 색은 제한 대상이 아니라 정렬이나 필터의 기준입니다. 또한 [설명 메시지] 탭과 [오류 메시지] 탭에서 안내와 경고를 설정할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 데이터 통합([데이터] &gt; [통합]) 대화상자의 [함수] 목록에서 기본으로 선택되어 있는 함수는 무엇입니까?</p><ol class="clist-choices"><li>개수(COUNT)</li><li>평균(AVERAGE)</li><li>최대값(MAX)</li><li>합계(SUM)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 합계(SUM)</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;[데이터] &gt; [통합](데이터 도구 그룹)을 클릭하고 [함수] 상자에서 데이터를 통합할 요약 함수를 선택하며, 기본 함수는 SUM&quot;이라고 설명합니다. 통합은 여러 시트나 통합 문서의 데이터를 마스터 워크시트로 모으는 기능으로, 위치 기준 통합과 항목(범주) 기준 통합이 있습니다. [원본 데이터에 연결] 확인란을 선택하면 원본이 바뀔 때 자동으로 갱신되지만, 원본과 대상이 같은 시트에 있으면 연결을 만들 수 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">4지선다</span> Excel 차트에 추가할 수 있는 추세선 종류가 아닌 것은 무엇입니까?</p><ol class="clist-choices"><li>원형</li><li>선형</li><li>다항식</li><li>이동 평균</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 원형</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 [차트 디자인] 탭 &gt; [차트 요소 추가] &gt; [추세선]에서 &quot;지수, 선형, 로그, 다항식, 거듭제곱, 이동 평균&quot; 가운데 선택할 수 있다고 설명합니다. 추세선에 이름을 지정하고 예측(앞으로·뒤로) 옵션도 정할 수 있습니다. &#x27;원형&#x27;은 추세선의 종류가 아니라 차트 종류이며, 원형 차트처럼 값 축이 없는 차트에는 추세선을 넣을 수 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">주관식</span> =SUM(Sheet2:Sheet13!B5)처럼 여러 워크시트의 같은 셀이나 범위를 워크시트 이름의 범위로 한 번에 참조하는 방식을 무엇이라고 합니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3차원 참조 <span class="also">(함께 인정: 3차원참조, 3-D 참조, 3d 참조, 3-d reference, 3d reference, 3차원 참조 방식)</span></p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;통합 문서 내 여러 워크시트의 같은 셀이나 셀 범위를 분석하려면 3차원 참조를 사용한다. 3차원 참조는 셀 또는 범위 참조 앞에 워크시트 이름의 범위를 붙인 것&quot;이라고 설명합니다. Excel은 시작 시트와 끝 시트 사이에 저장된 모든 워크시트를 포함하며, 3차원 참조는 이름 정의에도 사용할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">주관식</span> VLOOKUP이나 MATCH 함수에서 찾을 값이 원본 데이터에 없어서 수식이 요청받은 것을 찾지 못할 때 표시되는 오류 값은 무엇입니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> #N/A <span class="also">(함께 인정: N/A, #N/A 오류, N/A 오류, #NA, NA 오류)</span></p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;#N/A 오류는 일반적으로 수식이 찾도록 요청받은 것을 찾을 수 없음을 나타내며, 가장 흔한 원인은 XLOOKUP·VLOOKUP·HLOOKUP·LOOKUP·MATCH 함수에서 참조 값을 찾지 못하는 경우&quot;라고 설명합니다. 예를 들어 찾기 표에 &#x27;Banana&#x27;가 없으면 VLOOKUP은 #N/A를 반환하며, 찾을 값이 원본에 있는지 확인하거나 =IFERROR(수식,0)처럼 오류 처리기를 사용해 해결합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">주관식</span> 수식이 오류로 평가되면 사용자가 지정한 값을 반환하고, 오류가 아니면 수식 결과를 그대로 반환하는 논리 함수는 무엇입니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> IFERROR <span class="also">(함께 인정: IFERROR 함수, IFERROR())</span></p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서의 함수 목록은 IFERROR를 &quot;수식이 오류로 평가되면 지정한 값을 반환하고, 그렇지 않으면 수식의 결과를 반환하는&quot; 논리 함수로 설명합니다. #DIV/0! 오류 문서도 =IFERROR(A2/A3,0)처럼 나눗셈을 IFERROR 안에 넣어 오류 대신 0을 표시하는 방법을 소개합니다. IF와 달리 조건식 없이 오류 여부만으로 분기한다는 점이 특징입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">주관식</span> 표 범위의 첫 번째 열에서 값을 찾은 뒤, 같은 행에서 지정한 열 번호(col_index_num)의 값을 반환하는 찾기 함수는 무엇입니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> VLOOKUP <span class="also">(함께 인정: VLOOKUP 함수, VLOOKUP())</span></p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;표나 범위에서 행 기준으로 무언가를 찾아야 할 때 VLOOKUP을 사용한다&quot;고 설명하며, 구문은 VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])입니다. col_index_num은 &quot;table_array의 맨 왼쪽 열을 1로 하여 반환할 값이 있는 열 번호&quot;입니다. 표의 첫 행에서 찾아 열 방향으로 값을 반환하는 HLOOKUP과 구분해 두세요.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">주관식</span> 텍스트 값에서 각 단어의 첫 글자를 대문자로 바꾸고 나머지는 소문자로 만드는 Excel 텍스트 함수는 무엇입니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> PROPER <span class="also">(함께 인정: PROPER 함수, PROPER())</span></p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서의 함수 목록은 PROPER를 &quot;텍스트 값의 각 단어 첫 글자를 대문자로 만드는&quot; 텍스트 함수로 설명합니다. 같은 목록에서 UPPER는 텍스트를 모두 대문자로, LOWER는 모두 소문자로 변환하고, TRIM은 텍스트에서 공백을 제거합니다. 대소문자 변환 함수 세 가지의 차이를 정확히 구분해 두세요.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">주관식</span> 지정한 범위 안에서 비어 있는 셀의 개수를 세는 Excel 통계 함수는 무엇입니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> COUNTBLANK <span class="also">(함께 인정: COUNTBLANK 함수, COUNTBLANK())</span></p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서의 함수 목록은 COUNTBLANK를 &quot;범위 내 빈 셀의 개수를 세는&quot; 통계 함수로 설명합니다. 같은 목록에서 COUNT는 인수 목록의 숫자 개수, COUNTA는 값이 들어 있는 셀 개수를 셉니다. 세 함수는 이름이 비슷하지만 세는 대상이 완전히 다르므로, 빈 셀은 COUNTBLANK, 숫자는 COUNT, 비어 있지 않은 모든 값은 COUNTA로 정리해 두세요.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">주관식</span> 워크시트의 단일 셀 안에 들어가는 작은 차트로, 데이터의 추세를 시각적으로 보여 주는 Excel 기능을 무엇이라고 합니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 스파크라인 <span class="also">(함께 인정: 스파크 라인, sparkline, sparklines)</span></p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;스파크라인은 워크시트의 단일 셀 안에 들어가는 작은 차트로, 데이터의 추세를 시각적으로 나타내고 보여 주는 데 사용할 수 있다&quot;고 설명합니다. [삽입] 탭 [스파크라인] 그룹에서 꺾은선형·열·승패 중 하나를 고르고 데이터 범위를 지정해 만들며, 만든 뒤에도 종류·스타일·서식을 바꾸고 꺾은선형 스파크라인에는 표식을 표시할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">주관식</span> 수식의 결과값은 알지만 그 결과를 얻기 위해 필요한 입력 값을 모를 때, 입력 값을 거꾸로 찾아 주는 Excel의 가상 분석 기능은 무엇입니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 목표값 찾기 <span class="also">(함께 인정: 목표값찾기, 목표 값 찾기, goal seek, goalseek)</span></p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 &quot;수식에서 원하는 결과는 알지만 그 결과를 얻기 위해 수식에 필요한 입력 값을 모른다면 목표값 찾기 기능을 사용한다&quot;고 설명합니다. 시나리오 문서도 &quot;목표값 찾기는 결과를 가지고 거꾸로 추정하여 그 결과를 만드는 입력 값을 찾는다는 점에서 시나리오·데이터 표와 다르다&quot;고 밝힙니다. [데이터] 탭 [예측] 그룹의 [가상 분석] 메뉴에서 실행합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">주관식</span> 워크시트가 여러 페이지에 걸쳐 인쇄될 때 특정 행이나 열을 모든 페이지에 제목으로 반복해서 인쇄하는 [페이지 설정] 대화상자 [시트] 탭의 옵션을 무엇이라고 합니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 인쇄 제목 <span class="also">(함께 인정: 인쇄제목, print titles, print title, 반복할 행, 반복할 행/열)</span></p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서의 페이지 설정 설명은 &quot;인쇄 제목 아래에서 옵션을 선택하면 인쇄된 워크시트의 모든 페이지에 같은 열이나 행을 제목으로 인쇄할 수 있다. 각 페이지의 가로 제목으로 특정 행을 원하면 [반복할 행], 세로 제목을 원하면 [반복할 열]을 선택한다&quot;고 안내합니다. 예를 들어 첫 행의 열 머리글을 매 페이지 위에 인쇄하려면 반복할 행에 $1:$1을 지정합니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

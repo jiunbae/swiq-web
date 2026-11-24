@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>표준어·띄어쓰기 퀴즈 | Swiq</title>
-<meta name="description" content="표준어 판정과 띄어쓰기 규칙. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="표준어 판정과 띄어쓰기 규칙. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="표준어·띄어쓰기 퀴즈 | Swiq">
-<meta property="og:description" content="표준어 판정과 띄어쓰기 규칙. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="표준어 판정과 띄어쓰기 규칙. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.korean-language.standard/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.korean-language.standard.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="표준어·띄어쓰기 퀴즈 | Swiq">
-<meta name="twitter:description" content="표준어 판정과 띄어쓰기 규칙. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="표준어 판정과 띄어쓰기 규칙. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.korean-language.standard.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"표준어·띄어쓰기","description":"표준어 판정과 띄어쓰기 규칙. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.korean-language.standard/","inLanguage":"ko","about":{"@type":"Thing","name":"국어"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"'강낭콩'은 표준어다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '강낭콩'이 표준어이며 '강남콩'은 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'숫소'가 표준어이고 '수소'는 틀린 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 수컷 소는 '수소'가 표준어입니다. '숫-'은 양·염소·쥐에만 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'위층'은 표준어다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '위층'이 맞습니다. 뒷말이 거센소리라 사이시옷을 붙이지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조사는 앞말과 띄어 써야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 조사는 앞말에 붙여 씁니다(예: 학교에서, 사람은)."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"단위를 나타내는 명사는 앞말과 띄어 쓰는 것이 원칙이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '한 개', '두 마리'처럼 단위 명사는 띄어 쓰는 것이 원칙입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'짜장면'은 표준어로 인정되지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '짜장면'은 2011년부터 '자장면'과 함께 표준어로 인정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'냄비'는 표준어다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '냄비'가 표준어이며 '남비'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성과 이름은 반드시 띄어 써야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 성과 이름은 붙여 씁니다(예: 홍길동)."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'건더기'는 표준어다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '건더기'가 표준어이며 '건데기'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"의존명사 '것'은 앞말에 붙여 쓴다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 의존명사 '것'은 앞말과 띄어 씁니다(예: 먹을 것)."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'숟가락'은 표준어다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '숟가락'이 맞습니다. '술+가락'에서 받침이 'ㄷ'으로 적힙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'무릅'이 '무릎'의 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '무릎'입니다. 받침은 'ㅍ'입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'아지랑이'는 표준어다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '아지랑이'가 표준어입니다. 'ㅣ' 모음 역행 동화를 인정하지 않아 '아지랭이'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"토끼가 뛰는 모양은 '깡총깡총'이 표준어다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '깡충깡충'입니다. 모음조화에서 벗어난 형태가 굳어져 표준이 된 경우입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"벽에 흙이나 시멘트를 바르는 기술자는 '미장이'가 표준어다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 기술자에게는 '-장이'를 붙여 '미장이'가 맞습니다. 성질·습관에는 '멋쟁이'처럼 '-쟁이'를 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"천둥을 뜻하는 '우뢰'는 표준어다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 고유어 '우레'입니다. 한자어로 잘못 인식된 '우뢰'는 표준어가 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"위·아래의 대립이 없는 말에는 '웃어른'처럼 '웃-'을 쓴다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '아래어른'이 없듯 위·아래 대립이 없으면 '웃-'을 써서 '웃어른'이 표준어입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"보증금 없이 다달이 내는 방세를 뜻하는 '삭월세'는 표준어다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '사글세'입니다. 어원 의식이 멀어져 굳어진 형태를 표준으로 삼아 '삭월세'는 버렸습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성미가 까다롭다는 뜻의 '괴팍하다'는 표준어다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 모음이 단순화한 '괴팍하다'가 표준어이며 '괴퍅하다'는 쓰지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"쌈을 싸 먹는 채소는 '상치'가 표준어다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '상추'입니다. '상치'는 표준어가 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'멍게'는 '우렁쉥이'와 함께 표준어로 인정된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 본래 '우렁쉥이'가 표준어였으나 널리 쓰이는 '멍게'도 함께 표준어로 인정되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고양이를 닮은 야생 동물을 뜻하는 '삵쾡이'는 표준어다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '살쾡이'와 '삵'입니다. '삵쾡이'는 표준어가 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'맨날'은 '만날'과 함께 표준어다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '맨날'은 2011년에 '만날'과 같은 뜻의 복수 표준어로 인정되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"볶은 곡식 가루를 뜻하는 '미싯가루'는 표준어다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '미숫가루'입니다. '미싯가루'는 표준어가 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'이쁘다'는 표준어로 인정된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '이쁘다'는 2015년에 '예쁘다'와 같은 뜻의 복수 표준어로 인정되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"순서를 나타내는 말로 '세째'가 표준어다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '셋째'입니다. '세째', '네째'는 버리고 '셋째', '넷째'로 통일했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'삐지다'는 '삐치다'와 함께 표준어다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '삐지다'는 2014년에 '삐치다'와 같은 뜻의 복수 표준어로 인정되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"발목의 튀어나온 뼈를 뜻하는 '복숭아뼈'는 표준어가 아니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '복숭아뼈'는 2011년에 '복사뼈'와 함께 표준어로 인정되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'읽어 보다'처럼 보조 용언은 본용언과 띄어 씀이 원칙이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 보조 용언은 띄어 씀이 원칙이며, 경우에 따라 '읽어보다'처럼 붙여 씀도 허용됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"이름 뒤에 붙는 호칭 '씨'는 '홍길동씨'처럼 붙여 써야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 호칭어 '씨'는 '홍길동 씨'처럼 이름과 띄어 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"수를 우리말로 적을 때는 '십이억 삼천사백만'처럼 만(萬) 단위로 띄어 쓴다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 한글 맞춤법은 수를 적을 때 만 단위로 띄어 쓰도록 정하고 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'하나밖에 없다'의 '밖에'는 앞말과 띄어 써야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '그것 말고는'을 뜻하는 '밖에'는 조사이므로 '하나밖에'처럼 앞말에 붙여 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'떠난 지 사흘이 됐다'에서 시간의 경과를 뜻하는 '지'는 앞말과 띄어 쓴다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 시간의 경과를 나타내는 '지'는 의존 명사이므로 '떠난 지'처럼 띄어 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'너만큼 잘한다'의 '만큼'은 의존 명사이므로 띄어 쓴다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 체언 뒤의 '만큼'은 조사라 '너만큼'처럼 붙여 씁니다. '노력한 만큼'처럼 용언 뒤에서만 의존 명사로 띄어 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"두 말을 이어 주는 '및'은 앞뒤 말과 띄어 쓴다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '겸', '및', '내지'처럼 두 말을 이어 주는 말은 띄어 씁니다(예: 사과 및 배)."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'밥은커녕 죽도 못 먹었다'의 '은커녕'은 앞말과 띄어 쓴다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '은커녕'은 조사이므로 '밥은커녕'처럼 앞말에 붙여 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'먹을 만하다'의 띄어쓰기로 바른 것은? (1) 먹을 만하다 (2) 먹을만하다 (3) 먹을 만 하다 (4) 먹을만 하다","acceptedAnswer":{"@type":"Answer","text":"1. 먹을 만하다 — 해설: 보조 용언 '만하다'는 띄어 쓰는 것이 원칙입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'아는 것이 힘이다'의 띄어쓰기로 바른 것은? (1) 아는것이힘이다 (2) 아는 것이 힘이다 (3) 아는것이 힘이다 (4) 아는 것이힘이다","acceptedAnswer":{"@type":"Answer","text":"2. 아는 것이 힘이다 — 해설: 의존명사 '것'은 앞말과 띄어 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'강낭콩'과 '강남콩' 중 표준어는? (1) 강남콩이 (2) 강낭콩이 (3) 강낭콩 (4) 강남콩","acceptedAnswer":{"@type":"Answer","text":"3. 강낭콩 — 해설: '강낭콩'이 표준어입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'삐지다'와 '삐치다' 중 표준어는? (1) 삐치다 (2) 둘 다 표준어다 (3) 삐기다 (4) 삐지다","acceptedAnswer":{"@type":"Answer","text":"2. 둘 다 표준어다 — 해설: 2014년부터 '삐지다'와 '삐치다' 모두 표준어입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'안'과 '않' 중 부정 부사로 띄어 쓰는 것은? (1) 안 (2) 않 (3) 둘 다 (4) 상황에 따라 다르다","acceptedAnswer":{"@type":"Answer","text":"1. 안 — 해설: '안'은 부사 '아니'의 준말이라 띄어 쓰고, '않'은 어간입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'열 살'의 띄어쓰기로 바른 것은? (1) 열살이 (2) 열 살 (3) 열살 (4) 열 살이","acceptedAnswer":{"@type":"Answer","text":"2. 열 살 — 해설: 단위 명사는 앞말과 띄어 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'제일'과 '가장' 중 순우리말은?","acceptedAnswer":{"@type":"Answer","text":"가장 — 해설: '제일(第一)'은 한자어입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'짜장면'과 '자장면' 중 표준어로 인정된 것을 모두 쓰기 어렵다면 하나만 쓰세요.","acceptedAnswer":{"@type":"Answer","text":"짜장면 / 자장면 — 해설: 2011년부터 둘 다 표준어로 인정되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'닭' 뒤에 조사 '이'가 붙으면 어떻게 발음되나요? (한글로)","acceptedAnswer":{"@type":"Answer","text":"달기 / [달기] — 해설: 겹받침 뒤에 모음이 오면 뒤 자음이 넘어가 [달기]로 소리 납니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'이따'와 '있다' 중 존재를 뜻하는 것은?","acceptedAnswer":{"@type":"Answer","text":"있다 — 해설: '이따'는 '이따가'의 준말로 시간을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'몇 개'는 띄어 쓸까요, 붙여 쓸까요? (띄어쓴다/붙여쓴다)","acceptedAnswer":{"@type":"Answer","text":"띄어쓴다 / 띄어 쓴다 / 띄어쓰기 / 띄어 — 해설: '몇'은 관형사, '개'는 단위 명사라 띄어 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'뵈요'와 '봬요' 중 바른 표기를 쓰세요.","acceptedAnswer":{"@type":"Answer","text":"봬요 — 해설: '뵈어요'의 준말이라 '봬요'가 맞습니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">국어</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.korean-language.standard">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.korean-language.standard">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.korean-language.standard">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.korean-language.standard.swiq" download="seed.ko.korean-language.standard.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.korean-language.standard.json" download="seed.ko.korean-language.standard.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;강낭콩&#x27;은 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;강낭콩&#x27;이 표준어이며 &#x27;강남콩&#x27;은 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;숫소&#x27;가 표준어이고 &#x27;수소&#x27;는 틀린 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 수컷 소는 &#x27;수소&#x27;가 표준어입니다. &#x27;숫-&#x27;은 양·염소·쥐에만 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;위층&#x27;은 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;위층&#x27;이 맞습니다. 뒷말이 거센소리라 사이시옷을 붙이지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 조사는 앞말과 띄어 써야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 조사는 앞말에 붙여 씁니다(예: 학교에서, 사람은).</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 단위를 나타내는 명사는 앞말과 띄어 쓰는 것이 원칙이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;한 개&#x27;, &#x27;두 마리&#x27;처럼 단위 명사는 띄어 쓰는 것이 원칙입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;짜장면&#x27;은 표준어로 인정되지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;짜장면&#x27;은 2011년부터 &#x27;자장면&#x27;과 함께 표준어로 인정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;냄비&#x27;는 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;냄비&#x27;가 표준어이며 &#x27;남비&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성과 이름은 반드시 띄어 써야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 성과 이름은 붙여 씁니다(예: 홍길동).</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;건더기&#x27;는 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;건더기&#x27;가 표준어이며 &#x27;건데기&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 의존명사 &#x27;것&#x27;은 앞말에 붙여 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 의존명사 &#x27;것&#x27;은 앞말과 띄어 씁니다(예: 먹을 것).</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;숟가락&#x27;은 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;숟가락&#x27;이 맞습니다. &#x27;술+가락&#x27;에서 받침이 &#x27;ㄷ&#x27;으로 적힙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;무릅&#x27;이 &#x27;무릎&#x27;의 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;무릎&#x27;입니다. 받침은 &#x27;ㅍ&#x27;입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;아지랑이&#x27;는 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;아지랑이&#x27;가 표준어입니다. &#x27;ㅣ&#x27; 모음 역행 동화를 인정하지 않아 &#x27;아지랭이&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 토끼가 뛰는 모양은 &#x27;깡총깡총&#x27;이 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;깡충깡충&#x27;입니다. 모음조화에서 벗어난 형태가 굳어져 표준이 된 경우입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 벽에 흙이나 시멘트를 바르는 기술자는 &#x27;미장이&#x27;가 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 기술자에게는 &#x27;-장이&#x27;를 붙여 &#x27;미장이&#x27;가 맞습니다. 성질·습관에는 &#x27;멋쟁이&#x27;처럼 &#x27;-쟁이&#x27;를 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 천둥을 뜻하는 &#x27;우뢰&#x27;는 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 고유어 &#x27;우레&#x27;입니다. 한자어로 잘못 인식된 &#x27;우뢰&#x27;는 표준어가 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 위·아래의 대립이 없는 말에는 &#x27;웃어른&#x27;처럼 &#x27;웃-&#x27;을 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;아래어른&#x27;이 없듯 위·아래 대립이 없으면 &#x27;웃-&#x27;을 써서 &#x27;웃어른&#x27;이 표준어입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 보증금 없이 다달이 내는 방세를 뜻하는 &#x27;삭월세&#x27;는 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;사글세&#x27;입니다. 어원 의식이 멀어져 굳어진 형태를 표준으로 삼아 &#x27;삭월세&#x27;는 버렸습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성미가 까다롭다는 뜻의 &#x27;괴팍하다&#x27;는 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 모음이 단순화한 &#x27;괴팍하다&#x27;가 표준어이며 &#x27;괴퍅하다&#x27;는 쓰지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 쌈을 싸 먹는 채소는 &#x27;상치&#x27;가 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;상추&#x27;입니다. &#x27;상치&#x27;는 표준어가 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;멍게&#x27;는 &#x27;우렁쉥이&#x27;와 함께 표준어로 인정된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 본래 &#x27;우렁쉥이&#x27;가 표준어였으나 널리 쓰이는 &#x27;멍게&#x27;도 함께 표준어로 인정되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고양이를 닮은 야생 동물을 뜻하는 &#x27;삵쾡이&#x27;는 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;살쾡이&#x27;와 &#x27;삵&#x27;입니다. &#x27;삵쾡이&#x27;는 표준어가 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;맨날&#x27;은 &#x27;만날&#x27;과 함께 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;맨날&#x27;은 2011년에 &#x27;만날&#x27;과 같은 뜻의 복수 표준어로 인정되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 볶은 곡식 가루를 뜻하는 &#x27;미싯가루&#x27;는 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;미숫가루&#x27;입니다. &#x27;미싯가루&#x27;는 표준어가 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;이쁘다&#x27;는 표준어로 인정된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;이쁘다&#x27;는 2015년에 &#x27;예쁘다&#x27;와 같은 뜻의 복수 표준어로 인정되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 순서를 나타내는 말로 &#x27;세째&#x27;가 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;셋째&#x27;입니다. &#x27;세째&#x27;, &#x27;네째&#x27;는 버리고 &#x27;셋째&#x27;, &#x27;넷째&#x27;로 통일했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;삐지다&#x27;는 &#x27;삐치다&#x27;와 함께 표준어다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;삐지다&#x27;는 2014년에 &#x27;삐치다&#x27;와 같은 뜻의 복수 표준어로 인정되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 발목의 튀어나온 뼈를 뜻하는 &#x27;복숭아뼈&#x27;는 표준어가 아니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;복숭아뼈&#x27;는 2011년에 &#x27;복사뼈&#x27;와 함께 표준어로 인정되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;읽어 보다&#x27;처럼 보조 용언은 본용언과 띄어 씀이 원칙이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 보조 용언은 띄어 씀이 원칙이며, 경우에 따라 &#x27;읽어보다&#x27;처럼 붙여 씀도 허용됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 이름 뒤에 붙는 호칭 &#x27;씨&#x27;는 &#x27;홍길동씨&#x27;처럼 붙여 써야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 호칭어 &#x27;씨&#x27;는 &#x27;홍길동 씨&#x27;처럼 이름과 띄어 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 수를 우리말로 적을 때는 &#x27;십이억 삼천사백만&#x27;처럼 만(萬) 단위로 띄어 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 한글 맞춤법은 수를 적을 때 만 단위로 띄어 쓰도록 정하고 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;하나밖에 없다&#x27;의 &#x27;밖에&#x27;는 앞말과 띄어 써야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;그것 말고는&#x27;을 뜻하는 &#x27;밖에&#x27;는 조사이므로 &#x27;하나밖에&#x27;처럼 앞말에 붙여 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;떠난 지 사흘이 됐다&#x27;에서 시간의 경과를 뜻하는 &#x27;지&#x27;는 앞말과 띄어 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 시간의 경과를 나타내는 &#x27;지&#x27;는 의존 명사이므로 &#x27;떠난 지&#x27;처럼 띄어 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;너만큼 잘한다&#x27;의 &#x27;만큼&#x27;은 의존 명사이므로 띄어 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 체언 뒤의 &#x27;만큼&#x27;은 조사라 &#x27;너만큼&#x27;처럼 붙여 씁니다. &#x27;노력한 만큼&#x27;처럼 용언 뒤에서만 의존 명사로 띄어 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 두 말을 이어 주는 &#x27;및&#x27;은 앞뒤 말과 띄어 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;겸&#x27;, &#x27;및&#x27;, &#x27;내지&#x27;처럼 두 말을 이어 주는 말은 띄어 씁니다(예: 사과 및 배).</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;밥은커녕 죽도 못 먹었다&#x27;의 &#x27;은커녕&#x27;은 앞말과 띄어 쓴다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;은커녕&#x27;은 조사이므로 &#x27;밥은커녕&#x27;처럼 앞말에 붙여 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;먹을 만하다&#x27;의 띄어쓰기로 바른 것은?</p><ol class="clist-choices"><li>먹을 만하다</li><li>먹을만하다</li><li>먹을 만 하다</li><li>먹을만 하다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 먹을 만하다</p><p class="clist-expl"><b>해설</b> 보조 용언 &#x27;만하다&#x27;는 띄어 쓰는 것이 원칙입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;아는 것이 힘이다&#x27;의 띄어쓰기로 바른 것은?</p><ol class="clist-choices"><li>아는것이힘이다</li><li>아는 것이 힘이다</li><li>아는것이 힘이다</li><li>아는 것이힘이다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 아는 것이 힘이다</p><p class="clist-expl"><b>해설</b> 의존명사 &#x27;것&#x27;은 앞말과 띄어 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;강낭콩&#x27;과 &#x27;강남콩&#x27; 중 표준어는?</p><ol class="clist-choices"><li>강남콩이</li><li>강낭콩이</li><li>강낭콩</li><li>강남콩</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 강낭콩</p><p class="clist-expl"><b>해설</b> &#x27;강낭콩&#x27;이 표준어입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;삐지다&#x27;와 &#x27;삐치다&#x27; 중 표준어는?</p><ol class="clist-choices"><li>삐치다</li><li>둘 다 표준어다</li><li>삐기다</li><li>삐지다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 둘 다 표준어다</p><p class="clist-expl"><b>해설</b> 2014년부터 &#x27;삐지다&#x27;와 &#x27;삐치다&#x27; 모두 표준어입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;안&#x27;과 &#x27;않&#x27; 중 부정 부사로 띄어 쓰는 것은?</p><ol class="clist-choices"><li>안</li><li>않</li><li>둘 다</li><li>상황에 따라 다르다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 안</p><p class="clist-expl"><b>해설</b> &#x27;안&#x27;은 부사 &#x27;아니&#x27;의 준말이라 띄어 쓰고, &#x27;않&#x27;은 어간입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;열 살&#x27;의 띄어쓰기로 바른 것은?</p><ol class="clist-choices"><li>열살이</li><li>열 살</li><li>열살</li><li>열 살이</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 열 살</p><p class="clist-expl"><b>해설</b> 단위 명사는 앞말과 띄어 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;제일&#x27;과 &#x27;가장&#x27; 중 순우리말은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 가장</p><p class="clist-expl"><b>해설</b> &#x27;제일(第一)&#x27;은 한자어입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;짜장면&#x27;과 &#x27;자장면&#x27; 중 표준어로 인정된 것을 모두 쓰기 어렵다면 하나만 쓰세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 짜장면 <span class="also">(함께 인정: 자장면)</span></p><p class="clist-expl"><b>해설</b> 2011년부터 둘 다 표준어로 인정되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;닭&#x27; 뒤에 조사 &#x27;이&#x27;가 붙으면 어떻게 발음되나요? (한글로)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 달기 <span class="also">(함께 인정: [달기])</span></p><p class="clist-expl"><b>해설</b> 겹받침 뒤에 모음이 오면 뒤 자음이 넘어가 [달기]로 소리 납니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;이따&#x27;와 &#x27;있다&#x27; 중 존재를 뜻하는 것은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 있다</p><p class="clist-expl"><b>해설</b> &#x27;이따&#x27;는 &#x27;이따가&#x27;의 준말로 시간을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;몇 개&#x27;는 띄어 쓸까요, 붙여 쓸까요? (띄어쓴다/붙여쓴다)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 띄어쓴다 <span class="also">(함께 인정: 띄어 쓴다, 띄어쓰기, 띄어)</span></p><p class="clist-expl"><b>해설</b> &#x27;몇&#x27;은 관형사, &#x27;개&#x27;는 단위 명사라 띄어 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;뵈요&#x27;와 &#x27;봬요&#x27; 중 바른 표기를 쓰세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 봬요</p><p class="clist-expl"><b>해설</b> &#x27;뵈어요&#x27;의 준말이라 &#x27;봬요&#x27;가 맞습니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

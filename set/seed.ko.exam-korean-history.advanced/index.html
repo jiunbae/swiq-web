@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>한국사 심화 문제 | 한능검 개념 점검 · Swiq</title>
-<meta name="description" content="제도·사건의 연도와 흐름을 다지는 심화 문제. 개념 점검 48문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta name="description" content="제도·사건의 연도와 흐름을 다지는 심화 문제. 개념 점검 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="한국사 심화 문제 | 한능검 개념 점검 · Swiq">
-<meta property="og:description" content="제도·사건의 연도와 흐름을 다지는 심화 문제. 개념 점검 48문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta property="og:description" content="제도·사건의 연도와 흐름을 다지는 심화 문제. 개념 점검 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.exam-korean-history.advanced/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.exam-korean-history.advanced.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="한국사 심화 문제 | 한능검 개념 점검 · Swiq">
-<meta name="twitter:description" content="제도·사건의 연도와 흐름을 다지는 심화 문제. 개념 점검 48문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta name="twitter:description" content="제도·사건의 연도와 흐름을 다지는 심화 문제. 개념 점검 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.exam-korean-history.advanced.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"한국사 심화","description":"제도·사건의 연도와 흐름을 다지는 심화 문제. 개념 점검 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.exam-korean-history.advanced/","inLanguage":"ko","about":{"@type":"Thing","name":"한국사 시험"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"정약용은 조선 후기 실학자로 목민심서를 저술하였다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 정약용은 실학을 집대성했고 목민심서·경세유표 등을 남겼습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"병자호란은 임진왜란보다 먼저 일어난 전쟁이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 임진왜란(1592)이 먼저, 병자호란(1636)이 나중입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고려 무신정변은 1170년에 일어났다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1170년 정중부 등이 일으킨 무신정변으로 무신 집권기가 시작됐습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"대동법은 조선 세종 때 전국에서 처음 시행되었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 대동법은 광해군 때 경기도에서 처음 시행되어 점차 확대됐습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세종 때 측우기가 제작되어 강우량을 측정하였다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1441년 측우기로 강우량을 재기 시작했습니다. 세종은 과학 기구 발전을 이끌었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조선왕조실록은 해당 왕이 살아 있을 때 편찬을 마치는 것이 원칙이었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 실록은 한 왕이 죽은 뒤 다음 왕 때 사초와 관청 기록 등을 모아 편찬했습니다. 사초는 기록의 독립성을 위해 원칙적으로 왕에게도 공개하지 않았습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"훈련도감은 임진왜란 중에 설치된 군사 기구다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1593년 임진왜란 중 훈련도감이 설치되어 새로운 군사 훈련을 맡았습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"4군 6진을 개척한 왕은 태조 이성계다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 4군 6진은 세종 때 최윤덕·김종서가 개척해 북방 영토를 넓혔습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"균역법은 조선 영조 때 군포 부담을 줄이기 위해 시행되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 영조는 1750년 균역법으로 군포를 내는 양인 남성의 부담을 1년에 2필에서 1필로 줄였습니다. 모든 세금이 절반으로 줄어든 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"강화도 조약은 조선이 미국과 맺은 최초의 근대적 조약이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 강화도 조약(1876)은 일본과 맺은 최초의 근대적 불평등 조약입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"동학 농민 운동은 1894년에 일어났다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1894년 동학 농민 운동이 일어나 반봉건·반외세를 외쳤습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"갑신정변은 갑오개혁 이후에 일어났다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 갑신정변(1884)이 먼저이고 갑오개혁(1894)이 나중입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"위화도 회군은 1388년 이성계가 요동 정벌 도중 군대를 돌린 사건이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1388년 이성계는 위화도에서 회군해 정권을 장악했고, 이는 조선 건국의 발판이 되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고려의 과거제는 성종 때 처음 도입되었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 과거제는 광종 때(958) 쌍기의 건의로 처음 실시되었습니다. 성종은 유교 정치 체제를 정비한 왕입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"노비안검법은 고려 광종이 실시하였다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 광종은 노비안검법(956)으로 억울하게 노비가 된 사람을 풀어주어 호족의 힘을 약화시켰습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"묘청의 서경 천도 운동은 개경 세력의 지지를 받아 성공하였다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 묘청의 서경 천도 운동(1135)은 김부식이 이끄는 관군에 진압되어 실패했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조선 태종은 6조 직계제를 시행하여 왕권을 강화하였다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 태종은 6조가 의정부를 거치지 않고 왕에게 직접 보고하는 6조 직계제로 왕권을 강화했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"직전법은 고려 공민왕 때 시행되었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 직전법은 조선 세조 때인 1466년 시행되어 현직 관리에게만 수조권을 지급하도록 한 제도입니다. 토지 자체의 소유권을 나누어 준다는 뜻은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"삼별초는 개경 환도에 반대하여 진도와 제주도에서 항쟁하였다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 삼별초는 몽골과의 강화와 개경 환도에 반발해 강화도에서 진도, 제주도로 옮겨가며 항쟁했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"병인양요는 미국 함대가 강화도를 침공한 사건이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 병인양요(1866)는 프랑스가 병인박해를 구실로 강화도를 침공한 사건입니다. 미국의 침공은 신미양요(1871)입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"규장각은 정조가 설치한 왕실 도서관이자 학술 기관이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 정조는 즉위 직후 규장각을 설치해 학문 연구와 개혁 정치의 중심 기구로 삼았습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성균관 앞에 탕평비를 세워 탕평책의 뜻을 알린 왕은 정조다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 탕평비(1742)는 영조가 세웠습니다. 영조가 탕평책을 본격 추진했고 정조가 이를 계승했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"공민왕은 쌍성총관부를 공격하여 철령 이북의 땅을 되찾았다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 공민왕은 1356년 반원 개혁의 하나로 쌍성총관부를 공격해 철령 이북 영토를 수복했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조선의 기본 법전인 경국대전은 세종 때 완성되어 반포되었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 경국대전은 세조 때 편찬을 시작해 성종 때(1485) 완성·반포되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"신라 신문왕은 국학을 설립하고 관료전을 지급하는 등 왕권을 강화하였다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 신문왕은 국학 설립(682), 관료전 지급, 녹읍 폐지 등으로 귀족을 누르고 왕권을 강화했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"이자겸의 난은 무신정변 이후에 일어났다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 이자겸의 난(1126)은 무신정변(1170)보다 앞서 일어난 문벌 귀족 사회의 동요 사건입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고려 성종은 최승로의 시무 28조를 받아들여 유교 정치 이념을 확립하였다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 성종은 최승로의 시무 28조를 받아들여 유교 이념에 따라 통치 체제를 정비했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"임술 농민 봉기(1862)는 흥선대원군 집권기에 일어났다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 임술 농민 봉기는 철종 때 삼정의 문란에 항의해 일어났습니다. 흥선대원군 집권은 1863년 고종 즉위 이후입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"비변사는 임진왜란을 거치며 국정 전반을 다루는 최고 기구로 성장하였다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 임시 군사 회의 기구였던 비변사는 임진왜란을 거치며 국정 전반을 총괄하는 기구가 되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"나선 정벌은 조선이 명나라의 요청으로 일본에 군대를 보낸 사건이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 나선 정벌은 효종 때 청의 요청으로 러시아(나선) 세력을 막기 위해 조총 부대를 파견한 일입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"광해군은 명과 후금 사이에서 중립 외교를 펼쳤다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 광해군은 강홍립 파병에서 보듯 명과 후금 사이에서 실리를 챙기는 중립 외교를 펼쳤습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인조반정으로 폐위된 왕은 연산군이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 인조반정(1623)으로 폐위된 왕은 광해군입니다. 연산군은 중종반정(1506)으로 쫓겨났습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조선 후기에는 상평통보가 전국적으로 유통되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 숙종 때부터 상평통보가 널리 주조되어 조선 후기 상품 화폐 경제의 발달을 뒷받침했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"척화비는 강화도 조약 체결 직후에 세워졌다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 척화비는 신미양요 직후인 1871년 흥선대원군이 통상 수교 거부 의지를 알리려 세웠습니다. 강화도 조약(1876)보다 앞섭니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조선에서는 홍문관, 사헌부, 사간원을 합쳐 삼사라고 불렀다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 삼사(홍문관·사헌부·사간원)는 언론 기능을 담당하며 권력의 독점을 견제했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"진대법은 신라 지증왕이 실시한 빈민 구휼 제도다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 진대법은 고구려 고국천왕 때(194) 봄에 곡식을 빌려주고 가을에 갚게 한 구휼 제도입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고려 광종이 왕권 강화를 위해 실시한 제도는? (1) 노비안검법 (2) 골품제 (3) 음서제 (4) 호패법","acceptedAnswer":{"@type":"Answer","text":"1. 노비안검법 — 해설: 노비안검법으로 호족의 경제 기반을 약화시켰습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조선 후기 실학자 중 '북학의'를 지은 사람은? (1) 이익 (2) 박제가 (3) 정약용 (4) 유형원","acceptedAnswer":{"@type":"Answer","text":"2. 박제가 — 해설: 박제가는 청의 문물 수용을 주장했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고려 시대 토지 제도로 관리에게 수조권을 준 제도는? (1) 균전제 (2) 직전법 (3) 전시과 (4) 과전법","acceptedAnswer":{"@type":"Answer","text":"3. 전시과 — 해설: 전시과는 관료 등을 등급에 따라 나누어 전지와 시지를 지급한 제도입니다. 관리에게 지급한 것은 해당 토지의 조세를 거둘 수 있는 수조권이었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조선 영조가 붕당의 폐해를 줄이려 편 정책은? (1) 쇄국정책 (2) 위민정책 (3) 북벌론 (4) 탕평책","acceptedAnswer":{"@type":"Answer","text":"4. 탕평책 — 해설: 영조와 정조가 탕평책을 폈습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고구려가 수나라의 침입을 막아낸 전투는? (1) 살수대첩 (2) 귀주대첩 (3) 행주대첩 (4) 한산도대첩","acceptedAnswer":{"@type":"Answer","text":"1. 살수대첩 — 해설: 612년 을지문덕이 살수에서 수나라 군대를 크게 물리쳤습니다. 여기서 수는 나라 이름이며 해군을 뜻하지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고려 시대 거란의 침입을 물리친 귀주대첩의 장군은? (1) 김윤후 (2) 강감찬 (3) 윤관 (4) 서희","acceptedAnswer":{"@type":"Answer","text":"2. 강감찬 — 해설: 1019년 강감찬이 귀주에서 크게 승리했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조선 세조 때 편찬을 시작하여 성종 때 최종 완성·반포한 기본 법전은?","acceptedAnswer":{"@type":"Answer","text":"경국대전 — 해설: 조선의 통치 규범을 집대성한 법전입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고려 말 신진사대부가 추진한 토지 개혁 제도의 이름은?","acceptedAnswer":{"@type":"Answer","text":"과전법 — 해설: 1391년 시행되어 조선 건국의 경제 기반이 되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"서희가 거란과 담판해 확보한 지역의 이름은?","acceptedAnswer":{"@type":"Answer","text":"강동 6주 / 강동6주 — 해설: 993년 서희의 담판으로 압록강 동쪽 땅에 대한 권리를 인정받고, 이후 여진을 몰아내고 성을 쌓아 강동 6주를 확보했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조선 후기 청의 문물을 배우자고 주장한 실학의 갈래는?","acceptedAnswer":{"@type":"Answer","text":"북학파 / 이용후생학파 / 중상학파 — 해설: 박지원·박제가 등이 대표적입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'대동여지도'를 만든 조선의 지리학자는?","acceptedAnswer":{"@type":"Answer","text":"김정호 — 해설: 1861년 목판으로 간행했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조선의 승정원에서 왕명 출납과 행정 업무 등을 날마다 기록한, 2001년 유네스코 세계기록유산에 등재된 기록물은?","acceptedAnswer":{"@type":"Answer","text":"승정원일기 — 해설: 승정원일기는 승정원의 주서가 작성한 일기입니다. 세계기록유산 등재 연도는 2001년으로, 1997년에 등재된 조선왕조실록과 다릅니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">한국사 시험</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.exam-korean-history.advanced">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.exam-korean-history.advanced">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.exam-korean-history.advanced">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.exam-korean-history.advanced.swiq" download="seed.ko.exam-korean-history.advanced.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.exam-korean-history.advanced.json" download="seed.ko.exam-korean-history.advanced.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정약용은 조선 후기 실학자로 목민심서를 저술하였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 정약용은 실학을 집대성했고 목민심서·경세유표 등을 남겼습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 병자호란은 임진왜란보다 먼저 일어난 전쟁이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 임진왜란(1592)이 먼저, 병자호란(1636)이 나중입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고려 무신정변은 1170년에 일어났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1170년 정중부 등이 일으킨 무신정변으로 무신 집권기가 시작됐습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 대동법은 조선 세종 때 전국에서 처음 시행되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 대동법은 광해군 때 경기도에서 처음 시행되어 점차 확대됐습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 세종 때 측우기가 제작되어 강우량을 측정하였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1441년 측우기로 강우량을 재기 시작했습니다. 세종은 과학 기구 발전을 이끌었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 조선왕조실록은 해당 왕이 살아 있을 때 편찬을 마치는 것이 원칙이었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 실록은 한 왕이 죽은 뒤 다음 왕 때 사초와 관청 기록 등을 모아 편찬했습니다. 사초는 기록의 독립성을 위해 원칙적으로 왕에게도 공개하지 않았습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 훈련도감은 임진왜란 중에 설치된 군사 기구다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1593년 임진왜란 중 훈련도감이 설치되어 새로운 군사 훈련을 맡았습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 4군 6진을 개척한 왕은 태조 이성계다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 4군 6진은 세종 때 최윤덕·김종서가 개척해 북방 영토를 넓혔습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 균역법은 조선 영조 때 군포 부담을 줄이기 위해 시행되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 영조는 1750년 균역법으로 군포를 내는 양인 남성의 부담을 1년에 2필에서 1필로 줄였습니다. 모든 세금이 절반으로 줄어든 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 강화도 조약은 조선이 미국과 맺은 최초의 근대적 조약이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 강화도 조약(1876)은 일본과 맺은 최초의 근대적 불평등 조약입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 동학 농민 운동은 1894년에 일어났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1894년 동학 농민 운동이 일어나 반봉건·반외세를 외쳤습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 갑신정변은 갑오개혁 이후에 일어났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 갑신정변(1884)이 먼저이고 갑오개혁(1894)이 나중입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 위화도 회군은 1388년 이성계가 요동 정벌 도중 군대를 돌린 사건이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1388년 이성계는 위화도에서 회군해 정권을 장악했고, 이는 조선 건국의 발판이 되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고려의 과거제는 성종 때 처음 도입되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 과거제는 광종 때(958) 쌍기의 건의로 처음 실시되었습니다. 성종은 유교 정치 체제를 정비한 왕입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 노비안검법은 고려 광종이 실시하였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 광종은 노비안검법(956)으로 억울하게 노비가 된 사람을 풀어주어 호족의 힘을 약화시켰습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 묘청의 서경 천도 운동은 개경 세력의 지지를 받아 성공하였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 묘청의 서경 천도 운동(1135)은 김부식이 이끄는 관군에 진압되어 실패했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 조선 태종은 6조 직계제를 시행하여 왕권을 강화하였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 태종은 6조가 의정부를 거치지 않고 왕에게 직접 보고하는 6조 직계제로 왕권을 강화했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 직전법은 고려 공민왕 때 시행되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 직전법은 조선 세조 때인 1466년 시행되어 현직 관리에게만 수조권을 지급하도록 한 제도입니다. 토지 자체의 소유권을 나누어 준다는 뜻은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 삼별초는 개경 환도에 반대하여 진도와 제주도에서 항쟁하였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 삼별초는 몽골과의 강화와 개경 환도에 반발해 강화도에서 진도, 제주도로 옮겨가며 항쟁했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 병인양요는 미국 함대가 강화도를 침공한 사건이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 병인양요(1866)는 프랑스가 병인박해를 구실로 강화도를 침공한 사건입니다. 미국의 침공은 신미양요(1871)입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 규장각은 정조가 설치한 왕실 도서관이자 학술 기관이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 정조는 즉위 직후 규장각을 설치해 학문 연구와 개혁 정치의 중심 기구로 삼았습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성균관 앞에 탕평비를 세워 탕평책의 뜻을 알린 왕은 정조다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 탕평비(1742)는 영조가 세웠습니다. 영조가 탕평책을 본격 추진했고 정조가 이를 계승했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 공민왕은 쌍성총관부를 공격하여 철령 이북의 땅을 되찾았다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 공민왕은 1356년 반원 개혁의 하나로 쌍성총관부를 공격해 철령 이북 영토를 수복했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 조선의 기본 법전인 경국대전은 세종 때 완성되어 반포되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 경국대전은 세조 때 편찬을 시작해 성종 때(1485) 완성·반포되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 신라 신문왕은 국학을 설립하고 관료전을 지급하는 등 왕권을 강화하였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 신문왕은 국학 설립(682), 관료전 지급, 녹읍 폐지 등으로 귀족을 누르고 왕권을 강화했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 이자겸의 난은 무신정변 이후에 일어났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 이자겸의 난(1126)은 무신정변(1170)보다 앞서 일어난 문벌 귀족 사회의 동요 사건입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고려 성종은 최승로의 시무 28조를 받아들여 유교 정치 이념을 확립하였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 성종은 최승로의 시무 28조를 받아들여 유교 이념에 따라 통치 체제를 정비했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 임술 농민 봉기(1862)는 흥선대원군 집권기에 일어났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 임술 농민 봉기는 철종 때 삼정의 문란에 항의해 일어났습니다. 흥선대원군 집권은 1863년 고종 즉위 이후입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 비변사는 임진왜란을 거치며 국정 전반을 다루는 최고 기구로 성장하였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 임시 군사 회의 기구였던 비변사는 임진왜란을 거치며 국정 전반을 총괄하는 기구가 되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 나선 정벌은 조선이 명나라의 요청으로 일본에 군대를 보낸 사건이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 나선 정벌은 효종 때 청의 요청으로 러시아(나선) 세력을 막기 위해 조총 부대를 파견한 일입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 광해군은 명과 후금 사이에서 중립 외교를 펼쳤다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 광해군은 강홍립 파병에서 보듯 명과 후금 사이에서 실리를 챙기는 중립 외교를 펼쳤습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 인조반정으로 폐위된 왕은 연산군이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 인조반정(1623)으로 폐위된 왕은 광해군입니다. 연산군은 중종반정(1506)으로 쫓겨났습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 조선 후기에는 상평통보가 전국적으로 유통되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 숙종 때부터 상평통보가 널리 주조되어 조선 후기 상품 화폐 경제의 발달을 뒷받침했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 척화비는 강화도 조약 체결 직후에 세워졌다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 척화비는 신미양요 직후인 1871년 흥선대원군이 통상 수교 거부 의지를 알리려 세웠습니다. 강화도 조약(1876)보다 앞섭니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 조선에서는 홍문관, 사헌부, 사간원을 합쳐 삼사라고 불렀다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 삼사(홍문관·사헌부·사간원)는 언론 기능을 담당하며 권력의 독점을 견제했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 진대법은 신라 지증왕이 실시한 빈민 구휼 제도다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 진대법은 고구려 고국천왕 때(194) 봄에 곡식을 빌려주고 가을에 갚게 한 구휼 제도입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 고려 광종이 왕권 강화를 위해 실시한 제도는?</p><ol class="clist-choices"><li>노비안검법</li><li>골품제</li><li>음서제</li><li>호패법</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 노비안검법</p><p class="clist-expl"><b>해설</b> 노비안검법으로 호족의 경제 기반을 약화시켰습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 조선 후기 실학자 중 &#x27;북학의&#x27;를 지은 사람은?</p><ol class="clist-choices"><li>이익</li><li>박제가</li><li>정약용</li><li>유형원</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 박제가</p><p class="clist-expl"><b>해설</b> 박제가는 청의 문물 수용을 주장했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 고려 시대 토지 제도로 관리에게 수조권을 준 제도는?</p><ol class="clist-choices"><li>균전제</li><li>직전법</li><li>전시과</li><li>과전법</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 전시과</p><p class="clist-expl"><b>해설</b> 전시과는 관료 등을 등급에 따라 나누어 전지와 시지를 지급한 제도입니다. 관리에게 지급한 것은 해당 토지의 조세를 거둘 수 있는 수조권이었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 조선 영조가 붕당의 폐해를 줄이려 편 정책은?</p><ol class="clist-choices"><li>쇄국정책</li><li>위민정책</li><li>북벌론</li><li>탕평책</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 탕평책</p><p class="clist-expl"><b>해설</b> 영조와 정조가 탕평책을 폈습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 고구려가 수나라의 침입을 막아낸 전투는?</p><ol class="clist-choices"><li>살수대첩</li><li>귀주대첩</li><li>행주대첩</li><li>한산도대첩</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 살수대첩</p><p class="clist-expl"><b>해설</b> 612년 을지문덕이 살수에서 수나라 군대를 크게 물리쳤습니다. 여기서 수는 나라 이름이며 해군을 뜻하지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 고려 시대 거란의 침입을 물리친 귀주대첩의 장군은?</p><ol class="clist-choices"><li>김윤후</li><li>강감찬</li><li>윤관</li><li>서희</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 강감찬</p><p class="clist-expl"><b>해설</b> 1019년 강감찬이 귀주에서 크게 승리했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> 조선 세조 때 편찬을 시작하여 성종 때 최종 완성·반포한 기본 법전은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 경국대전</p><p class="clist-expl"><b>해설</b> 조선의 통치 규범을 집대성한 법전입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> 고려 말 신진사대부가 추진한 토지 개혁 제도의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 과전법</p><p class="clist-expl"><b>해설</b> 1391년 시행되어 조선 건국의 경제 기반이 되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> 서희가 거란과 담판해 확보한 지역의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 강동 6주 <span class="also">(함께 인정: 강동6주)</span></p><p class="clist-expl"><b>해설</b> 993년 서희의 담판으로 압록강 동쪽 땅에 대한 권리를 인정받고, 이후 여진을 몰아내고 성을 쌓아 강동 6주를 확보했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> 조선 후기 청의 문물을 배우자고 주장한 실학의 갈래는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 북학파 <span class="also">(함께 인정: 이용후생학파, 중상학파)</span></p><p class="clist-expl"><b>해설</b> 박지원·박제가 등이 대표적입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;대동여지도&#x27;를 만든 조선의 지리학자는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 김정호</p><p class="clist-expl"><b>해설</b> 1861년 목판으로 간행했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> 조선의 승정원에서 왕명 출납과 행정 업무 등을 날마다 기록한, 2001년 유네스코 세계기록유산에 등재된 기록물은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 승정원일기</p><p class="clist-expl"><b>해설</b> 승정원일기는 승정원의 주서가 작성한 일기입니다. 세계기록유산 등재 연도는 2001년으로, 1997년에 등재된 조선왕조실록과 다릅니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

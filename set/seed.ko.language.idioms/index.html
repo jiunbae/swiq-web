@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>사자성어 뜻 퀴즈 | Swiq</title>
-<meta name="description" content="자주 쓰는 사자성어의 뜻. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="자주 쓰는 사자성어의 뜻. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="사자성어 뜻 퀴즈 | Swiq">
-<meta property="og:description" content="자주 쓰는 사자성어의 뜻. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="자주 쓰는 사자성어의 뜻. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.language.idioms/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.language.idioms.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="사자성어 뜻 퀴즈 | Swiq">
-<meta name="twitter:description" content="자주 쓰는 사자성어의 뜻. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="자주 쓰는 사자성어의 뜻. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.language.idioms.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"사자성어 뜻","description":"자주 쓰는 사자성어의 뜻. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.language.idioms/","inLanguage":"ko","about":{"@type":"Thing","name":"언어"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"'유비무환'은 미리 준비해 두면 걱정할 것이 없다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 유비무환(有備無患)은 미리 준비가 되어 있으면 근심이 없다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'일석이조'는 한 가지 일로 두 가지 이익을 얻는다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 일석이조(一石二鳥)는 돌 하나로 새 두 마리를 잡듯 한 번에 두 가지 이득을 얻음을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'고진감래'는 고생 끝에 즐거움이 온다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 고진감래(苦盡甘來)는 쓴 것이 다하면 단 것이 온다는 뜻으로, 고생 끝에 낙이 옴을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'대기만성'은 크게 될 사람은 늦게 이루어진다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 대기만성(大器晩成)은 큰 그릇은 늦게 만들어진다는 뜻으로, 크게 될 인물은 늦게 성공함을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'금상첨화'는 좋은 일에 또 좋은 일이 더해진다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 금상첨화(錦上添花)는 비단 위에 꽃을 더한다는 뜻으로, 좋은 일이 겹침을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'우이독경'은 아무리 말해도 알아듣지 못함을 이르는 말이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 우이독경(牛耳讀經)은 '쇠귀에 경 읽기'로, 아무리 일러도 소용없음을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'동문서답'은 묻는 말에 딱 맞는 정답을 한다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 동문서답(東問西答)은 물음과 전혀 상관없는 엉뚱한 대답을 함을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'작심삼일'은 한번 세운 결심이 오래 굳게 지속된다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 작심삼일(作心三日)은 먹은 마음이 사흘을 못 간다는 뜻으로, 결심이 오래가지 못함을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'어부지리'는 힘센 두 사람이 서로 힘을 합친다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 어부지리(漁父之利)는 둘이 다투는 사이 제3자가 이익을 가로챔을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'조삼모사'는 있는 그대로 정직하게 알린다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 조삼모사(朝三暮四)는 얕은꾀로 남을 속여 넘김을 이르는 말입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'설상가상'은 좋은 일이 연달아 겹친다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 설상가상(雪上加霜)은 눈 위에 서리가 내리듯 나쁜 일이 겹침을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'천고마비'는 겨울에 몹시 춥다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 천고마비(天高馬肥)는 하늘이 높고 말이 살찐다는 뜻으로, 풍요로운 가을을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'타산지석'은 남의 하찮은 언행도 자신을 갈고닦는 데 도움이 된다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 타산지석(他山之石)은 다른 산의 돌로도 옥을 갈 수 있다는 뜻으로, 남의 언행이 자기 수양에 도움이 됨을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'사면초가'는 사방에서 도움의 손길이 온다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 사면초가(四面楚歌)는 사방이 적에게 둘러싸여 아무 도움도 받을 수 없는 고립된 처지를 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'청출어람'은 제자가 스승보다 더 나아짐을 이르는 말이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 청출어람(靑出於藍)은 쪽에서 나온 푸른 물감이 쪽보다 더 푸르다는 뜻으로, 제자가 스승보다 나음을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'새옹지마'는 말을 잃어버리면 반드시 불행이 온다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 새옹지마(塞翁之馬)는 변방 노인의 말처럼 인생의 길흉화복은 미리 헤아릴 수 없다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'과유불급'은 지나친 것은 미치지 못한 것과 같다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 과유불급(過猶不及)은 정도를 지나침은 모자란 것과 같다는 뜻으로, 중용의 중요함을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'수수방관'은 어려운 사람을 적극적으로 나서서 돕는다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 수수방관(袖手傍觀)은 팔짱을 끼고 곁에서 보기만 한다는 뜻으로, 나서지 않고 내버려 둠을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'온고지신'은 옛것을 익혀 그것을 통해 새것을 안다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 온고지신(溫故知新)은 옛것을 익히고 그것을 미루어 새것을 안다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'이심전심'은 말을 해야만 서로의 마음이 통한다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 이심전심(以心傳心)은 말이나 글 없이도 마음과 마음으로 서로 뜻이 통함을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'개과천선'은 지난 잘못을 고쳐 착하게 된다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 개과천선(改過遷善)은 잘못을 고치고 옳고 착한 길로 들어선다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'근묵자흑'은 먹을 가까이하며 학문에 힘쓴다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 근묵자흑(近墨者黑)은 먹을 가까이하면 검어진다는 뜻으로, 나쁜 사람과 가까이하면 물들기 쉬움을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'다다익선'은 많으면 많을수록 더욱 좋다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 다다익선(多多益善)은 많으면 많을수록 더 좋다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'호가호위'는 호랑이처럼 용맹하게 행동한다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 호가호위(狐假虎威)는 여우가 호랑이의 위세를 빌리듯, 남의 권세를 빌려 위세를 부림을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'죽마고우'는 어릴 때부터 같이 놀며 자란 벗을 이르는 말이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 죽마고우(竹馬故友)는 대말을 타고 놀던 벗이라는 뜻으로, 어릴 때부터 함께 자란 친구를 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'견물생심'은 물건을 아껴 쓰는 검소한 마음을 뜻한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 견물생심(見物生心)은 물건을 실제로 보면 가지고 싶은 욕심이 생김을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'형설지공'은 어려운 처지에서도 부지런히 학문을 닦은 공을 이르는 말이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 형설지공(螢雪之功)은 반딧불과 눈빛으로 글을 읽었다는 데서 온 말로, 고생 속에서 꾸준히 공부한 보람을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'각주구검'은 소중한 칼을 잘 간수한다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 각주구검(刻舟求劍)은 뱃전에 표시를 하고 물에 빠진 칼을 찾으려 한다는 뜻으로, 융통성 없이 낡은 생각을 고집함을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'오리무중'은 일의 갈피를 잡을 수 없는 상태를 이르는 말이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 오리무중(五里霧中)은 오 리에 걸친 짙은 안개 속이라는 뜻으로, 어떻게 해야 할지 갈피를 못 잡음을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'백년하청'은 오래 기다리면 어떤 일이든 반드시 이루어진다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 백년하청(百年河淸)은 황허강이 맑아지기를 기다리듯, 아무리 기다려도 이루어지기 어려운 일을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'십시일반'은 여러 사람이 조금씩 힘을 합하면 한 사람을 돕기 쉽다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 십시일반(十匙一飯)은 밥 열 술이 한 그릇이 된다는 뜻으로, 여럿이 조금씩 보태면 큰 도움이 됨을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'감탄고토'는 크게 감동하여 눈물을 흘린다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 감탄고토(甘呑苦吐)는 달면 삼키고 쓰면 뱉는다는 뜻으로, 제 비위에 따라 옳고 그름을 판단함을 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'감언이설'은 달콤한 말과 이로운 조건으로 남을 꾀는 말을 뜻한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 감언이설(甘言利說)은 귀가 솔깃하도록 달콤한 말과 이로운 조건을 내세워 남을 꾀는 말입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'반포지효'는 스승의 은혜에 보답하는 마음을 이르는 말이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 반포지효(反哺之孝)는 까마귀 새끼가 자라 어미에게 먹이를 물어다 주듯, 자식이 부모의 은혜에 보답하는 효를 이릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'임기응변'은 그때그때의 형편에 맞추어 일을 알맞게 처리한다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 임기응변(臨機應變)은 그때그때 처한 상황에 맞추어 즉각 알맞게 대처함을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'유유상종'은 서로 다른 성격의 사람끼리 잘 어울린다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 유유상종(類類相從)은 같은 무리끼리 서로 사귀며 어울림을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'우물 안 개구리'와 뜻이 통하는 사자성어는? (1) 정저지와 (2) 일석이조 (3) 대기만성 (4) 구사일생","acceptedAnswer":{"@type":"Answer","text":"1. 정저지와 — 해설: 정저지와(井底之蛙)는 우물 안 개구리라는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'같은 값이면 다홍치마'와 통하는 사자성어는? (1) 역지사지 (2) 동가홍상 (3) 청출어람 (4) 고진감래","acceptedAnswer":{"@type":"Answer","text":"2. 동가홍상 — 해설: 동가홍상(同價紅裳)이 바로 그 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'고생 끝에 낙이 온다'는 뜻의 사자성어는? (1) 동병상련 (2) 지피지기 (3) 고진감래 (4) 설상가상","acceptedAnswer":{"@type":"Answer","text":"3. 고진감래 — 해설: 고진감래(苦盡甘來)는 쓴 것이 다하면 단 것이 온다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'제자가 스승보다 뛰어나다'는 뜻의 사자성어는? (1) 온고지신 (2) 괄목상대 (3) 명불허전 (4) 청출어람","acceptedAnswer":{"@type":"Answer","text":"4. 청출어람 — 해설: 청출어람(靑出於藍)은 쪽에서 나온 푸른색이 쪽보다 푸르다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'나쁜 일에 또 나쁜 일이 겹친다'는 뜻은? (1) 설상가상 (2) 금상첨화 (3) 일취월장 (4) 각골난망","acceptedAnswer":{"@type":"Answer","text":"1. 설상가상 — 해설: 설상가상(雪上加霜)은 눈 위에 서리가 더한다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'상대를 알고 나를 알면 백 번 싸워도 위태롭지 않다'에서 나온 말은? (1) 형설지공 (2) 지피지기 (3) 속수무책 (4) 천고마비","acceptedAnswer":{"@type":"Answer","text":"2. 지피지기 — 해설: 지피지기(知彼知己)는 손자병법에서 나왔습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'좋은 일에 또 좋은 일이 더해진다'는 뜻의 사자성어를 쓰세요.","acceptedAnswer":{"@type":"Answer","text":"금상첨화 — 해설: 금상첨화(錦上添花)는 비단 위에 꽃을 더한다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'옛것을 익혀 새것을 안다'는 뜻의 사자성어는?","acceptedAnswer":{"@type":"Answer","text":"온고지신 — 해설: 온고지신(溫故知新)은 논어에서 나온 말입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'하나를 들으면 열을 안다'는 뜻의 사자성어는?","acceptedAnswer":{"@type":"Answer","text":"문일지십 — 해설: 문일지십(聞一知十)은 매우 총명함을 뜻합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'입장을 서로 바꾸어 생각한다'는 뜻의 사자성어는?","acceptedAnswer":{"@type":"Answer","text":"역지사지 — 해설: 역지사지(易地思之)는 처지를 바꾸어 생각한다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'크게 될 사람은 늦게 이루어진다'는 뜻의 사자성어는?","acceptedAnswer":{"@type":"Answer","text":"대기만성 — 해설: 대기만성(大器晩成)은 노자에서 나온 말입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'눈을 비비고 다시 볼 만큼 실력이 늘었다'는 뜻의 사자성어는?","acceptedAnswer":{"@type":"Answer","text":"괄목상대 — 해설: 괄목상대(刮目相對)는 삼국지에서 나온 말입니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">언어</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.language.idioms">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.language.idioms">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.language.idioms">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.language.idioms.swiq" download="seed.ko.language.idioms.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.language.idioms.json" download="seed.ko.language.idioms.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;유비무환&#x27;은 미리 준비해 두면 걱정할 것이 없다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 유비무환(有備無患)은 미리 준비가 되어 있으면 근심이 없다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;일석이조&#x27;는 한 가지 일로 두 가지 이익을 얻는다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 일석이조(一石二鳥)는 돌 하나로 새 두 마리를 잡듯 한 번에 두 가지 이득을 얻음을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;고진감래&#x27;는 고생 끝에 즐거움이 온다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 고진감래(苦盡甘來)는 쓴 것이 다하면 단 것이 온다는 뜻으로, 고생 끝에 낙이 옴을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;대기만성&#x27;은 크게 될 사람은 늦게 이루어진다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 대기만성(大器晩成)은 큰 그릇은 늦게 만들어진다는 뜻으로, 크게 될 인물은 늦게 성공함을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;금상첨화&#x27;는 좋은 일에 또 좋은 일이 더해진다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 금상첨화(錦上添花)는 비단 위에 꽃을 더한다는 뜻으로, 좋은 일이 겹침을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;우이독경&#x27;은 아무리 말해도 알아듣지 못함을 이르는 말이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 우이독경(牛耳讀經)은 &#x27;쇠귀에 경 읽기&#x27;로, 아무리 일러도 소용없음을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;동문서답&#x27;은 묻는 말에 딱 맞는 정답을 한다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 동문서답(東問西答)은 물음과 전혀 상관없는 엉뚱한 대답을 함을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;작심삼일&#x27;은 한번 세운 결심이 오래 굳게 지속된다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 작심삼일(作心三日)은 먹은 마음이 사흘을 못 간다는 뜻으로, 결심이 오래가지 못함을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;어부지리&#x27;는 힘센 두 사람이 서로 힘을 합친다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 어부지리(漁父之利)는 둘이 다투는 사이 제3자가 이익을 가로챔을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;조삼모사&#x27;는 있는 그대로 정직하게 알린다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 조삼모사(朝三暮四)는 얕은꾀로 남을 속여 넘김을 이르는 말입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;설상가상&#x27;은 좋은 일이 연달아 겹친다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 설상가상(雪上加霜)은 눈 위에 서리가 내리듯 나쁜 일이 겹침을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;천고마비&#x27;는 겨울에 몹시 춥다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 천고마비(天高馬肥)는 하늘이 높고 말이 살찐다는 뜻으로, 풍요로운 가을을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;타산지석&#x27;은 남의 하찮은 언행도 자신을 갈고닦는 데 도움이 된다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 타산지석(他山之石)은 다른 산의 돌로도 옥을 갈 수 있다는 뜻으로, 남의 언행이 자기 수양에 도움이 됨을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;사면초가&#x27;는 사방에서 도움의 손길이 온다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 사면초가(四面楚歌)는 사방이 적에게 둘러싸여 아무 도움도 받을 수 없는 고립된 처지를 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;청출어람&#x27;은 제자가 스승보다 더 나아짐을 이르는 말이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 청출어람(靑出於藍)은 쪽에서 나온 푸른 물감이 쪽보다 더 푸르다는 뜻으로, 제자가 스승보다 나음을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;새옹지마&#x27;는 말을 잃어버리면 반드시 불행이 온다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 새옹지마(塞翁之馬)는 변방 노인의 말처럼 인생의 길흉화복은 미리 헤아릴 수 없다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;과유불급&#x27;은 지나친 것은 미치지 못한 것과 같다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 과유불급(過猶不及)은 정도를 지나침은 모자란 것과 같다는 뜻으로, 중용의 중요함을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;수수방관&#x27;은 어려운 사람을 적극적으로 나서서 돕는다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 수수방관(袖手傍觀)은 팔짱을 끼고 곁에서 보기만 한다는 뜻으로, 나서지 않고 내버려 둠을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;온고지신&#x27;은 옛것을 익혀 그것을 통해 새것을 안다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 온고지신(溫故知新)은 옛것을 익히고 그것을 미루어 새것을 안다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;이심전심&#x27;은 말을 해야만 서로의 마음이 통한다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 이심전심(以心傳心)은 말이나 글 없이도 마음과 마음으로 서로 뜻이 통함을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;개과천선&#x27;은 지난 잘못을 고쳐 착하게 된다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 개과천선(改過遷善)은 잘못을 고치고 옳고 착한 길로 들어선다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;근묵자흑&#x27;은 먹을 가까이하며 학문에 힘쓴다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 근묵자흑(近墨者黑)은 먹을 가까이하면 검어진다는 뜻으로, 나쁜 사람과 가까이하면 물들기 쉬움을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;다다익선&#x27;은 많으면 많을수록 더욱 좋다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 다다익선(多多益善)은 많으면 많을수록 더 좋다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;호가호위&#x27;는 호랑이처럼 용맹하게 행동한다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 호가호위(狐假虎威)는 여우가 호랑이의 위세를 빌리듯, 남의 권세를 빌려 위세를 부림을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;죽마고우&#x27;는 어릴 때부터 같이 놀며 자란 벗을 이르는 말이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 죽마고우(竹馬故友)는 대말을 타고 놀던 벗이라는 뜻으로, 어릴 때부터 함께 자란 친구를 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;견물생심&#x27;은 물건을 아껴 쓰는 검소한 마음을 뜻한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 견물생심(見物生心)은 물건을 실제로 보면 가지고 싶은 욕심이 생김을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;형설지공&#x27;은 어려운 처지에서도 부지런히 학문을 닦은 공을 이르는 말이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 형설지공(螢雪之功)은 반딧불과 눈빛으로 글을 읽었다는 데서 온 말로, 고생 속에서 꾸준히 공부한 보람을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;각주구검&#x27;은 소중한 칼을 잘 간수한다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 각주구검(刻舟求劍)은 뱃전에 표시를 하고 물에 빠진 칼을 찾으려 한다는 뜻으로, 융통성 없이 낡은 생각을 고집함을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;오리무중&#x27;은 일의 갈피를 잡을 수 없는 상태를 이르는 말이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 오리무중(五里霧中)은 오 리에 걸친 짙은 안개 속이라는 뜻으로, 어떻게 해야 할지 갈피를 못 잡음을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;백년하청&#x27;은 오래 기다리면 어떤 일이든 반드시 이루어진다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 백년하청(百年河淸)은 황허강이 맑아지기를 기다리듯, 아무리 기다려도 이루어지기 어려운 일을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;십시일반&#x27;은 여러 사람이 조금씩 힘을 합하면 한 사람을 돕기 쉽다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 십시일반(十匙一飯)은 밥 열 술이 한 그릇이 된다는 뜻으로, 여럿이 조금씩 보태면 큰 도움이 됨을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;감탄고토&#x27;는 크게 감동하여 눈물을 흘린다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 감탄고토(甘呑苦吐)는 달면 삼키고 쓰면 뱉는다는 뜻으로, 제 비위에 따라 옳고 그름을 판단함을 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;감언이설&#x27;은 달콤한 말과 이로운 조건으로 남을 꾀는 말을 뜻한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 감언이설(甘言利說)은 귀가 솔깃하도록 달콤한 말과 이로운 조건을 내세워 남을 꾀는 말입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;반포지효&#x27;는 스승의 은혜에 보답하는 마음을 이르는 말이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 반포지효(反哺之孝)는 까마귀 새끼가 자라 어미에게 먹이를 물어다 주듯, 자식이 부모의 은혜에 보답하는 효를 이릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;임기응변&#x27;은 그때그때의 형편에 맞추어 일을 알맞게 처리한다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 임기응변(臨機應變)은 그때그때 처한 상황에 맞추어 즉각 알맞게 대처함을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;유유상종&#x27;은 서로 다른 성격의 사람끼리 잘 어울린다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 유유상종(類類相從)은 같은 무리끼리 서로 사귀며 어울림을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;우물 안 개구리&#x27;와 뜻이 통하는 사자성어는?</p><ol class="clist-choices"><li>정저지와</li><li>일석이조</li><li>대기만성</li><li>구사일생</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 정저지와</p><p class="clist-expl"><b>해설</b> 정저지와(井底之蛙)는 우물 안 개구리라는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;같은 값이면 다홍치마&#x27;와 통하는 사자성어는?</p><ol class="clist-choices"><li>역지사지</li><li>동가홍상</li><li>청출어람</li><li>고진감래</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 동가홍상</p><p class="clist-expl"><b>해설</b> 동가홍상(同價紅裳)이 바로 그 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;고생 끝에 낙이 온다&#x27;는 뜻의 사자성어는?</p><ol class="clist-choices"><li>동병상련</li><li>지피지기</li><li>고진감래</li><li>설상가상</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 고진감래</p><p class="clist-expl"><b>해설</b> 고진감래(苦盡甘來)는 쓴 것이 다하면 단 것이 온다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;제자가 스승보다 뛰어나다&#x27;는 뜻의 사자성어는?</p><ol class="clist-choices"><li>온고지신</li><li>괄목상대</li><li>명불허전</li><li>청출어람</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 청출어람</p><p class="clist-expl"><b>해설</b> 청출어람(靑出於藍)은 쪽에서 나온 푸른색이 쪽보다 푸르다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;나쁜 일에 또 나쁜 일이 겹친다&#x27;는 뜻은?</p><ol class="clist-choices"><li>설상가상</li><li>금상첨화</li><li>일취월장</li><li>각골난망</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 설상가상</p><p class="clist-expl"><b>해설</b> 설상가상(雪上加霜)은 눈 위에 서리가 더한다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;상대를 알고 나를 알면 백 번 싸워도 위태롭지 않다&#x27;에서 나온 말은?</p><ol class="clist-choices"><li>형설지공</li><li>지피지기</li><li>속수무책</li><li>천고마비</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 지피지기</p><p class="clist-expl"><b>해설</b> 지피지기(知彼知己)는 손자병법에서 나왔습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;좋은 일에 또 좋은 일이 더해진다&#x27;는 뜻의 사자성어를 쓰세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 금상첨화</p><p class="clist-expl"><b>해설</b> 금상첨화(錦上添花)는 비단 위에 꽃을 더한다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;옛것을 익혀 새것을 안다&#x27;는 뜻의 사자성어는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 온고지신</p><p class="clist-expl"><b>해설</b> 온고지신(溫故知新)은 논어에서 나온 말입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;하나를 들으면 열을 안다&#x27;는 뜻의 사자성어는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 문일지십</p><p class="clist-expl"><b>해설</b> 문일지십(聞一知十)은 매우 총명함을 뜻합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;입장을 서로 바꾸어 생각한다&#x27;는 뜻의 사자성어는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 역지사지</p><p class="clist-expl"><b>해설</b> 역지사지(易地思之)는 처지를 바꾸어 생각한다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;크게 될 사람은 늦게 이루어진다&#x27;는 뜻의 사자성어는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 대기만성</p><p class="clist-expl"><b>해설</b> 대기만성(大器晩成)은 노자에서 나온 말입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;눈을 비비고 다시 볼 만큼 실력이 늘었다&#x27;는 뜻의 사자성어는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 괄목상대</p><p class="clist-expl"><b>해설</b> 괄목상대(刮目相對)는 삼국지에서 나온 말입니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

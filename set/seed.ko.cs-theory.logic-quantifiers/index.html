@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>논리와 양화사: ∀·∃ 퀴즈 | Swiq</title>
-<meta name="description" content="술어 논리의 전칭·존재 양화사와 그 성질. 목격자의 존재와 그 목격자를 찾는 계산을 구분합니다. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="술어 논리의 전칭·존재 양화사와 그 성질. 목격자의 존재와 그 목격자를 찾는 계산을 구분합니다. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="논리와 양화사: ∀·∃ 퀴즈 | Swiq">
-<meta property="og:description" content="술어 논리의 전칭·존재 양화사와 그 성질. 목격자의 존재와 그 목격자를 찾는 계산을 구분합니다. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="술어 논리의 전칭·존재 양화사와 그 성질. 목격자의 존재와 그 목격자를 찾는 계산을 구분합니다. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.cs-theory.logic-quantifiers/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.cs-theory.logic-quantifiers.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="논리와 양화사: ∀·∃ 퀴즈 | Swiq">
-<meta name="twitter:description" content="술어 논리의 전칭·존재 양화사와 그 성질. 목격자의 존재와 그 목격자를 찾는 계산을 구분합니다. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="술어 논리의 전칭·존재 양화사와 그 성질. 목격자의 존재와 그 목격자를 찾는 계산을 구분합니다. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.cs-theory.logic-quantifiers.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"논리와 양화사: ∀·∃","description":"술어 논리의 전칭·존재 양화사와 그 성질. 목격자의 존재와 그 목격자를 찾는 계산을 구분합니다. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.cs-theory.logic-quantifiers/","inLanguage":"ko","about":{"@type":"Thing","name":"CS 이론"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"전칭양화사 ∀는 '모든', 존재양화사 ∃는 '어떤 …가 존재한다'를 뜻한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: ∀x.P(x)는 '모든 x에 대해 P', ∃x.P(x)는 'P를 만족하는 x가 하나라도 존재'를 의미합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"∃x.P(x)가 참임을 보이려면, 원리상 조건 P를 만족하는 x를 하나라도 제시하면 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 존재 명제는 목격자(witness) 하나로 증명됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고전 논리에서 ¬(∀x. P(x))와 동치인 것은? (1) ∀x. ¬P(x) (2) ∃x. P(x) (3) ¬∃x. P(x) (4) ∃x. ¬P(x)","acceptedAnswer":{"@type":"Answer","text":"4. ∃x. ¬P(x) — 해설: '모두 P는 아니다'는 'P가 아닌 x가 존재한다'와 같습니다(드모르간 양화 버전)."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"논리식 ¬(∃x. P(x))와 동치인 것은? (1) ∀x. ¬P(x) (2) ∃x. ¬P(x) (3) ∀x. P(x) (4) 항상 참","acceptedAnswer":{"@type":"Answer","text":"1. ∀x. ¬P(x) — 해설: 'P인 x가 없다'는 '모든 x가 ¬P'와 같습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"구성적(구성주의) 관점에서 ∃x.P(x)의 증명은 그러한 x를 실제로 구성·제시하는 방법을 포함해야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 고전 논리는 존재를 간접적으로도 인정하지만, 구성주의는 목격자를 실제로 만들어 보여야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'어떤 x가 존재하여 …'를 나타내는 양화사의 기호는? (기호 하나로)","acceptedAnswer":{"@type":"Answer","text":"∃ / exists / 존재양화사 / 존재 양화사 — 해설: 존재양화사는 ∃로 표기합니다(영어 E를 뒤집은 모양)."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"함수의 이름을 name(f)로 나타낼 때, 이름이 'foo'인 함수 f를 하나 제시하면 ∃f.(name(f)='foo')의 목격자를 제시한 것이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 이 명제의 목격자는 이름이 'foo'인 함수입니다. 이름이 'bar'인 함수 하나만 선언해서는 충분하지 않습니다. 이름의 유일성은 이 존재 명제의 성립에 필요한 조건이 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"존재 명제를 다룰 때는 목격자가 이미 주어진 경우와, 조건을 만족하는 목격자를 탐색해야 하는 경우를 구분할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 조건을 만족하는 값을 이미 제시받을 수도 있고, 후보를 검사하며 찾아야 할 수도 있습니다. 이는 문제를 다루는 상황의 차이이며, ∃ 기호 자체가 탐색의 난이도나 종료를 보장하지는 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"조건을 만족하는 값의 존재를 검사하는 코드가 있으면, 그 언어는 반드시 선언형이라고 결론지을 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 명시적인 반복문으로 후보를 검사하다가 조건에 맞는 값을 찾으면 종료하는 코드도 존재를 검사합니다. 이런 계산 하나만으로 언어 전체를 선언형으로 분류할 수는 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"목격자가 이미 주어진 경우와 별도로 찾는 경우를 구별할 때, 다음 중 '조건을 만족하는 목격자를 탐색하는 경우'에 해당하는 것은? (1) 소스 파일이 한 개 존재한다는 사실 (2) 제약을 만족하는 값을 런타임·컴파일 타임에 탐색해야 하는 경우 (3) 선언한 변수의 이름이 존재한다는 사실 (4) 프로그램에 main 함수가 하나 있다는 사실","acceptedAnswer":{"@type":"Answer","text":"2. 제약을 만족하는 값을 런타임·컴파일 타임에 탐색해야 하는 경우 — 해설: 두 번째 선택지만 조건을 만족하는 값을 탐색해야 한다고 명시합니다. 나머지는 대상이 존재한다는 사실을 제시합니다. 이 구분은 탐색 상황에 관한 것이며, 존재 양화사의 공식적인 종류 구분은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"명제 논리(0차 논리)만으로도 변수에 대한 양화(∀·∃)를 자유롭게 표현할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 양화(∀·∃)는 술어 논리(1차 논리)에서 가능합니다. 명제 논리는 명제 사이의 진리함수만 다룹니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"프로그램에 함수나 변수가 존재한다는 사실만으로 선언형과 명령형을 구별하기는 어렵다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 함수와 변수는 여러 프로그래밍 스타일에서 사용됩니다. 이들의 존재만으로 분류하기보다는 코드가 계산을 어떻게 표현하는지 살펴야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"도메인(논의 영역)이 공집합이면 ∀x.P(x)는 P가 무엇이든 참이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 반례가 될 x 자체가 없으므로 전칭 명제는 공허하게 참(vacuously true)이 됩니다. 전칭 명제는 '반례가 없음'과 같은 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"도메인이 공집합이면 ∃x.P(x)도 공허하게 참이 된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 공집합에서는 목격자(witness)가 하나도 없으므로 ∃x.P(x)는 항상 거짓입니다. 공허하게 참이 되는 쪽은 ∀입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"∀x∃y.P(x,y)와 ∃y∀x.P(x,y) 사이에 일반적으로 성립하는 함의는? (1) 두 방향 모두 항상 성립한다 (2) 어느 방향도 성립하지 않는다 (3) ∃y∀x.P(x,y) → ∀x∃y.P(x,y) (4) ∀x∃y.P(x,y) → ∃y∀x.P(x,y)","acceptedAnswer":{"@type":"Answer","text":"3. ∃y∀x.P(x,y) → ∀x∃y.P(x,y) — 해설: 모든 x에 공통으로 통하는 y가 있다면 x마다 y를 고를 수 있으므로 ∃∀ → ∀∃는 항상 성립합니다. 반대 방향은 일반적으로 성립하지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"서로 다른 종류의 양화사가 중첩될 때는 순서를 바꾸면 의미가 달라질 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: ∀x∃y(모든 정수보다 큰 정수가 있다: 참)와 ∃y∀x(모든 정수보다 큰 하나의 정수가 있다: 거짓)처럼 진리값이 갈립니다. 같은 종류끼리(∀∀, ∃∃)는 순서를 바꿔도 동치입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"묶인 변수(bound variable)의 이름을 충돌 없이 바꾸면 논리식의 의미가 달라진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: ∀x.P(x)와 ∀z.P(z)는 동치입니다(알파 변환). 다만 이름을 바꿀 때 다른 양화사에 포획(capture)되지 않도록 새 이름을 골라야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"논리식에서 어떤 양화사에도 묶이지 않은 변수를 무엇이라 부르는가?","acceptedAnswer":{"@type":"Answer","text":"자유 변수 / 자유변수 / free variable / free var / 자유변항 — 해설: 양화사에 묶이지 않은 변수의 출현을 자유 변수라고 합니다. 이런 논리식은 보통 구조와 변수 배정을 함께 주어 해석합니다. 다만 x=x처럼 배정이 달라도 진리값이 같은 식도 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"자유 변수가 하나도 없는 논리식(문장, sentence)은 구조(모델)만 주어지면 참·거짓이 결정된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 닫힌 논리식은 변수 배정에 의존하지 않으므로 구조가 주어지면 진리값이 정해집니다. 자유 변수가 있는 식은 배정에 따라 진리값이 달라질 수 있지만, x=x처럼 항상 같은 경우도 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고전 논리에서 ¬(∀x∃y. P(x,y))와 동치인 것은? (1) ∀x∀y. ¬P(x,y) (2) ∀x∃y. ¬P(x,y) (3) ∃x∃y. ¬P(x,y) (4) ∃x∀y. ¬P(x,y)","acceptedAnswer":{"@type":"Answer","text":"4. ∃x∀y. ¬P(x,y) — 해설: 부정을 안쪽으로 밀면 양화사가 차례로 뒤집힙니다: ¬∀ → ∃, ¬∃ → ∀. 결과는 ∃x∀y. ¬P(x,y)입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"∀x.(P(x) ∧ Q(x))는 (∀x.P(x)) ∧ (∀x.Q(x))와 동치다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 전칭은 연언(∧)에 분배됩니다. 두 조건을 모두 만족한다는 말과, 각각을 모두 만족한다는 말이 같기 때문입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"∀x.(P(x) ∨ Q(x))는 (∀x.P(x)) ∨ (∀x.Q(x))와 동치다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 오른쪽에서 왼쪽으로의 함의만 일반적으로 성립합니다. 정수에서 P를 짝수, Q를 홀수라고 하면 왼쪽은 참이지만 오른쪽은 거짓입니다. 따라서 전칭양화는 논리합(∨)에 분배되지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"∃x.(P(x) ∧ Q(x))는 (∃x.P(x)) ∧ (∃x.Q(x))와 동치다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: → 방향만 성립합니다. P를 만족하는 x와 Q를 만족하는 x가 각각 있어도 둘을 동시에 만족하는 하나가 있으리란 보장은 없습니다. 반면 ∃는 선언(∨)에는 온전히 분배됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"∀와 ∃의 상호 정의(이중성)로 옳은 것은? (1) ∀x.P(x) ≡ ¬∃x.¬P(x) (2) ∀x.P(x) ≡ ¬∃x.P(x) (3) ∃x.P(x) ≡ ¬∃x.¬P(x) (4) ∀x.P(x) ≡ ∃x.P(x)","acceptedAnswer":{"@type":"Answer","text":"1. ∀x.P(x) ≡ ¬∃x.¬P(x) — 해설: 고전 논리에서 두 양화사는 부정을 통해 서로 정의됩니다: ∀x.P(x) ≡ ¬∃x.¬P(x), ∃x.P(x) ≡ ¬∀x.¬P(x)."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1차 술어 논리의 유효성(validity) 판정 문제는 일반적으로 결정 불가능(undecidable)하다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 처치와 튜링이 보인 결정 문제(Entscheidungsproblem)의 부정적 해답입니다. 반면 명제 논리의 항진성 판정은 결정 가능합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1차 논리의 유효성은 결정 불가능하므로, 유효한 논리식을 하나씩 나열하는 것조차 불가능하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준적인 1차 논리에는 건전하고 완전한 증명 체계가 있어, 유한한 증명들을 체계적으로 열거할 수 있습니다. 유효한 논리식은 결국 증명을 찾지만, 유효하지 않은 논리식의 증명을 찾는 탐색은 끝나지 않을 수 있습니다. 이를 반결정 가능하다고 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'모든 P는 Q다'에서 P인 대상이 하나도 없어서 명제가 참이 되는 현상을 무엇이라 하는가?","acceptedAnswer":{"@type":"Answer","text":"공허한 참 / 공허참 / 공허한진리 / vacuous truth / vacuously true — 해설: 공허한 참(vacuous truth)이라 합니다. ∀x.(P(x) → Q(x))에서 P를 만족하는 x가 없으면 Q와 무관하게 참입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'모든 P는 Q다'의 표준 형식화는 ∀x.(P(x) → Q(x))이며, ∀x.(P(x) ∧ Q(x))가 아니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 전체 논의 영역에서 P인 대상만 골라 모두 Q라고 말하려면 함의를 씁니다. ∧로 쓰면 모든 대상이 P이면서 Q라고 주장하게 됩니다. 반면 '어떤 P가 Q다'는 ∃x.(P(x) ∧ Q(x))로 표현합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"s는 학생, b는 책의 범위를 돈다고 하자. '모든 학생이 어떤 책을 읽었다'를 학생마다 다른 책이어도 되는 뜻으로 읽을 때의 형식화는? (1) ∃s∀b. 읽음(s, b) (2) ∀s∃b. 읽음(s, b) (3) ∃b∀s. 읽음(s, b) (4) ∀b∃s. 읽음(s, b)","acceptedAnswer":{"@type":"Answer","text":"2. ∀s∃b. 읽음(s, b) — 해설: 책 선택이 학생에 의존해도 되는 읽기는 ∀가 바깥, ∃가 안쪽인 ∀s∃b 형태입니다. ∃b∀s는 '모두가 읽은 공통의 책 한 권'이라는 더 강한 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"도메인이 무한해도 ∀x.P(x)는 언제나 유한한 연언(P(a) ∧ P(b) ∧ …)으로 풀어쓸 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 임의의 술어 P에 대해 무한 도메인의 모든 원소를 유한한 개별 사례의 연언으로 나열할 수는 없습니다. 다만 특별한 성질이나 추가 가정 덕분에 특정 전칭식이 더 간단한 식과 동치가 되는 경우까지 불가능하다는 뜻은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"도메인이 유한하고 원소를 모두 이름 붙일 수 있다면 ∀는 유한 연언(∧), ∃는 유한 선언(∨)으로 전개할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 유한 도메인 {a,b}에서 ∀x.P(x) ≡ P(a) ∧ P(b), ∃x.P(x) ≡ P(a) ∨ P(b)입니다. 모델 검사기가 유한 상태 공간에서 양화를 다루는 기본 원리입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"도메인이 비어 있지 않은 고전 1차 논리에서, 논리식의 표준형에 대한 설명으로 옳은 것은? (1) 양화사 순서는 임의로 바꿔도 항상 동치가 유지된다 (2) 모든 논리식은 양화사를 완전히 제거한 동치 형태로 바꿀 수 있다 (3) 모든 논리식은 양화사가 앞에 모인 선두 표준형(prenex normal form)으로 바꿀 수 있다 (4) 자유 변수가 있는 논리식도 구조만 주어지면 진리값이 하나로 정해진다","acceptedAnswer":{"@type":"Answer","text":"3. 모든 논리식은 양화사가 앞에 모인 선두 표준형(prenex normal form)으로 바꿀 수 있다 — 해설: 모든 1차 논리식은 양화사가 모두 앞쪽에 모인 선두 표준형(prenex normal form)과 동치인 형태로 변환할 수 있습니다. 이때 변수 포획을 피하려면 이름 바꾸기가 필요할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"2차 논리는 개체뿐 아니라 술어·관계에도 양화한다. 표준 의미론의 유효성을 대상으로는, 증명을 기계적으로 열거할 수 있는 건전하고 완전한 증명 체계가 존재하지 않는다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 표준 의미론에서는 관계 변수가 도메인 위의 모든 해당 관계를 범위로 삼습니다. 자연수 구조를 동형까지 유일하게 정하는 등 표현력이 높지만, 모든 유효식을 증명하는 효과적인 체계는 없습니다. 관계의 범위를 제한하는 헨킨 의미론에서는 완전성 정리가 성립합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"∀x∃y.P(x,y)에서 목격자 y는 x와 무관하게 하나로 고정되어야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 안쪽 ∃의 목격자는 바깥 ∀의 변수에 의존할 수 있습니다. y를 x와 무관하게 고정하라는 요구는 더 강한 ∃y∀x 형태입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"∀x∃y. P(x, y)를 스콜렘화(Skolemization)하면 어떤 형태가 되는가? (1) ∃y∀x. P(x, y) (2) ∀x. P(x, c) (새 상수 c) (3) ∀x∀y. P(x, y) (4) ∀x. P(x, f(x)) (새 함수 기호 f)","acceptedAnswer":{"@type":"Answer","text":"4. ∀x. P(x, f(x)) (새 함수 기호 f) — 해설: 안쪽 ∃를 바깥 변수에 의존하는 새 함수 기호로 바꿔 ∀x. P(x, f(x))가 됩니다. 스콜렘화는 동치가 아니라 충족 가능성(satisfiability)을 보존하는 변환입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"유일 존재 ∃!x.P(x)는 등호를 써서 ∃x.(P(x) ∧ ∀y.(P(y) → y = x))로 풀어쓸 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '적어도 하나 존재'와 '많아야 하나'를 결합한 표현입니다. ∃!는 기본 기호가 아니라 ∃·∀·=로 정의되는 축약입니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">CS 이론</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.cs-theory.logic-quantifiers">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.cs-theory.logic-quantifiers">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.cs-theory.logic-quantifiers">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.cs-theory.logic-quantifiers.swiq" download="seed.ko.cs-theory.logic-quantifiers.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.cs-theory.logic-quantifiers.json" download="seed.ko.cs-theory.logic-quantifiers.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 전칭양화사 ∀는 &#x27;모든&#x27;, 존재양화사 ∃는 &#x27;어떤 …가 존재한다&#x27;를 뜻한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> ∀x.P(x)는 &#x27;모든 x에 대해 P&#x27;, ∃x.P(x)는 &#x27;P를 만족하는 x가 하나라도 존재&#x27;를 의미합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> ∃x.P(x)가 참임을 보이려면, 원리상 조건 P를 만족하는 x를 하나라도 제시하면 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 존재 명제는 목격자(witness) 하나로 증명됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 고전 논리에서 ¬(∀x. P(x))와 동치인 것은?</p><ol class="clist-choices"><li>∀x. ¬P(x)</li><li>∃x. P(x)</li><li>¬∃x. P(x)</li><li>∃x. ¬P(x)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. ∃x. ¬P(x)</p><p class="clist-expl"><b>해설</b> &#x27;모두 P는 아니다&#x27;는 &#x27;P가 아닌 x가 존재한다&#x27;와 같습니다(드모르간 양화 버전).</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 논리식 ¬(∃x. P(x))와 동치인 것은?</p><ol class="clist-choices"><li>∀x. ¬P(x)</li><li>∃x. ¬P(x)</li><li>∀x. P(x)</li><li>항상 참</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. ∀x. ¬P(x)</p><p class="clist-expl"><b>해설</b> &#x27;P인 x가 없다&#x27;는 &#x27;모든 x가 ¬P&#x27;와 같습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 구성적(구성주의) 관점에서 ∃x.P(x)의 증명은 그러한 x를 실제로 구성·제시하는 방법을 포함해야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 고전 논리는 존재를 간접적으로도 인정하지만, 구성주의는 목격자를 실제로 만들어 보여야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;어떤 x가 존재하여 …&#x27;를 나타내는 양화사의 기호는? (기호 하나로)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> ∃ <span class="also">(함께 인정: exists, 존재양화사, 존재 양화사)</span></p><p class="clist-expl"><b>해설</b> 존재양화사는 ∃로 표기합니다(영어 E를 뒤집은 모양).</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 함수의 이름을 name(f)로 나타낼 때, 이름이 &#x27;foo&#x27;인 함수 f를 하나 제시하면 ∃f.(name(f)=&#x27;foo&#x27;)의 목격자를 제시한 것이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 이 명제의 목격자는 이름이 &#x27;foo&#x27;인 함수입니다. 이름이 &#x27;bar&#x27;인 함수 하나만 선언해서는 충분하지 않습니다. 이름의 유일성은 이 존재 명제의 성립에 필요한 조건이 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 존재 명제를 다룰 때는 목격자가 이미 주어진 경우와, 조건을 만족하는 목격자를 탐색해야 하는 경우를 구분할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 조건을 만족하는 값을 이미 제시받을 수도 있고, 후보를 검사하며 찾아야 할 수도 있습니다. 이는 문제를 다루는 상황의 차이이며, ∃ 기호 자체가 탐색의 난이도나 종료를 보장하지는 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 조건을 만족하는 값의 존재를 검사하는 코드가 있으면, 그 언어는 반드시 선언형이라고 결론지을 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 명시적인 반복문으로 후보를 검사하다가 조건에 맞는 값을 찾으면 종료하는 코드도 존재를 검사합니다. 이런 계산 하나만으로 언어 전체를 선언형으로 분류할 수는 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 목격자가 이미 주어진 경우와 별도로 찾는 경우를 구별할 때, 다음 중 &#x27;조건을 만족하는 목격자를 탐색하는 경우&#x27;에 해당하는 것은?</p><ol class="clist-choices"><li>소스 파일이 한 개 존재한다는 사실</li><li>제약을 만족하는 값을 런타임·컴파일 타임에 탐색해야 하는 경우</li><li>선언한 변수의 이름이 존재한다는 사실</li><li>프로그램에 main 함수가 하나 있다는 사실</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 제약을 만족하는 값을 런타임·컴파일 타임에 탐색해야 하는 경우</p><p class="clist-expl"><b>해설</b> 두 번째 선택지만 조건을 만족하는 값을 탐색해야 한다고 명시합니다. 나머지는 대상이 존재한다는 사실을 제시합니다. 이 구분은 탐색 상황에 관한 것이며, 존재 양화사의 공식적인 종류 구분은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 명제 논리(0차 논리)만으로도 변수에 대한 양화(∀·∃)를 자유롭게 표현할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 양화(∀·∃)는 술어 논리(1차 논리)에서 가능합니다. 명제 논리는 명제 사이의 진리함수만 다룹니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 프로그램에 함수나 변수가 존재한다는 사실만으로 선언형과 명령형을 구별하기는 어렵다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 함수와 변수는 여러 프로그래밍 스타일에서 사용됩니다. 이들의 존재만으로 분류하기보다는 코드가 계산을 어떻게 표현하는지 살펴야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 도메인(논의 영역)이 공집합이면 ∀x.P(x)는 P가 무엇이든 참이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 반례가 될 x 자체가 없으므로 전칭 명제는 공허하게 참(vacuously true)이 됩니다. 전칭 명제는 &#x27;반례가 없음&#x27;과 같은 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 도메인이 공집합이면 ∃x.P(x)도 공허하게 참이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 공집합에서는 목격자(witness)가 하나도 없으므로 ∃x.P(x)는 항상 거짓입니다. 공허하게 참이 되는 쪽은 ∀입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">4지선다</span> ∀x∃y.P(x,y)와 ∃y∀x.P(x,y) 사이에 일반적으로 성립하는 함의는?</p><ol class="clist-choices"><li>두 방향 모두 항상 성립한다</li><li>어느 방향도 성립하지 않는다</li><li>∃y∀x.P(x,y) → ∀x∃y.P(x,y)</li><li>∀x∃y.P(x,y) → ∃y∀x.P(x,y)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. ∃y∀x.P(x,y) → ∀x∃y.P(x,y)</p><p class="clist-expl"><b>해설</b> 모든 x에 공통으로 통하는 y가 있다면 x마다 y를 고를 수 있으므로 ∃∀ → ∀∃는 항상 성립합니다. 반대 방향은 일반적으로 성립하지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 서로 다른 종류의 양화사가 중첩될 때는 순서를 바꾸면 의미가 달라질 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> ∀x∃y(모든 정수보다 큰 정수가 있다: 참)와 ∃y∀x(모든 정수보다 큰 하나의 정수가 있다: 거짓)처럼 진리값이 갈립니다. 같은 종류끼리(∀∀, ∃∃)는 순서를 바꿔도 동치입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 묶인 변수(bound variable)의 이름을 충돌 없이 바꾸면 논리식의 의미가 달라진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> ∀x.P(x)와 ∀z.P(z)는 동치입니다(알파 변환). 다만 이름을 바꿀 때 다른 양화사에 포획(capture)되지 않도록 새 이름을 골라야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">주관식</span> 논리식에서 어떤 양화사에도 묶이지 않은 변수를 무엇이라 부르는가?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 자유 변수 <span class="also">(함께 인정: 자유변수, free variable, free var, 자유변항)</span></p><p class="clist-expl"><b>해설</b> 양화사에 묶이지 않은 변수의 출현을 자유 변수라고 합니다. 이런 논리식은 보통 구조와 변수 배정을 함께 주어 해석합니다. 다만 x=x처럼 배정이 달라도 진리값이 같은 식도 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 자유 변수가 하나도 없는 논리식(문장, sentence)은 구조(모델)만 주어지면 참·거짓이 결정된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 닫힌 논리식은 변수 배정에 의존하지 않으므로 구조가 주어지면 진리값이 정해집니다. 자유 변수가 있는 식은 배정에 따라 진리값이 달라질 수 있지만, x=x처럼 항상 같은 경우도 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 고전 논리에서 ¬(∀x∃y. P(x,y))와 동치인 것은?</p><ol class="clist-choices"><li>∀x∀y. ¬P(x,y)</li><li>∀x∃y. ¬P(x,y)</li><li>∃x∃y. ¬P(x,y)</li><li>∃x∀y. ¬P(x,y)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. ∃x∀y. ¬P(x,y)</p><p class="clist-expl"><b>해설</b> 부정을 안쪽으로 밀면 양화사가 차례로 뒤집힙니다: ¬∀ → ∃, ¬∃ → ∀. 결과는 ∃x∀y. ¬P(x,y)입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> ∀x.(P(x) ∧ Q(x))는 (∀x.P(x)) ∧ (∀x.Q(x))와 동치다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 전칭은 연언(∧)에 분배됩니다. 두 조건을 모두 만족한다는 말과, 각각을 모두 만족한다는 말이 같기 때문입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> ∀x.(P(x) ∨ Q(x))는 (∀x.P(x)) ∨ (∀x.Q(x))와 동치다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 오른쪽에서 왼쪽으로의 함의만 일반적으로 성립합니다. 정수에서 P를 짝수, Q를 홀수라고 하면 왼쪽은 참이지만 오른쪽은 거짓입니다. 따라서 전칭양화는 논리합(∨)에 분배되지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> ∃x.(P(x) ∧ Q(x))는 (∃x.P(x)) ∧ (∃x.Q(x))와 동치다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> → 방향만 성립합니다. P를 만족하는 x와 Q를 만족하는 x가 각각 있어도 둘을 동시에 만족하는 하나가 있으리란 보장은 없습니다. 반면 ∃는 선언(∨)에는 온전히 분배됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">4지선다</span> ∀와 ∃의 상호 정의(이중성)로 옳은 것은?</p><ol class="clist-choices"><li>∀x.P(x) ≡ ¬∃x.¬P(x)</li><li>∀x.P(x) ≡ ¬∃x.P(x)</li><li>∃x.P(x) ≡ ¬∃x.¬P(x)</li><li>∀x.P(x) ≡ ∃x.P(x)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. ∀x.P(x) ≡ ¬∃x.¬P(x)</p><p class="clist-expl"><b>해설</b> 고전 논리에서 두 양화사는 부정을 통해 서로 정의됩니다: ∀x.P(x) ≡ ¬∃x.¬P(x), ∃x.P(x) ≡ ¬∀x.¬P(x).</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 1차 술어 논리의 유효성(validity) 판정 문제는 일반적으로 결정 불가능(undecidable)하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 처치와 튜링이 보인 결정 문제(Entscheidungsproblem)의 부정적 해답입니다. 반면 명제 논리의 항진성 판정은 결정 가능합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 1차 논리의 유효성은 결정 불가능하므로, 유효한 논리식을 하나씩 나열하는 것조차 불가능하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준적인 1차 논리에는 건전하고 완전한 증명 체계가 있어, 유한한 증명들을 체계적으로 열거할 수 있습니다. 유효한 논리식은 결국 증명을 찾지만, 유효하지 않은 논리식의 증명을 찾는 탐색은 끝나지 않을 수 있습니다. 이를 반결정 가능하다고 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;모든 P는 Q다&#x27;에서 P인 대상이 하나도 없어서 명제가 참이 되는 현상을 무엇이라 하는가?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 공허한 참 <span class="also">(함께 인정: 공허참, 공허한진리, vacuous truth, vacuously true)</span></p><p class="clist-expl"><b>해설</b> 공허한 참(vacuous truth)이라 합니다. ∀x.(P(x) → Q(x))에서 P를 만족하는 x가 없으면 Q와 무관하게 참입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;모든 P는 Q다&#x27;의 표준 형식화는 ∀x.(P(x) → Q(x))이며, ∀x.(P(x) ∧ Q(x))가 아니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 전체 논의 영역에서 P인 대상만 골라 모두 Q라고 말하려면 함의를 씁니다. ∧로 쓰면 모든 대상이 P이면서 Q라고 주장하게 됩니다. 반면 &#x27;어떤 P가 Q다&#x27;는 ∃x.(P(x) ∧ Q(x))로 표현합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">4지선다</span> s는 학생, b는 책의 범위를 돈다고 하자. &#x27;모든 학생이 어떤 책을 읽었다&#x27;를 학생마다 다른 책이어도 되는 뜻으로 읽을 때의 형식화는?</p><ol class="clist-choices"><li>∃s∀b. 읽음(s, b)</li><li>∀s∃b. 읽음(s, b)</li><li>∃b∀s. 읽음(s, b)</li><li>∀b∃s. 읽음(s, b)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. ∀s∃b. 읽음(s, b)</p><p class="clist-expl"><b>해설</b> 책 선택이 학생에 의존해도 되는 읽기는 ∀가 바깥, ∃가 안쪽인 ∀s∃b 형태입니다. ∃b∀s는 &#x27;모두가 읽은 공통의 책 한 권&#x27;이라는 더 강한 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 도메인이 무한해도 ∀x.P(x)는 언제나 유한한 연언(P(a) ∧ P(b) ∧ …)으로 풀어쓸 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 임의의 술어 P에 대해 무한 도메인의 모든 원소를 유한한 개별 사례의 연언으로 나열할 수는 없습니다. 다만 특별한 성질이나 추가 가정 덕분에 특정 전칭식이 더 간단한 식과 동치가 되는 경우까지 불가능하다는 뜻은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 도메인이 유한하고 원소를 모두 이름 붙일 수 있다면 ∀는 유한 연언(∧), ∃는 유한 선언(∨)으로 전개할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 유한 도메인 {a,b}에서 ∀x.P(x) ≡ P(a) ∧ P(b), ∃x.P(x) ≡ P(a) ∨ P(b)입니다. 모델 검사기가 유한 상태 공간에서 양화를 다루는 기본 원리입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 도메인이 비어 있지 않은 고전 1차 논리에서, 논리식의 표준형에 대한 설명으로 옳은 것은?</p><ol class="clist-choices"><li>양화사 순서는 임의로 바꿔도 항상 동치가 유지된다</li><li>모든 논리식은 양화사를 완전히 제거한 동치 형태로 바꿀 수 있다</li><li>모든 논리식은 양화사가 앞에 모인 선두 표준형(prenex normal form)으로 바꿀 수 있다</li><li>자유 변수가 있는 논리식도 구조만 주어지면 진리값이 하나로 정해진다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 모든 논리식은 양화사가 앞에 모인 선두 표준형(prenex normal form)으로 바꿀 수 있다</p><p class="clist-expl"><b>해설</b> 모든 1차 논리식은 양화사가 모두 앞쪽에 모인 선두 표준형(prenex normal form)과 동치인 형태로 변환할 수 있습니다. 이때 변수 포획을 피하려면 이름 바꾸기가 필요할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 2차 논리는 개체뿐 아니라 술어·관계에도 양화한다. 표준 의미론의 유효성을 대상으로는, 증명을 기계적으로 열거할 수 있는 건전하고 완전한 증명 체계가 존재하지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 표준 의미론에서는 관계 변수가 도메인 위의 모든 해당 관계를 범위로 삼습니다. 자연수 구조를 동형까지 유일하게 정하는 등 표현력이 높지만, 모든 유효식을 증명하는 효과적인 체계는 없습니다. 관계의 범위를 제한하는 헨킨 의미론에서는 완전성 정리가 성립합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> ∀x∃y.P(x,y)에서 목격자 y는 x와 무관하게 하나로 고정되어야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 안쪽 ∃의 목격자는 바깥 ∀의 변수에 의존할 수 있습니다. y를 x와 무관하게 고정하라는 요구는 더 강한 ∃y∀x 형태입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">4지선다</span> ∀x∃y. P(x, y)를 스콜렘화(Skolemization)하면 어떤 형태가 되는가?</p><ol class="clist-choices"><li>∃y∀x. P(x, y)</li><li>∀x. P(x, c) (새 상수 c)</li><li>∀x∀y. P(x, y)</li><li>∀x. P(x, f(x)) (새 함수 기호 f)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. ∀x. P(x, f(x)) (새 함수 기호 f)</p><p class="clist-expl"><b>해설</b> 안쪽 ∃를 바깥 변수에 의존하는 새 함수 기호로 바꿔 ∀x. P(x, f(x))가 됩니다. 스콜렘화는 동치가 아니라 충족 가능성(satisfiability)을 보존하는 변환입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 유일 존재 ∃!x.P(x)는 등호를 써서 ∃x.(P(x) ∧ ∀y.(P(y) → y = x))로 풀어쓸 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;적어도 하나 존재&#x27;와 &#x27;많아야 하나&#x27;를 결합한 표현입니다. ∃!는 기본 기호가 아니라 ∃·∀·=로 정의되는 축약입니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

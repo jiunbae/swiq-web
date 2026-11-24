@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>클래식 음악·미술사 고급 퀴즈 | Swiq</title>
-<meta name="description" content="명작곡가와 미술 사조의 핵심. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="명작곡가와 미술 사조의 핵심. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="클래식 음악·미술사 고급 퀴즈 | Swiq">
-<meta property="og:description" content="명작곡가와 미술 사조의 핵심. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="명작곡가와 미술 사조의 핵심. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.arts-culture.classical-arts/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.arts-culture.classical-arts.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="클래식 음악·미술사 고급 퀴즈 | Swiq">
-<meta name="twitter:description" content="명작곡가와 미술 사조의 핵심. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="명작곡가와 미술 사조의 핵심. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.arts-culture.classical-arts.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"클래식 음악·미술사 고급","description":"명작곡가와 미술 사조의 핵심. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.arts-culture.classical-arts/","inLanguage":"ko","about":{"@type":"Thing","name":"예술·문화"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"베토벤은 청력을 잃어가는 상황에서도 교향곡 제9번 '합창'을 작곡했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 베토벤은 말년에 청력을 거의 잃은 상태에서 합창 교향곡을 완성했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"교향곡 제9번 '합창'의 마지막 악장에는 실러의 시에 붙인 '환희의 송가'가 들어 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 베토벤 9번 4악장의 '환희의 송가'는 실러의 시를 바탕으로 합창이 등장합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"바흐, 헨델은 바로크 시대를 대표하는 작곡가로 꼽힌다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 요한 제바스티안 바흐와 헨델은 바로크 음악을 대표하는 작곡가입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인상주의 미술은 빛과 색의 순간적 인상을 포착하려 했으며, 모네가 대표적 화가다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 인상주의는 빛과 색의 변화를 포착했고, 모네의 '인상, 해돋이'가 사조의 이름을 낳았습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"레오나르도 다빈치는 '모나리자'와 '최후의 만찬'을 그린 르네상스 시대의 화가다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 다빈치는 르네상스의 대표 화가로 '모나리자'와 '최후의 만찬'을 남겼습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"모차르트는 낭만주의 시대의 작곡가로, 고전주의 음악과는 무관하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 모차르트는 고전주의(classical) 시대를 대표하는 작곡가입니다. 낭만주의는 그 이후 시대입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"피카소는 모네와 함께 빛의 순간적 인상을 담는 인상주의를 창시한 화가다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 피카소는 브라크와 함께 입체주의(큐비즘)를 이끈 화가입니다. 인상주의의 대표는 모네입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"오케스트라에서 지휘자는 템포와 강약, 각 악기의 조화를 이끄는 역할을 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 지휘자는 템포·강약·균형을 조율해 연주 전체를 이끄는 역할을 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'인상, 해돋이'를 그려 인상주의라는 이름의 유래가 된 프랑스 화가는? (1) 모네 (2) 고흐 (3) 다빈치 (4) 렘브란트","acceptedAnswer":{"@type":"Answer","text":"1. 모네 — 해설: 클로드 모네의 '인상, 해돋이'에서 인상주의라는 명칭이 유래했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"바흐와 헨델이 활동한, 웅장하고 장식적인 음악 양식의 시대는? (1) 현대 (2) 바로크 (3) 낭만주의 (4) 고전주의","acceptedAnswer":{"@type":"Answer","text":"2. 바로크 — 해설: 바흐와 헨델은 17~18세기 바로크 시대를 대표합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'모나리자'와 '최후의 만찬'을 그린 이탈리아 르네상스의 화가이자 발명가는? (이름을 입력)","acceptedAnswer":{"@type":"Answer","text":"다빈치 / 레오나르도 다빈치 / 레오나르도 / da vinci / davinci — 해설: 레오나르도 다빈치는 르네상스의 대표적 화가이자 과학자·발명가였습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"귀가 멀어가는 중에도 교향곡 9번 '합창'을 완성한 독일의 작곡가는?","acceptedAnswer":{"@type":"Answer","text":"베토벤 / beethoven / 루트비히 판 베토벤 / 루드비히 판 베토벤 — 해설: 베토벤은 청력을 잃어가면서도 교향곡 9번 등 걸작을 남긴 작곡가입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"파가니니는 뛰어난 기교로 '악마의 바이올리니스트'라 불린 이탈리아의 연주자이자 작곡가다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 니콜로 파가니니는 초인적 기교로 '악마에게 영혼을 팔았다'는 소문까지 돌았던 바이올린의 거장입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'니벨룽의 반지'를 작곡한 바그너는 이탈리아 오페라를 대표하는 작곡가다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바그너는 독일 오페라(악극)를 대표하는 작곡가입니다. 이탈리아 오페라의 대표는 베르디, 푸치니 등입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"슈베르트는 '가곡의 왕'으로 불리며 600곡이 넘는 가곡을 남겼다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 슈베르트는 '마왕', '송어' 등 600여 곡의 가곡을 남겨 '가곡의 왕'이라 불립니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"발레 음악 '백조의 호수'와 '호두까기 인형'을 작곡한 러시아 작곡가는? (1) 쇼스타코비치 (2) 라흐마니노프 (3) 차이콥스키 (4) 무소륵스키","acceptedAnswer":{"@type":"Answer","text":"3. 차이콥스키 — 해설: 차이콥스키는 '백조의 호수', '호두까기 인형', '잠자는 숲속의 미녀' 등 3대 발레 음악을 남겼습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'교향곡의 아버지'로 불리는 하이든은 바로크 시대를 대표하는 작곡가다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 하이든은 모차르트, 베토벤과 함께 고전주의 시대를 대표하는 작곡가입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"바로크 미술을 대표하는 네덜란드 화가 렘브란트는 '야경'을 그렸다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 렘브란트는 빛과 어둠의 대비가 돋보이는 '야경'을 남긴 바로크 회화의 거장입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"녹턴과 왈츠 등 대부분의 작품을 피아노곡으로 남겨 '피아노의 시인'이라 불리는 폴란드 출신 작곡가는?","acceptedAnswer":{"@type":"Answer","text":"쇼팽 / 프레데리크 쇼팽 / 프레데릭 쇼팽 / chopin — 해설: 쇼팽은 거의 모든 작품을 피아노곡으로 남겨 '피아노의 시인'이라 불립니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"밀레의 '이삭 줍는 여인들'은 추상미술을 대표하는 작품이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 밀레는 농민의 일상을 사실적으로 그린 화가로, '이삭 줍는 여인들'은 사실주의 계열의 작품입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"살바도르 달리는 꿈과 무의식을 그린 초현실주의의 대표 화가다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 달리는 '기억의 지속'처럼 꿈과 무의식의 세계를 그린 초현실주의의 대표 화가입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"전쟁의 참상을 고발한 대작 '게르니카'를 그린 화가는? (1) 호안 미로 (2) 프란시스코 고야 (3) 살바도르 달리 (4) 파블로 피카소","acceptedAnswer":{"@type":"Answer","text":"4. 파블로 피카소 — 해설: 피카소는 스페인 내전 중 게르니카 폭격의 참상을 담은 대작 '게르니카'를 그렸습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'달빛'을 작곡한 드뷔시는 독일 낭만주의를 대표하는 작곡가다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 드뷔시는 프랑스 작곡가로, 몽환적 색채의 인상주의 음악을 대표합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"오페라 '마술피리'와 '피가로의 결혼'은 모차르트의 작품이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 모차르트는 '마술피리', '피가로의 결혼', '돈 조반니' 등 오페라 걸작을 남겼습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"봄·여름·가을·겨울을 그린 바이올린 협주곡 '사계'를 작곡한 이탈리아 바로크 작곡가는?","acceptedAnswer":{"@type":"Answer","text":"비발디 / 안토니오 비발디 / vivaldi — 해설: 비발디는 사계절을 묘사한 바이올린 협주곡 '사계'로 유명한 이탈리아 바로크 작곡가입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미켈란젤로의 '다비드'상은 청동으로 만든 조각이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '다비드'상은 미켈란젤로가 하나의 거대한 대리석을 깎아 만든 조각입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'헝가리 무곡'을 쓴 브람스는 낭만주의 시대의 독일 작곡가다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 브람스는 바흐, 베토벤과 함께 '독일 3B'로 꼽히는 낭만주의 시대의 작곡가입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'아름답고 푸른 도나우'를 작곡해 '왈츠의 왕'이라 불리는 작곡가는? (1) 요한 슈트라우스 2세 (2) 안토닌 드보르자크 (3) 구스타프 말러 (4) 프란츠 리스트","acceptedAnswer":{"@type":"Answer","text":"1. 요한 슈트라우스 2세 — 해설: 요한 슈트라우스 2세는 '아름답고 푸른 도나우' 등 수많은 왈츠를 남겨 '왈츠의 왕'이라 불립니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"베르디의 오페라 '라 트라비아타'는 독일어로 된 오페라다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '라 트라비아타'는 이탈리아 작곡가 베르디의 작품으로, 이탈리아어 오페라입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"쇠라는 작은 점을 찍어 그리는 점묘법으로 신인상주의를 이끌었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 조르주 쇠라는 '그랑드 자트 섬의 일요일 오후'처럼 점묘법으로 그린 신인상주의의 대표 화가입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"오페라 '라보엠'과 '토스카'를 작곡한 이탈리아 작곡가는?","acceptedAnswer":{"@type":"Answer","text":"푸치니 / 자코모 푸치니 / puccini — 해설: 푸치니는 '라보엠', '토스카', '나비부인' 등을 남긴 이탈리아 오페라의 거장입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인상주의 화가들은 야외 작업을 피하고 실내 작업실에서만 그림을 그렸다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 인상주의 화가들은 빛의 변화를 담기 위해 야외(외광)에서 그리는 방식을 즐겨 사용했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고야는 '옷을 벗은 마하'를 그린 스페인의 화가다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 프란시스코 고야는 '옷을 벗은 마하', '1808년 5월 3일' 등을 남긴 스페인의 거장입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'헝가리 광시곡'을 작곡했으며 뛰어난 피아노 기교로 유명했던 작곡가는? (1) 펠릭스 멘델스존 (2) 프란츠 리스트 (3) 프란츠 슈베르트 (4) 로베르트 슈만","acceptedAnswer":{"@type":"Answer","text":"2. 프란츠 리스트 — 해설: 프란츠 리스트는 화려한 기교의 피아니스트이자 '헝가리 광시곡'을 남긴 작곡가입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"같은 리듬이 반복되며 고조되는 관현악곡 '볼레로'는 바흐의 작품이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: '볼레로'는 프랑스 작곡가 모리스 라벨의 작품입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"황금빛 장식이 돋보이는 그림 '키스'를 그린 오스트리아 화가는?","acceptedAnswer":{"@type":"Answer","text":"클림트 / 구스타프 클림트 / klimt — 해설: 구스타프 클림트는 금박을 활용한 '키스'로 유명한 오스트리아 화가입니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">예술·문화</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.arts-culture.classical-arts">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.arts-culture.classical-arts">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.arts-culture.classical-arts">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.arts-culture.classical-arts.swiq" download="seed.ko.arts-culture.classical-arts.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.arts-culture.classical-arts.json" download="seed.ko.arts-culture.classical-arts.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 베토벤은 청력을 잃어가는 상황에서도 교향곡 제9번 &#x27;합창&#x27;을 작곡했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 베토벤은 말년에 청력을 거의 잃은 상태에서 합창 교향곡을 완성했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 교향곡 제9번 &#x27;합창&#x27;의 마지막 악장에는 실러의 시에 붙인 &#x27;환희의 송가&#x27;가 들어 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 베토벤 9번 4악장의 &#x27;환희의 송가&#x27;는 실러의 시를 바탕으로 합창이 등장합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 바흐, 헨델은 바로크 시대를 대표하는 작곡가로 꼽힌다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 요한 제바스티안 바흐와 헨델은 바로크 음악을 대표하는 작곡가입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 인상주의 미술은 빛과 색의 순간적 인상을 포착하려 했으며, 모네가 대표적 화가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 인상주의는 빛과 색의 변화를 포착했고, 모네의 &#x27;인상, 해돋이&#x27;가 사조의 이름을 낳았습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 레오나르도 다빈치는 &#x27;모나리자&#x27;와 &#x27;최후의 만찬&#x27;을 그린 르네상스 시대의 화가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 다빈치는 르네상스의 대표 화가로 &#x27;모나리자&#x27;와 &#x27;최후의 만찬&#x27;을 남겼습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 모차르트는 낭만주의 시대의 작곡가로, 고전주의 음악과는 무관하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 모차르트는 고전주의(classical) 시대를 대표하는 작곡가입니다. 낭만주의는 그 이후 시대입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 피카소는 모네와 함께 빛의 순간적 인상을 담는 인상주의를 창시한 화가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 피카소는 브라크와 함께 입체주의(큐비즘)를 이끈 화가입니다. 인상주의의 대표는 모네입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 오케스트라에서 지휘자는 템포와 강약, 각 악기의 조화를 이끄는 역할을 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 지휘자는 템포·강약·균형을 조율해 연주 전체를 이끄는 역할을 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;인상, 해돋이&#x27;를 그려 인상주의라는 이름의 유래가 된 프랑스 화가는?</p><ol class="clist-choices"><li>모네</li><li>고흐</li><li>다빈치</li><li>렘브란트</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 모네</p><p class="clist-expl"><b>해설</b> 클로드 모네의 &#x27;인상, 해돋이&#x27;에서 인상주의라는 명칭이 유래했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 바흐와 헨델이 활동한, 웅장하고 장식적인 음악 양식의 시대는?</p><ol class="clist-choices"><li>현대</li><li>바로크</li><li>낭만주의</li><li>고전주의</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 바로크</p><p class="clist-expl"><b>해설</b> 바흐와 헨델은 17~18세기 바로크 시대를 대표합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;모나리자&#x27;와 &#x27;최후의 만찬&#x27;을 그린 이탈리아 르네상스의 화가이자 발명가는? (이름을 입력)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 다빈치 <span class="also">(함께 인정: 레오나르도 다빈치, 레오나르도, da vinci, davinci)</span></p><p class="clist-expl"><b>해설</b> 레오나르도 다빈치는 르네상스의 대표적 화가이자 과학자·발명가였습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">주관식</span> 귀가 멀어가는 중에도 교향곡 9번 &#x27;합창&#x27;을 완성한 독일의 작곡가는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 베토벤 <span class="also">(함께 인정: beethoven, 루트비히 판 베토벤, 루드비히 판 베토벤)</span></p><p class="clist-expl"><b>해설</b> 베토벤은 청력을 잃어가면서도 교향곡 9번 등 걸작을 남긴 작곡가입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 파가니니는 뛰어난 기교로 &#x27;악마의 바이올리니스트&#x27;라 불린 이탈리아의 연주자이자 작곡가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 니콜로 파가니니는 초인적 기교로 &#x27;악마에게 영혼을 팔았다&#x27;는 소문까지 돌았던 바이올린의 거장입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;니벨룽의 반지&#x27;를 작곡한 바그너는 이탈리아 오페라를 대표하는 작곡가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바그너는 독일 오페라(악극)를 대표하는 작곡가입니다. 이탈리아 오페라의 대표는 베르디, 푸치니 등입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 슈베르트는 &#x27;가곡의 왕&#x27;으로 불리며 600곡이 넘는 가곡을 남겼다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 슈베르트는 &#x27;마왕&#x27;, &#x27;송어&#x27; 등 600여 곡의 가곡을 남겨 &#x27;가곡의 왕&#x27;이라 불립니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 발레 음악 &#x27;백조의 호수&#x27;와 &#x27;호두까기 인형&#x27;을 작곡한 러시아 작곡가는?</p><ol class="clist-choices"><li>쇼스타코비치</li><li>라흐마니노프</li><li>차이콥스키</li><li>무소륵스키</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 차이콥스키</p><p class="clist-expl"><b>해설</b> 차이콥스키는 &#x27;백조의 호수&#x27;, &#x27;호두까기 인형&#x27;, &#x27;잠자는 숲속의 미녀&#x27; 등 3대 발레 음악을 남겼습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;교향곡의 아버지&#x27;로 불리는 하이든은 바로크 시대를 대표하는 작곡가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 하이든은 모차르트, 베토벤과 함께 고전주의 시대를 대표하는 작곡가입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 바로크 미술을 대표하는 네덜란드 화가 렘브란트는 &#x27;야경&#x27;을 그렸다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 렘브란트는 빛과 어둠의 대비가 돋보이는 &#x27;야경&#x27;을 남긴 바로크 회화의 거장입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">주관식</span> 녹턴과 왈츠 등 대부분의 작품을 피아노곡으로 남겨 &#x27;피아노의 시인&#x27;이라 불리는 폴란드 출신 작곡가는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 쇼팽 <span class="also">(함께 인정: 프레데리크 쇼팽, 프레데릭 쇼팽, chopin)</span></p><p class="clist-expl"><b>해설</b> 쇼팽은 거의 모든 작품을 피아노곡으로 남겨 &#x27;피아노의 시인&#x27;이라 불립니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 밀레의 &#x27;이삭 줍는 여인들&#x27;은 추상미술을 대표하는 작품이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 밀레는 농민의 일상을 사실적으로 그린 화가로, &#x27;이삭 줍는 여인들&#x27;은 사실주의 계열의 작품입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 살바도르 달리는 꿈과 무의식을 그린 초현실주의의 대표 화가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 달리는 &#x27;기억의 지속&#x27;처럼 꿈과 무의식의 세계를 그린 초현실주의의 대표 화가입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 전쟁의 참상을 고발한 대작 &#x27;게르니카&#x27;를 그린 화가는?</p><ol class="clist-choices"><li>호안 미로</li><li>프란시스코 고야</li><li>살바도르 달리</li><li>파블로 피카소</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 파블로 피카소</p><p class="clist-expl"><b>해설</b> 피카소는 스페인 내전 중 게르니카 폭격의 참상을 담은 대작 &#x27;게르니카&#x27;를 그렸습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;달빛&#x27;을 작곡한 드뷔시는 독일 낭만주의를 대표하는 작곡가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 드뷔시는 프랑스 작곡가로, 몽환적 색채의 인상주의 음악을 대표합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 오페라 &#x27;마술피리&#x27;와 &#x27;피가로의 결혼&#x27;은 모차르트의 작품이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 모차르트는 &#x27;마술피리&#x27;, &#x27;피가로의 결혼&#x27;, &#x27;돈 조반니&#x27; 등 오페라 걸작을 남겼습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">주관식</span> 봄·여름·가을·겨울을 그린 바이올린 협주곡 &#x27;사계&#x27;를 작곡한 이탈리아 바로크 작곡가는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 비발디 <span class="also">(함께 인정: 안토니오 비발디, vivaldi)</span></p><p class="clist-expl"><b>해설</b> 비발디는 사계절을 묘사한 바이올린 협주곡 &#x27;사계&#x27;로 유명한 이탈리아 바로크 작곡가입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 미켈란젤로의 &#x27;다비드&#x27;상은 청동으로 만든 조각이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;다비드&#x27;상은 미켈란젤로가 하나의 거대한 대리석을 깎아 만든 조각입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;헝가리 무곡&#x27;을 쓴 브람스는 낭만주의 시대의 독일 작곡가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 브람스는 바흐, 베토벤과 함께 &#x27;독일 3B&#x27;로 꼽히는 낭만주의 시대의 작곡가입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;아름답고 푸른 도나우&#x27;를 작곡해 &#x27;왈츠의 왕&#x27;이라 불리는 작곡가는?</p><ol class="clist-choices"><li>요한 슈트라우스 2세</li><li>안토닌 드보르자크</li><li>구스타프 말러</li><li>프란츠 리스트</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 요한 슈트라우스 2세</p><p class="clist-expl"><b>해설</b> 요한 슈트라우스 2세는 &#x27;아름답고 푸른 도나우&#x27; 등 수많은 왈츠를 남겨 &#x27;왈츠의 왕&#x27;이라 불립니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 베르디의 오페라 &#x27;라 트라비아타&#x27;는 독일어로 된 오페라다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;라 트라비아타&#x27;는 이탈리아 작곡가 베르디의 작품으로, 이탈리아어 오페라입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 쇠라는 작은 점을 찍어 그리는 점묘법으로 신인상주의를 이끌었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 조르주 쇠라는 &#x27;그랑드 자트 섬의 일요일 오후&#x27;처럼 점묘법으로 그린 신인상주의의 대표 화가입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">주관식</span> 오페라 &#x27;라보엠&#x27;과 &#x27;토스카&#x27;를 작곡한 이탈리아 작곡가는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 푸치니 <span class="also">(함께 인정: 자코모 푸치니, puccini)</span></p><p class="clist-expl"><b>해설</b> 푸치니는 &#x27;라보엠&#x27;, &#x27;토스카&#x27;, &#x27;나비부인&#x27; 등을 남긴 이탈리아 오페라의 거장입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 인상주의 화가들은 야외 작업을 피하고 실내 작업실에서만 그림을 그렸다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 인상주의 화가들은 빛의 변화를 담기 위해 야외(외광)에서 그리는 방식을 즐겨 사용했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고야는 &#x27;옷을 벗은 마하&#x27;를 그린 스페인의 화가다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 프란시스코 고야는 &#x27;옷을 벗은 마하&#x27;, &#x27;1808년 5월 3일&#x27; 등을 남긴 스페인의 거장입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;헝가리 광시곡&#x27;을 작곡했으며 뛰어난 피아노 기교로 유명했던 작곡가는?</p><ol class="clist-choices"><li>펠릭스 멘델스존</li><li>프란츠 리스트</li><li>프란츠 슈베르트</li><li>로베르트 슈만</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 프란츠 리스트</p><p class="clist-expl"><b>해설</b> 프란츠 리스트는 화려한 기교의 피아니스트이자 &#x27;헝가리 광시곡&#x27;을 남긴 작곡가입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 같은 리듬이 반복되며 고조되는 관현악곡 &#x27;볼레로&#x27;는 바흐의 작품이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> &#x27;볼레로&#x27;는 프랑스 작곡가 모리스 라벨의 작품입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">주관식</span> 황금빛 장식이 돋보이는 그림 &#x27;키스&#x27;를 그린 오스트리아 화가는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 클림트 <span class="also">(함께 인정: 구스타프 클림트, klimt)</span></p><p class="clist-expl"><b>해설</b> 구스타프 클림트는 금박을 활용한 &#x27;키스&#x27;로 유명한 오스트리아 화가입니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

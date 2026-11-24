@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Computer Science Basics — quiz | Swiq</title>
-<meta name="description" content="Fundamental computing concepts. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="description" content="Fundamental computing concepts. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="Computer Science Basics — quiz | Swiq">
-<meta property="og:description" content="Fundamental computing concepts. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta property="og:description" content="Fundamental computing concepts. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.en.exam-computer.basic/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.exam-computer.basic.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Computer Science Basics — quiz | Swiq">
-<meta name="twitter:description" content="Fundamental computing concepts. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="twitter:description" content="Fundamental computing concepts. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.exam-computer.basic.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"Computer Science Basics","description":"Fundamental computing concepts. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.","url":"https://swiq.jiun.dev/set/seed.en.exam-computer.basic/","inLanguage":"en","about":{"@type":"Thing","name":"Computer Certification"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"CPU stands for Central Processing Unit.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The CPU, or Central Processing Unit, carries out a computer's instructions."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"One byte consists of 16 bits.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: One byte is 8 bits, not 16."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The DRAM commonly used as a computer’s main memory is volatile.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Typical main-memory DRAM needs power to retain its contents. This statement refers to DRAM, not every technology that permits random access."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"HTML is a programming language used to manage databases.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: HTML is a markup language for web pages; databases use languages like SQL."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Windows, macOS, and Linux are examples of operating systems.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: These are all widely used operating systems."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A monitor is a primary input device.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A monitor is an output device that displays information."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The binary system uses only the digits 0 and 1.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Binary represents data using just 0 and 1."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"HTTPS is less secure than HTTP.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: HTTPS encrypts data, making it more secure than HTTP."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"An algorithm is a step-by-step procedure to solve a problem.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: An algorithm is an ordered set of steps for solving a problem."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Software refers to the physical components of a computer.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Physical parts are hardware; software refers to programs and code."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A firewall helps protect a network from unauthorized access.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A firewall blocks unauthorized traffic to protect a network."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"DNS translates IP addresses into physical printer locations.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: DNS translates human-readable domain names into IP addresses."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A compiler translates a program into another code format or language.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A compiler may produce machine code, bytecode, or code in another programming language. Compilation is not limited to producing native machine code."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A GPU is mainly used for permanent long-term data storage.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A GPU (Graphics Processing Unit) handles graphics and parallel computation, not storage."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"An IP address identifies a device on a network.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: An IP address is a numeric label that identifies a device so data can be routed to it."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Python is a type of computer hardware.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Python is a programming language, which is software, not a physical hardware component."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The kilobyte, megabyte, and gigabyte are units of digital storage.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: These are increasingly large units used to measure digital data and storage capacity."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Cache memory is slower than main memory (RAM).","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Cache is small, very fast memory placed close to the CPU, faster than main RAM."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A URL specifies the address of a resource on the web.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A URL (Uniform Resource Locator) tells a browser where to find a web resource."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Open-source software keeps its source code hidden from the public.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Open-source software makes its source code publicly available to view and modify."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A bug is an error or flaw in a computer program.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A bug is a defect that makes a program behave incorrectly or unexpectedly."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Encryption makes data easier for anyone to read.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Encryption scrambles data so only those with the correct key can read it."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The operating system manages a computer's hardware and software resources.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The operating system coordinates hardware, memory, and programs so they work together."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A hard disk drive (HDD) loses all its data when the computer is turned off.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: An HDD is non-volatile storage, so it keeps data even without power."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A pixel is an individual picture element in a raster image.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A raster image is made of pixels arranged in rows and columns. Vector images instead describe shapes and are not inherently stored as a fixed pixel grid."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The World Wide Web and the Internet are exactly the same thing.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The Internet is the underlying network; the Web is one service of many that runs on top of it."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A loop is used to repeat a set of instructions in a program.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A loop runs the same block of code multiple times until a condition is met."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Malware is software designed to protect your computer from threats.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Malware is malicious software meant to harm or exploit systems; protective tools are antivirus or security software."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A mutable variable lets a program refer to a value by name and update the associated value.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A variable provides a name through which a program can access a value. The rules for updating that value or binding depend on the programming language."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A router's only job is to print documents.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A router forwards data between networks; printing is done by a printer."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Cloud computing delivers computing services over the Internet.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Cloud computing provides storage, servers, and software on demand over the Internet."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A boolean value can hold any whole number.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A boolean can hold only one of two values, true or false."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Backing up data helps protect against data loss.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Keeping backups means you can recover files if the original is lost or damaged."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Solid-state drives (SSDs) store data on spinning magnetic disks.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: SSDs use flash memory with no moving parts; spinning magnetic disks are used by HDDs."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A database is an organized collection of data.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A database stores data in a structured way so it can be searched and managed efficiently."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A single bit can represent four different values.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A single bit has only two possible values, 0 or 1."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which data structure works on a Last In, First Out basis? (1) Linked list (2) Binary tree (3) Stack (4) Queue","acceptedAnswer":{"@type":"Answer","text":"3. Stack — Explanation: A stack pushes and pops from the same end; a queue is First In, First Out."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which listed Big-O bound is tightest for the worst-case running time of binary search on a sorted array of n elements? (1) O(n) (2) O(n log n) (3) O(1) (4) O(log n)","acceptedAnswer":{"@type":"Answer","text":"4. O(log n) — Explanation: With constant-time array access and comparisons, each step roughly halves the remaining interval, giving worst-case O(log n) time."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which tool translates source code into native machine code ahead of execution? (1) An ahead-of-time native compiler (2) A source-code interpreter without compilation (3) A linker only (4) A debugger","acceptedAnswer":{"@type":"Answer","text":"1. An ahead-of-time native compiler — Explanation: An ahead-of-time native compiler produces machine code before execution. Other compilers may run just in time or target another code format."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In binary, what is the decimal number 8? (1) 0010 (2) 1000 (3) 0100 (4) 1100","acceptedAnswer":{"@type":"Answer","text":"2. 1000 — Explanation: 8 = 2³, so the fourth bit is set: 1000."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which SQL statement retrieves rows from a table? (1) UPDATE (2) DELETE (3) SELECT (4) INSERT","acceptedAnswer":{"@type":"Answer","text":"3. SELECT — Explanation: SELECT reads; the others write."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What does an operating system's scheduler decide? (1) How files are named (2) Which fonts to load (3) How pixels are drawn (4) Which process runs next","acceptedAnswer":{"@type":"Answer","text":"4. Which process runs next — Explanation: The scheduler allocates CPU time among runnable processes."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What does 'API' stand for?","acceptedAnswer":{"@type":"Answer","text":"Application Programming Interface — Explanation: An API is the contract through which programs talk to one another."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What data structure works on a First In, First Out basis?","acceptedAnswer":{"@type":"Answer","text":"queue / a queue — Explanation: A queue removes elements in the order they were added."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the tightest worst-case Big-O time bound for standard bubble sort on n elements?","acceptedAnswer":{"@type":"Answer","text":"O(n^2) / O(n²) / n^2 / n² — Explanation: Bubble sort repeatedly compares adjacent elements and swaps those that are out of order. In the worst case, the number of comparisons grows quadratically: O(n²)."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What does 'SQL' stand for?","acceptedAnswer":{"@type":"Answer","text":"Structured Query Language — Explanation: SQL is the standard language for relational databases."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"How many bits are in one byte?","acceptedAnswer":{"@type":"Answer","text":"8 / eight — Explanation: One byte is eight bits."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the name for a function that calls itself?","acceptedAnswer":{"@type":"Answer","text":"recursion / a recursive function / recursive function — Explanation: Recursion solves a problem by reducing it to smaller instances of itself."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/?lang=en">← All sets</a>
   <span class="cat-badge">Computer Certification</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">If the app is installed, ‘Open in the app’ opens this set directly.</p>
     <div class="tf-line">
       <span>Don’t have the app yet?</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">Get it on App Store</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.en.exam-computer.basic">Get it on App Store</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>43 more cards are in the app. If you have it, the button below opens this set; after installing, come back to this page and tap it again.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.en.exam-computer.basic">Open this set in the app</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">Get it on App Store</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.en.exam-computer.basic">Get it on App Store</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">Looks like the app isn&#x27;t installed. Get it on App Store, then come back and tap again.</p>
     </div>
-    <p class="lock">Answers &amp; explanations are not in this page; they load only when you answer. View the full content in the app or download files.</p>
+    <p class="lock">Every card&#x27;s answer and explanation is under &#x27;All cards&#x27; below. The same content is in the download files, which open in the app.</p>
     <p class="dl-line">Files:
       <a href="seed.en.exam-computer.basic.swiq" download="seed.en.exam-computer.basic.swiq">Download .swiq</a> ·
       <a href="seed.en.exam-computer.basic.json" download="seed.en.exam-computer.basic.json">Download .json</a> ·
       <a href="/format/">Format</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">All 48 cards</h2>
+    <p class="sub">Tap a card to show its answer.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> CPU stands for Central Processing Unit.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The CPU, or Central Processing Unit, carries out a computer&#x27;s instructions.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> One byte consists of 16 bits.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> One byte is 8 bits, not 16.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> The DRAM commonly used as a computer’s main memory is volatile.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Typical main-memory DRAM needs power to retain its contents. This statement refers to DRAM, not every technology that permits random access.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> HTML is a programming language used to manage databases.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> HTML is a markup language for web pages; databases use languages like SQL.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> Windows, macOS, and Linux are examples of operating systems.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> These are all widely used operating systems.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> A monitor is a primary input device.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A monitor is an output device that displays information.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> The binary system uses only the digits 0 and 1.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Binary represents data using just 0 and 1.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> HTTPS is less secure than HTTP.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> HTTPS encrypts data, making it more secure than HTTP.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> An algorithm is a step-by-step procedure to solve a problem.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> An algorithm is an ordered set of steps for solving a problem.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> Software refers to the physical components of a computer.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Physical parts are hardware; software refers to programs and code.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> A firewall helps protect a network from unauthorized access.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A firewall blocks unauthorized traffic to protect a network.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> DNS translates IP addresses into physical printer locations.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> DNS translates human-readable domain names into IP addresses.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> A compiler translates a program into another code format or language.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A compiler may produce machine code, bytecode, or code in another programming language. Compilation is not limited to producing native machine code.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> A GPU is mainly used for permanent long-term data storage.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A GPU (Graphics Processing Unit) handles graphics and parallel computation, not storage.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> An IP address identifies a device on a network.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> An IP address is a numeric label that identifies a device so data can be routed to it.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> Python is a type of computer hardware.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Python is a programming language, which is software, not a physical hardware component.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> The kilobyte, megabyte, and gigabyte are units of digital storage.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> These are increasingly large units used to measure digital data and storage capacity.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> Cache memory is slower than main memory (RAM).</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Cache is small, very fast memory placed close to the CPU, faster than main RAM.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> A URL specifies the address of a resource on the web.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A URL (Uniform Resource Locator) tells a browser where to find a web resource.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> Open-source software keeps its source code hidden from the public.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Open-source software makes its source code publicly available to view and modify.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> A bug is an error or flaw in a computer program.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A bug is a defect that makes a program behave incorrectly or unexpectedly.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> Encryption makes data easier for anyone to read.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Encryption scrambles data so only those with the correct key can read it.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> The operating system manages a computer&#x27;s hardware and software resources.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The operating system coordinates hardware, memory, and programs so they work together.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> A hard disk drive (HDD) loses all its data when the computer is turned off.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> An HDD is non-volatile storage, so it keeps data even without power.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> A pixel is an individual picture element in a raster image.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A raster image is made of pixels arranged in rows and columns. Vector images instead describe shapes and are not inherently stored as a fixed pixel grid.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> The World Wide Web and the Internet are exactly the same thing.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The Internet is the underlying network; the Web is one service of many that runs on top of it.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> A loop is used to repeat a set of instructions in a program.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A loop runs the same block of code multiple times until a condition is met.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> Malware is software designed to protect your computer from threats.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Malware is malicious software meant to harm or exploit systems; protective tools are antivirus or security software.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> A mutable variable lets a program refer to a value by name and update the associated value.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A variable provides a name through which a program can access a value. The rules for updating that value or binding depend on the programming language.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> A router&#x27;s only job is to print documents.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A router forwards data between networks; printing is done by a printer.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> Cloud computing delivers computing services over the Internet.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Cloud computing provides storage, servers, and software on demand over the Internet.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> A boolean value can hold any whole number.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A boolean can hold only one of two values, true or false.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> Backing up data helps protect against data loss.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Keeping backups means you can recover files if the original is lost or damaged.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> Solid-state drives (SSDs) store data on spinning magnetic disks.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> SSDs use flash memory with no moving parts; spinning magnetic disks are used by HDDs.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> A database is an organized collection of data.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A database stores data in a structured way so it can be searched and managed efficiently.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> A single bit can represent four different values.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A single bit has only two possible values, 0 or 1.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which data structure works on a Last In, First Out basis?</p><ol class="clist-choices"><li>Linked list</li><li>Binary tree</li><li>Stack</li><li>Queue</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 3. Stack</p><p class="clist-expl"><b>Explanation</b> A stack pushes and pops from the same end; a queue is First In, First Out.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which listed Big-O bound is tightest for the worst-case running time of binary search on a sorted array of n elements?</p><ol class="clist-choices"><li>O(n)</li><li>O(n log n)</li><li>O(1)</li><li>O(log n)</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4. O(log n)</p><p class="clist-expl"><b>Explanation</b> With constant-time array access and comparisons, each step roughly halves the remaining interval, giving worst-case O(log n) time.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which tool translates source code into native machine code ahead of execution?</p><ol class="clist-choices"><li>An ahead-of-time native compiler</li><li>A source-code interpreter without compilation</li><li>A linker only</li><li>A debugger</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 1. An ahead-of-time native compiler</p><p class="clist-expl"><b>Explanation</b> An ahead-of-time native compiler produces machine code before execution. Other compilers may run just in time or target another code format.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> In binary, what is the decimal number 8?</p><ol class="clist-choices"><li>0010</li><li>1000</li><li>0100</li><li>1100</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 2. 1000</p><p class="clist-expl"><b>Explanation</b> 8 = 2³, so the fourth bit is set: 1000.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which SQL statement retrieves rows from a table?</p><ol class="clist-choices"><li>UPDATE</li><li>DELETE</li><li>SELECT</li><li>INSERT</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 3. SELECT</p><p class="clist-expl"><b>Explanation</b> SELECT reads; the others write.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> What does an operating system&#x27;s scheduler decide?</p><ol class="clist-choices"><li>How files are named</li><li>Which fonts to load</li><li>How pixels are drawn</li><li>Which process runs next</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4. Which process runs next</p><p class="clist-expl"><b>Explanation</b> The scheduler allocates CPU time among runnable processes.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What does &#x27;API&#x27; stand for?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Application Programming Interface</p><p class="clist-expl"><b>Explanation</b> An API is the contract through which programs talk to one another.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What data structure works on a First In, First Out basis?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> queue <span class="also">(also accepted: a queue)</span></p><p class="clist-expl"><b>Explanation</b> A queue removes elements in the order they were added.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the tightest worst-case Big-O time bound for standard bubble sort on n elements?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O(n^2) <span class="also">(also accepted: O(n²), n^2, n²)</span></p><p class="clist-expl"><b>Explanation</b> Bubble sort repeatedly compares adjacent elements and swaps those that are out of order. In the worst case, the number of comparisons grows quadratically: O(n²).</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What does &#x27;SQL&#x27; stand for?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Structured Query Language</p><p class="clist-expl"><b>Explanation</b> SQL is the standard language for relational databases.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">Short answer</span> How many bits are in one byte?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 8 <span class="also">(also accepted: eight)</span></p><p class="clist-expl"><b>Explanation</b> One byte is eight bits.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the name for a function that calls itself?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> recursion <span class="also">(also accepted: a recursive function, recursive function)</span></p><p class="clist-expl"><b>Explanation</b> Recursion solves a problem by reducing it to smaller instances of itself.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="Content review">
     <h2>Content review</h2>

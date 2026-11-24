@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Health Basics — quiz | Swiq</title>
-<meta name="description" content="Everyday facts about the human body and health. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="description" content="Everyday facts about the human body and health. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="Health Basics — quiz | Swiq">
-<meta property="og:description" content="Everyday facts about the human body and health. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta property="og:description" content="Everyday facts about the human body and health. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.en.health-medical.basic/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.health-medical.basic.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Health Basics — quiz | Swiq">
-<meta name="twitter:description" content="Everyday facts about the human body and health. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="twitter:description" content="Everyday facts about the human body and health. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.health-medical.basic.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"Health Basics","description":"Everyday facts about the human body and health. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.","url":"https://swiq.jiun.dev/set/seed.en.health-medical.basic/","inLanguage":"en","about":{"@type":"Thing","name":"Health & Medicine"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"The human heart pumps blood throughout the body.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The heart works like a pump, circulating blood to every part of the body."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Antibiotics are effective at killing the virus that causes the common cold.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Antibiotics work on bacteria, not viruses like the common cold."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Regular exercise benefits cardiovascular health.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Consistent exercise strengthens the heart and blood vessels."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Humans have only one lung, located on the right side of the body.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Humans have two lungs, one on each side of the chest."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Adequate sleep supports the immune system.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Getting enough sleep helps the immune system work properly."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Vitamin C is a fat-soluble vitamin that builds up heavily in body fat.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Vitamin C is water-soluble, so excess amounts leave the body in urine."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Washing hands regularly helps prevent the spread of infections.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Hand-washing removes germs and reduces the spread of infections."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Normal adult body temperature is around 42 degrees Celsius.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Average normal body temperature is about 37 degrees Celsius, but it varies by person, activity and time of day. 42 degrees Celsius is not a normal adult temperature."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The skin is the heaviest organ of the human body.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Skin forms the body’s outer covering and is its heaviest organ. This comparison is by weight, not by the microscopic surface area inside other organs."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Smoking has no connection to lung cancer.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Smoking is strongly linked to lung cancer and many other diseases."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Drinking water is essential for the human body to function.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Water is vital for digestion, temperature control, and many body functions."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The brain can function normally for hours without any oxygen.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The brain is very sensitive to a lack of oxygen and is harmed within minutes."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A typical adult human skeleton has 206 bones.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A typical adult skeleton is made up of 206 bones."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Cracking your knuckles causes arthritis.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The popping sound comes from gas bubbles in the joint fluid, and studies have not linked it to arthritis."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The liver can regenerate lost tissue.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The liver is unusual among organs in its ability to regrow tissue after part of it is removed or damaged."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Humans only use 10 percent of their brains.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: This is a myth; brain scans show that virtually all parts of the brain are active at some point."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In normal circulation, human blood is red in both arteries and veins.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Blood is red because of hemoglobin; veins can look blue through the skin, but the blood inside is still red."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Eating lots of carrots gives you dramatically better than normal night vision.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Carrots supply vitamin A needed for healthy eyes, but they do not push vision beyond normal levels."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The stomach produces acid that helps digest food.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The stomach mixes food with acid and digestive enzymes to help break it down."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Shaving hair makes it grow back thicker and darker.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Shaving cuts hair at the surface and does not change its thickness or color; regrowth only feels coarse at first."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Vaccines help the body build immunity to specific diseases.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Vaccines train the immune system to recognize and fight a germ before a real infection occurs."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Reading in dim light permanently damages your eyes.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Reading in dim light can cause temporary eye strain but does not cause lasting damage."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A resting adult heart usually beats about 60 to 100 times per minute.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A normal resting heart rate for adults falls roughly between 60 and 100 beats per minute."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Humans can go for weeks with no sleep at all and stay perfectly healthy.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Sleep is essential; going without it for long causes serious impairment and can be dangerous."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Calcium is important for building strong bones and teeth.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Calcium is a key mineral that helps form and maintain bones and teeth."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Cold weather by itself is what causes the common cold.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Colds are caused by viruses, not by cold temperatures, though people gather indoors more in winter."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The small intestine is longer than the large intestine.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The small intestine is several meters long, much longer than the large intestine."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Drinking alcohol is a reliable way to keep your core body temperature up in cold weather.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Alcohol can make your skin feel warm while increasing heat loss and lowering core temperature. It does not protect you from the cold."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A fever is one of the body's natural responses to infection.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Raising body temperature helps the immune system fight off invading germs."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Muscle turns into fat when you stop exercising.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Muscle and fat are different tissues; muscle can shrink and fat can grow, but one does not convert into the other."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Dietary fiber aids digestion.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Fiber can support bowel regularity. Insoluble fiber adds bulk to stool and can help it pass, while soluble fiber forms a gel that slows digestion."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Type O negative red blood cells cannot be transfused to people with other ABO blood types.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: O negative is the universal red blood cell donor type. This refers to red blood cells, not every blood component: AB is the universal plasma donor type."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Too much salt in the diet can raise blood pressure.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: High salt intake can increase blood pressure in many people, raising heart risks."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Sitting too close to a television causes permanent blindness.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Sitting close may tire the eyes but does not cause lasting damage or blindness."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Sunscreen helps protect skin from ultraviolet damage.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Broad-spectrum sunscreen with SPF 15 or higher helps protect against UVA and UVB rays. Use it as directed along with other sun protection to reduce sunburn and skin damage."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The heart sits entirely on the left side of the chest.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The heart lies near the center of the chest, tilted slightly to the left, not entirely on the left."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which organ filters waste from the blood to make urine? (1) The pancreas (2) The spleen (3) The kidneys (4) The liver","acceptedAnswer":{"@type":"Answer","text":"3. The kidneys — Explanation: The kidneys filter blood and produce urine."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which vitamin does the body make when skin is exposed to sunlight? (1) Vitamin C (2) Vitamin A (3) Vitamin K (4) Vitamin D","acceptedAnswer":{"@type":"Answer","text":"4. Vitamin D — Explanation: Ultraviolet B light triggers vitamin D synthesis in the skin."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the normal resting heart rate range for a healthy adult? (1) 60–100 beats per minute (2) 30–50 beats per minute (3) 110–140 beats per minute (4) 150–180 beats per minute","acceptedAnswer":{"@type":"Answer","text":"1. 60–100 beats per minute — Explanation: A typical adult resting rate is 60 to 100 beats per minute."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which nutrient group is generally the body’s main dietary energy source? (1) Vitamins (2) Carbohydrates (3) Proteins (4) Fats","acceptedAnswer":{"@type":"Answer","text":"2. Carbohydrates — Explanation: Carbohydrates are a primary dietary energy source. Digestible starch is broken down into glucose; digestion rates vary with the food."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Antibiotics are effective against which type of infection? (1) Fungal (2) Parasitic worm (3) Bacterial (4) Viral","acceptedAnswer":{"@type":"Answer","text":"3. Bacterial — Explanation: Antibiotics target bacteria; they do nothing against viruses such as the common cold."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which organ produces insulin? (1) The liver (2) The thyroid (3) The adrenal gland (4) The pancreas","acceptedAnswer":{"@type":"Answer","text":"4. The pancreas — Explanation: Beta cells in the pancreas produce insulin."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which organ forms the body’s outer covering and is its heaviest organ?","acceptedAnswer":{"@type":"Answer","text":"skin / the skin — Explanation: Skin covers the body and is its heaviest organ."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"How many bones are in a typical adult human skeleton?","acceptedAnswer":{"@type":"Answer","text":"206 — Explanation: A typical adult skeleton has 206 bones. Many bones fuse as a child grows."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the medical term for high blood pressure?","acceptedAnswer":{"@type":"Answer","text":"hypertension — Explanation: Hypertension is persistently raised arterial blood pressure."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which vitamin is found in high amounts in citrus fruit and prevents scurvy?","acceptedAnswer":{"@type":"Answer","text":"vitamin C / C / ascorbic acid — Explanation: Vitamin C, ascorbic acid, is needed for collagen synthesis."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"How many chambers does the human heart have?","acceptedAnswer":{"@type":"Answer","text":"4 / four — Explanation: Two atria and two ventricles."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What does 'BMI' stand for?","acceptedAnswer":{"@type":"Answer","text":"Body Mass Index — Explanation: BMI relates weight to the square of height."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/?lang=en">← All sets</a>
   <span class="cat-badge">Health &amp; Medicine</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">If the app is installed, ‘Open in the app’ opens this set directly.</p>
     <div class="tf-line">
       <span>Don’t have the app yet?</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">Get it on App Store</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.en.health-medical.basic">Get it on App Store</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>43 more cards are in the app. If you have it, the button below opens this set; after installing, come back to this page and tap it again.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.en.health-medical.basic">Open this set in the app</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">Get it on App Store</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.en.health-medical.basic">Get it on App Store</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">Looks like the app isn&#x27;t installed. Get it on App Store, then come back and tap again.</p>
     </div>
-    <p class="lock">Answers &amp; explanations are not in this page; they load only when you answer. View the full content in the app or download files.</p>
+    <p class="lock">Every card&#x27;s answer and explanation is under &#x27;All cards&#x27; below. The same content is in the download files, which open in the app.</p>
     <p class="dl-line">Files:
       <a href="seed.en.health-medical.basic.swiq" download="seed.en.health-medical.basic.swiq">Download .swiq</a> ·
       <a href="seed.en.health-medical.basic.json" download="seed.en.health-medical.basic.json">Download .json</a> ·
       <a href="/format/">Format</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">All 48 cards</h2>
+    <p class="sub">Tap a card to show its answer.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> The human heart pumps blood throughout the body.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The heart works like a pump, circulating blood to every part of the body.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> Antibiotics are effective at killing the virus that causes the common cold.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Antibiotics work on bacteria, not viruses like the common cold.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> Regular exercise benefits cardiovascular health.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Consistent exercise strengthens the heart and blood vessels.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> Humans have only one lung, located on the right side of the body.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Humans have two lungs, one on each side of the chest.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> Adequate sleep supports the immune system.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Getting enough sleep helps the immune system work properly.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> Vitamin C is a fat-soluble vitamin that builds up heavily in body fat.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Vitamin C is water-soluble, so excess amounts leave the body in urine.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> Washing hands regularly helps prevent the spread of infections.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Hand-washing removes germs and reduces the spread of infections.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> Normal adult body temperature is around 42 degrees Celsius.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Average normal body temperature is about 37 degrees Celsius, but it varies by person, activity and time of day. 42 degrees Celsius is not a normal adult temperature.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> The skin is the heaviest organ of the human body.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Skin forms the body’s outer covering and is its heaviest organ. This comparison is by weight, not by the microscopic surface area inside other organs.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> Smoking has no connection to lung cancer.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Smoking is strongly linked to lung cancer and many other diseases.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> Drinking water is essential for the human body to function.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Water is vital for digestion, temperature control, and many body functions.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> The brain can function normally for hours without any oxygen.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The brain is very sensitive to a lack of oxygen and is harmed within minutes.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> A typical adult human skeleton has 206 bones.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A typical adult skeleton is made up of 206 bones.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> Cracking your knuckles causes arthritis.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The popping sound comes from gas bubbles in the joint fluid, and studies have not linked it to arthritis.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> The liver can regenerate lost tissue.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The liver is unusual among organs in its ability to regrow tissue after part of it is removed or damaged.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> Humans only use 10 percent of their brains.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> This is a myth; brain scans show that virtually all parts of the brain are active at some point.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> In normal circulation, human blood is red in both arteries and veins.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Blood is red because of hemoglobin; veins can look blue through the skin, but the blood inside is still red.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> Eating lots of carrots gives you dramatically better than normal night vision.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Carrots supply vitamin A needed for healthy eyes, but they do not push vision beyond normal levels.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> The stomach produces acid that helps digest food.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The stomach mixes food with acid and digestive enzymes to help break it down.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> Shaving hair makes it grow back thicker and darker.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Shaving cuts hair at the surface and does not change its thickness or color; regrowth only feels coarse at first.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> Vaccines help the body build immunity to specific diseases.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Vaccines train the immune system to recognize and fight a germ before a real infection occurs.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> Reading in dim light permanently damages your eyes.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Reading in dim light can cause temporary eye strain but does not cause lasting damage.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> A resting adult heart usually beats about 60 to 100 times per minute.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A normal resting heart rate for adults falls roughly between 60 and 100 beats per minute.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> Humans can go for weeks with no sleep at all and stay perfectly healthy.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Sleep is essential; going without it for long causes serious impairment and can be dangerous.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> Calcium is important for building strong bones and teeth.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Calcium is a key mineral that helps form and maintain bones and teeth.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> Cold weather by itself is what causes the common cold.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Colds are caused by viruses, not by cold temperatures, though people gather indoors more in winter.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> The small intestine is longer than the large intestine.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The small intestine is several meters long, much longer than the large intestine.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> Drinking alcohol is a reliable way to keep your core body temperature up in cold weather.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Alcohol can make your skin feel warm while increasing heat loss and lowering core temperature. It does not protect you from the cold.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> A fever is one of the body&#x27;s natural responses to infection.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Raising body temperature helps the immune system fight off invading germs.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> Muscle turns into fat when you stop exercising.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Muscle and fat are different tissues; muscle can shrink and fat can grow, but one does not convert into the other.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> Dietary fiber aids digestion.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Fiber can support bowel regularity. Insoluble fiber adds bulk to stool and can help it pass, while soluble fiber forms a gel that slows digestion.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> Type O negative red blood cells cannot be transfused to people with other ABO blood types.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> O negative is the universal red blood cell donor type. This refers to red blood cells, not every blood component: AB is the universal plasma donor type.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> Too much salt in the diet can raise blood pressure.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> High salt intake can increase blood pressure in many people, raising heart risks.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> Sitting too close to a television causes permanent blindness.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Sitting close may tire the eyes but does not cause lasting damage or blindness.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> Sunscreen helps protect skin from ultraviolet damage.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Broad-spectrum sunscreen with SPF 15 or higher helps protect against UVA and UVB rays. Use it as directed along with other sun protection to reduce sunburn and skin damage.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> The heart sits entirely on the left side of the chest.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The heart lies near the center of the chest, tilted slightly to the left, not entirely on the left.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which organ filters waste from the blood to make urine?</p><ol class="clist-choices"><li>The pancreas</li><li>The spleen</li><li>The kidneys</li><li>The liver</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 3. The kidneys</p><p class="clist-expl"><b>Explanation</b> The kidneys filter blood and produce urine.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which vitamin does the body make when skin is exposed to sunlight?</p><ol class="clist-choices"><li>Vitamin C</li><li>Vitamin A</li><li>Vitamin K</li><li>Vitamin D</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4. Vitamin D</p><p class="clist-expl"><b>Explanation</b> Ultraviolet B light triggers vitamin D synthesis in the skin.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> What is the normal resting heart rate range for a healthy adult?</p><ol class="clist-choices"><li>60–100 beats per minute</li><li>30–50 beats per minute</li><li>110–140 beats per minute</li><li>150–180 beats per minute</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 1. 60–100 beats per minute</p><p class="clist-expl"><b>Explanation</b> A typical adult resting rate is 60 to 100 beats per minute.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which nutrient group is generally the body’s main dietary energy source?</p><ol class="clist-choices"><li>Vitamins</li><li>Carbohydrates</li><li>Proteins</li><li>Fats</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 2. Carbohydrates</p><p class="clist-expl"><b>Explanation</b> Carbohydrates are a primary dietary energy source. Digestible starch is broken down into glucose; digestion rates vary with the food.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Antibiotics are effective against which type of infection?</p><ol class="clist-choices"><li>Fungal</li><li>Parasitic worm</li><li>Bacterial</li><li>Viral</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 3. Bacterial</p><p class="clist-expl"><b>Explanation</b> Antibiotics target bacteria; they do nothing against viruses such as the common cold.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which organ produces insulin?</p><ol class="clist-choices"><li>The liver</li><li>The thyroid</li><li>The adrenal gland</li><li>The pancreas</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4. The pancreas</p><p class="clist-expl"><b>Explanation</b> Beta cells in the pancreas produce insulin.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">Short answer</span> Which organ forms the body’s outer covering and is its heaviest organ?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> skin <span class="also">(also accepted: the skin)</span></p><p class="clist-expl"><b>Explanation</b> Skin covers the body and is its heaviest organ.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">Short answer</span> How many bones are in a typical adult human skeleton?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 206</p><p class="clist-expl"><b>Explanation</b> A typical adult skeleton has 206 bones. Many bones fuse as a child grows.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the medical term for high blood pressure?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> hypertension</p><p class="clist-expl"><b>Explanation</b> Hypertension is persistently raised arterial blood pressure.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">Short answer</span> Which vitamin is found in high amounts in citrus fruit and prevents scurvy?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> vitamin C <span class="also">(also accepted: C, ascorbic acid)</span></p><p class="clist-expl"><b>Explanation</b> Vitamin C, ascorbic acid, is needed for collagen synthesis.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">Short answer</span> How many chambers does the human heart have?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4 <span class="also">(also accepted: four)</span></p><p class="clist-expl"><b>Explanation</b> Two atria and two ventricles.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What does &#x27;BMI&#x27; stand for?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Body Mass Index</p><p class="clist-expl"><b>Explanation</b> BMI relates weight to the square of height.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="Content review">
     <h2>Content review</h2>

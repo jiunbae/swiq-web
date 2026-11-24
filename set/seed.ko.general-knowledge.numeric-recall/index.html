@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>숫자로 기억하는 핵심 지식 퀴즈 | Swiq</title>
-<meta name="description" content="한국사·과학·기술의 기준 수치를 여러 방식으로 복습해요. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="한국사·과학·기술의 기준 수치를 여러 방식으로 복습해요. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="숫자로 기억하는 핵심 지식 퀴즈 | Swiq">
-<meta property="og:description" content="한국사·과학·기술의 기준 수치를 여러 방식으로 복습해요. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="한국사·과학·기술의 기준 수치를 여러 방식으로 복습해요. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.general-knowledge.numeric-recall/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.general-knowledge.numeric-recall.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="숫자로 기억하는 핵심 지식 퀴즈 | Swiq">
-<meta name="twitter:description" content="한국사·과학·기술의 기준 수치를 여러 방식으로 복습해요. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="한국사·과학·기술의 기준 수치를 여러 방식으로 복습해요. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.general-knowledge.numeric-recall.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"숫자로 기억하는 핵심 지식","description":"한국사·과학·기술의 기준 수치를 여러 방식으로 복습해요. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.general-knowledge.numeric-recall/","inLanguage":"ko","about":{"@type":"Thing","name":"일반 상식"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"조선은 1392년에 건국되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 태조 이성계는 1392년 왕위에 올라 새 왕조를 열었습니다. 국사편찬위원회 우리역사넷의 태조 원년 기록을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"훈민정음 해례본은 1446년에 완성되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 세종 28년인 1446년 9월의 실록에는 《훈민정음》이 이루어졌다는 기록이 있습니다. 이 문항은 글자를 해설한 책인 해례본의 완성 연도를 묻습니다. 1443년의 문자 창제와 구분하며, 특정 반포 행사나 배포 날짜를 뜻하지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"임진왜란은 1592년에 시작되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 도요토미 히데요시의 조선 침략으로 임진왜란은 1592년에 시작되어 1598년까지 이어졌습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"3·1 운동은 1919년에 시작되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1919년 3월 1일 독립 선언과 함께 전국적인 비폭력 만세 운동이 시작되었습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"우리나라는 1945년에 광복을 맞았다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1945년 8월 15일 일본의 패망과 함께 우리나라는 일제의 식민 지배에서 벗어나 광복을 맞았습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"대한민국 정부는 1948년에 수립되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1948년 7월 헌법 제정과 정부 조직을 거쳐 8월 15일 대한민국 정부 수립이 선포되었습니다. 국가기록원 정부 수립 기록을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"국제단위계(SI)의 기본단위는 7개다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: SI 기본단위는 초, 미터, 킬로그램, 암페어, 켈빈, 몰, 칸델라의 7개입니다. 국제도량형국(BIPM) SI Brochure 제9판을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"태양계의 행성은 8개다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 국제천문연맹(IAU)의 2006년 행성 정의에 따라 수성부터 해왕성까지 8개가 태양계 행성으로 분류됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"IPv4 주소의 길이는 32비트다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: IPv4는 32비트 주소를 사용합니다. 인터넷 표준 문서 RFC 791의 주소 형식을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"IPv6 주소의 길이는 128비트다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: IPv6는 주소 크기를 IPv4의 32비트에서 128비트로 확장했습니다. 인터넷 표준 문서 RFC 8200을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"건조한 지구 대기의 부피 구성에서 질소는 약 78%다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 건조 공기의 부피 구성에서 질소는 약 78.08%이며 정수로 반올림하면 78%입니다. NASA Science의 지구 대기 구성 자료를 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"건조한 지구 대기의 부피 구성에서 산소는 약 21%다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 건조 공기의 부피 구성에서 산소는 약 20.95%이며 정수로 반올림하면 21%입니다. NASA Science의 지구 대기 구성 자료를 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고려는 918년에 건국되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 왕건은 918년 궁예를 몰아내고 왕위에 올라 국호를 고려로 정했습니다. 국사편찬위원회 우리역사넷의 태조 원년 기록을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"훈민정음은 창제 당시 28자였다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 훈민정음은 자음 17자와 모음 11자를 합쳐 모두 28자로 만들어졌습니다. 국립국어원의 훈민정음 해설 자료를 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"지구 표면에서 바다가 차지하는 비율은 약 71%다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 지구 표면의 약 71%는 바다로 덮여 있고 나머지 약 29%가 육지입니다. 미국 해양대기청(NOAA)의 해양 자료를 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세종대왕은 1418년에 즉위했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 세종은 1418년 태종의 양위를 받아 조선의 제4대 왕으로 즉위했습니다. 국사편찬위원회 우리역사넷의 세종 즉위 기록을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1바이트는 8비트다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 현대 컴퓨터에서 1바이트는 8비트입니다. NIST의 Byte 용어집과 이진 단위 안내에서도 이 관계를 확인할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"신라는 676년에 삼국 통일을 완성했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 신라는 나당 전쟁에서 당군을 몰아내고 문무왕 때인 676년에 삼국 통일을 완성했습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사람의 전형적인 이배체 체세포 핵에는 염색체가 46개 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 사람의 전형적인 이배체 체세포 핵에는 염색체가 23쌍, 즉 46개 있습니다. 생식세포는 이와 구분하며, 염색체 수 변이가 있는 경우도 있습니다. 미국 국립인간유전체연구소(NHGRI)의 염색체 설명을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"강화도 조약은 1876년에 체결되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 조선은 1876년 일본과 강화도 조약(조일수호조규)을 맺으며 개항했습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"표준 대기압(1기압)에서 순수한 물의 끓는점을 섭씨 정수로 반올림하면 100도다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 표준 대기압에서 순수한 물의 끓는점은 ITS-90 온도 척도로 약 99.974°C이므로 정수로 반올림하면 100°C입니다. 기압이 낮아지면 끓는점도 낮아집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"갑신정변은 1884년에 일어났다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 김옥균 등 급진 개화파는 1884년 우정총국 개국 축하연을 계기로 갑신정변을 일으켰으나 3일 만에 실패했습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"태극기의 사방 모서리에 있는 괘는 4개다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 태극기의 네 모서리에는 건·곤·감·리 4개의 괘가 배치되어 하늘·땅·물·불을 상징합니다. 행정안전부의 국기 규정을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"대한제국은 1897년에 선포되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 고종은 1897년 환구단에서 황제 즉위식을 올리고 국호를 대한제국으로 선포했습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성인의 뼈는 약 206개다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 성인의 뼈는 일반적으로 206개로 셉니다. 태어날 때는 뼈가 더 많지만 성장하면서 일부가 붙어 그 수가 줄어듭니다. 표준 해부학 교과서의 기준을 따릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"한일 병합 조약(경술국치)은 1910년에 체결되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1910년 한일 병합 조약으로 대한제국은 국권을 상실했고, 이를 경술국치라고 부릅니다. 국사편찬위원회 우리역사넷을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"올림픽기의 오륜은 5개의 원으로 이루어져 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 올림픽기의 오륜은 서로 얽힌 5개의 원으로, 다섯 대륙의 결속을 상징합니다. 국제올림픽위원회(IOC)의 올림픽 헌장을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"6·25 전쟁은 1950년에 발발했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 6·25 전쟁은 1950년 6월 25일 북한의 남침으로 시작되어 1953년 정전 협정으로 멈췄습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"IFAB 축구 경기 규칙상 한 팀이 동시에 경기하는 선수는 골키퍼를 포함해 최대 11명이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: IFAB 경기 규칙 제3조는 한 팀의 경기 인원을 골키퍼 포함 최대 11명으로 정합니다. 실제로는 11명보다 적은 인원으로 경기할 수도 있으므로, 이 문항은 최대 인원을 묻습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"4·19 혁명은 1960년에 일어났다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1960년 3·15 부정선거에 항의하는 시위가 4월 19일 전국으로 확산되어 이승만 대통령이 물러났습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"건조한 지구 대기의 부피 구성에서 아르곤은 약 1%다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 건조 공기의 부피 구성에서 아르곤은 약 0.93%이며 정수로 반올림하면 1%입니다. NASA Science의 지구 대기 구성 자료를 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"아폴로 11호는 1969년에 인류 최초로 달에 착륙했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 아폴로 11호는 1969년 7월 20일 달에 착륙했고, 닐 암스트롱이 인류 최초로 달 표면을 밟았습니다. NASA의 아폴로 계획 기록을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"바둑판의 줄은 가로와 세로 각각 19줄이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 표준 바둑판은 가로세로 각 19줄이 만나 361개의 교차점을 이룹니다. 한국기원의 바둑 규칙을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"현행 대한민국 헌법은 1987년에 개정되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 현행 헌법은 6월 민주 항쟁의 결과로 1987년 10월 국민투표를 거쳐 확정된 제9차 개정 헌법입니다. 국가법령정보센터의 헌법 연혁을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"체스판의 칸은 모두 64칸이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 체스판은 가로세로 각 8칸씩 모두 64칸으로 이루어져 있습니다. 국제체스연맹(FIDE)의 경기 규칙을 기준으로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"서울 올림픽은 1988년에 개최되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 제24회 하계 올림픽은 1988년 서울에서 열렸습니다. 국제승마연맹(FEI)의 올림픽 대회 기록에서도 대회 명칭과 개최 연도를 확인할 수 있습니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">일반 상식</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.general-knowledge.numeric-recall">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.general-knowledge.numeric-recall">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.general-knowledge.numeric-recall">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.general-knowledge.numeric-recall.swiq" download="seed.ko.general-knowledge.numeric-recall.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.general-knowledge.numeric-recall.json" download="seed.ko.general-knowledge.numeric-recall.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 조선은 1392년에 건국되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 태조 이성계는 1392년 왕위에 올라 새 왕조를 열었습니다. 국사편찬위원회 우리역사넷의 태조 원년 기록을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 훈민정음 해례본은 1446년에 완성되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 세종 28년인 1446년 9월의 실록에는 《훈민정음》이 이루어졌다는 기록이 있습니다. 이 문항은 글자를 해설한 책인 해례본의 완성 연도를 묻습니다. 1443년의 문자 창제와 구분하며, 특정 반포 행사나 배포 날짜를 뜻하지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 임진왜란은 1592년에 시작되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 도요토미 히데요시의 조선 침략으로 임진왜란은 1592년에 시작되어 1598년까지 이어졌습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 3·1 운동은 1919년에 시작되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1919년 3월 1일 독립 선언과 함께 전국적인 비폭력 만세 운동이 시작되었습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 우리나라는 1945년에 광복을 맞았다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1945년 8월 15일 일본의 패망과 함께 우리나라는 일제의 식민 지배에서 벗어나 광복을 맞았습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 대한민국 정부는 1948년에 수립되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1948년 7월 헌법 제정과 정부 조직을 거쳐 8월 15일 대한민국 정부 수립이 선포되었습니다. 국가기록원 정부 수립 기록을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 국제단위계(SI)의 기본단위는 7개다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> SI 기본단위는 초, 미터, 킬로그램, 암페어, 켈빈, 몰, 칸델라의 7개입니다. 국제도량형국(BIPM) SI Brochure 제9판을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 태양계의 행성은 8개다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 국제천문연맹(IAU)의 2006년 행성 정의에 따라 수성부터 해왕성까지 8개가 태양계 행성으로 분류됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> IPv4 주소의 길이는 32비트다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> IPv4는 32비트 주소를 사용합니다. 인터넷 표준 문서 RFC 791의 주소 형식을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> IPv6 주소의 길이는 128비트다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> IPv6는 주소 크기를 IPv4의 32비트에서 128비트로 확장했습니다. 인터넷 표준 문서 RFC 8200을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 건조한 지구 대기의 부피 구성에서 질소는 약 78%다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 건조 공기의 부피 구성에서 질소는 약 78.08%이며 정수로 반올림하면 78%입니다. NASA Science의 지구 대기 구성 자료를 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 건조한 지구 대기의 부피 구성에서 산소는 약 21%다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 건조 공기의 부피 구성에서 산소는 약 20.95%이며 정수로 반올림하면 21%입니다. NASA Science의 지구 대기 구성 자료를 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고려는 918년에 건국되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 왕건은 918년 궁예를 몰아내고 왕위에 올라 국호를 고려로 정했습니다. 국사편찬위원회 우리역사넷의 태조 원년 기록을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 훈민정음은 창제 당시 28자였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 훈민정음은 자음 17자와 모음 11자를 합쳐 모두 28자로 만들어졌습니다. 국립국어원의 훈민정음 해설 자료를 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 지구 표면에서 바다가 차지하는 비율은 약 71%다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 지구 표면의 약 71%는 바다로 덮여 있고 나머지 약 29%가 육지입니다. 미국 해양대기청(NOAA)의 해양 자료를 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 세종대왕은 1418년에 즉위했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 세종은 1418년 태종의 양위를 받아 조선의 제4대 왕으로 즉위했습니다. 국사편찬위원회 우리역사넷의 세종 즉위 기록을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 1바이트는 8비트다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 현대 컴퓨터에서 1바이트는 8비트입니다. NIST의 Byte 용어집과 이진 단위 안내에서도 이 관계를 확인할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 신라는 676년에 삼국 통일을 완성했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 신라는 나당 전쟁에서 당군을 몰아내고 문무왕 때인 676년에 삼국 통일을 완성했습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사람의 전형적인 이배체 체세포 핵에는 염색체가 46개 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 사람의 전형적인 이배체 체세포 핵에는 염색체가 23쌍, 즉 46개 있습니다. 생식세포는 이와 구분하며, 염색체 수 변이가 있는 경우도 있습니다. 미국 국립인간유전체연구소(NHGRI)의 염색체 설명을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 강화도 조약은 1876년에 체결되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 조선은 1876년 일본과 강화도 조약(조일수호조규)을 맺으며 개항했습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 표준 대기압(1기압)에서 순수한 물의 끓는점을 섭씨 정수로 반올림하면 100도다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 표준 대기압에서 순수한 물의 끓는점은 ITS-90 온도 척도로 약 99.974°C이므로 정수로 반올림하면 100°C입니다. 기압이 낮아지면 끓는점도 낮아집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 갑신정변은 1884년에 일어났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 김옥균 등 급진 개화파는 1884년 우정총국 개국 축하연을 계기로 갑신정변을 일으켰으나 3일 만에 실패했습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 태극기의 사방 모서리에 있는 괘는 4개다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 태극기의 네 모서리에는 건·곤·감·리 4개의 괘가 배치되어 하늘·땅·물·불을 상징합니다. 행정안전부의 국기 규정을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 대한제국은 1897년에 선포되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 고종은 1897년 환구단에서 황제 즉위식을 올리고 국호를 대한제국으로 선포했습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성인의 뼈는 약 206개다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 성인의 뼈는 일반적으로 206개로 셉니다. 태어날 때는 뼈가 더 많지만 성장하면서 일부가 붙어 그 수가 줄어듭니다. 표준 해부학 교과서의 기준을 따릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 한일 병합 조약(경술국치)은 1910년에 체결되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1910년 한일 병합 조약으로 대한제국은 국권을 상실했고, 이를 경술국치라고 부릅니다. 국사편찬위원회 우리역사넷을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 올림픽기의 오륜은 5개의 원으로 이루어져 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 올림픽기의 오륜은 서로 얽힌 5개의 원으로, 다섯 대륙의 결속을 상징합니다. 국제올림픽위원회(IOC)의 올림픽 헌장을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 6·25 전쟁은 1950년에 발발했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 6·25 전쟁은 1950년 6월 25일 북한의 남침으로 시작되어 1953년 정전 협정으로 멈췄습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> IFAB 축구 경기 규칙상 한 팀이 동시에 경기하는 선수는 골키퍼를 포함해 최대 11명이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> IFAB 경기 규칙 제3조는 한 팀의 경기 인원을 골키퍼 포함 최대 11명으로 정합니다. 실제로는 11명보다 적은 인원으로 경기할 수도 있으므로, 이 문항은 최대 인원을 묻습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 4·19 혁명은 1960년에 일어났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1960년 3·15 부정선거에 항의하는 시위가 4월 19일 전국으로 확산되어 이승만 대통령이 물러났습니다. 국사편찬위원회 우리역사넷을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 건조한 지구 대기의 부피 구성에서 아르곤은 약 1%다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 건조 공기의 부피 구성에서 아르곤은 약 0.93%이며 정수로 반올림하면 1%입니다. NASA Science의 지구 대기 구성 자료를 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 아폴로 11호는 1969년에 인류 최초로 달에 착륙했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 아폴로 11호는 1969년 7월 20일 달에 착륙했고, 닐 암스트롱이 인류 최초로 달 표면을 밟았습니다. NASA의 아폴로 계획 기록을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 바둑판의 줄은 가로와 세로 각각 19줄이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 표준 바둑판은 가로세로 각 19줄이 만나 361개의 교차점을 이룹니다. 한국기원의 바둑 규칙을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 현행 대한민국 헌법은 1987년에 개정되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 현행 헌법은 6월 민주 항쟁의 결과로 1987년 10월 국민투표를 거쳐 확정된 제9차 개정 헌법입니다. 국가법령정보센터의 헌법 연혁을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 체스판의 칸은 모두 64칸이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 체스판은 가로세로 각 8칸씩 모두 64칸으로 이루어져 있습니다. 국제체스연맹(FIDE)의 경기 규칙을 기준으로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 서울 올림픽은 1988년에 개최되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 제24회 하계 올림픽은 1988년 서울에서 열렸습니다. 국제승마연맹(FEI)의 올림픽 대회 기록에서도 대회 명칭과 개최 연도를 확인할 수 있습니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

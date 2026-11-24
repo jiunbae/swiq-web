@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>한글 맞춤법 퀴즈 | Swiq</title>
-<meta name="description" content="헷갈리는 우리말 바른 표기. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="헷갈리는 우리말 바른 표기. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="한글 맞춤법 퀴즈 | Swiq">
-<meta property="og:description" content="헷갈리는 우리말 바른 표기. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="헷갈리는 우리말 바른 표기. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.language.spelling/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.language.spelling.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="한글 맞춤법 퀴즈 | Swiq">
-<meta name="twitter:description" content="헷갈리는 우리말 바른 표기. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="헷갈리는 우리말 바른 표기. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.language.spelling.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"한글 맞춤법","description":"헷갈리는 우리말 바른 표기. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.language.spelling/","inLanguage":"ko","about":{"@type":"Thing","name":"언어"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"'되어요'의 준말로 '돼요'는 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '돼'는 '되어'의 준말이라 '돼요(=되어요)'는 올바른 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'하지 말라'는 뜻으로 '안 돼'는 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '안 되다'에서 '되어'의 준말인 '돼'를 써서 '안 돼'가 바른 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"맡은 일을 뜻하는 표준어 표기는 '역할'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '역할'이 표준어이고, '역활'은 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"보기 드물고 신기하다는 뜻의 표준어는 '희한하다'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 표준어는 '희한하다'이며, '희안하다'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"그릇을 씻는 일을 뜻하는 표준어 표기는 '설거지'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '설거지'가 표준어이며, '설겆이'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'오랜만에'는 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '오랜만'은 '오래간만'의 준말로 표준어이며, '오랫만에'는 틀린 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"당황스럽다는 뜻으로 '어의없다'가 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '어이없다'입니다. '어의없다'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"시간이 빨리 지남을 뜻할 때 '금새 끝났다'가 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 시간의 뜻으로는 '금세'가 맞습니다. '금세'는 '금시에'의 준말입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"마음이 들뜨는 느낌을 뜻하는 표준어는 '설레임'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '설렘'입니다. '설레임'은 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"어떤 일이 이루어지길 원함을 뜻하는 표준어는 '바램'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 그 뜻의 표준어는 '바람'입니다. '바램'은 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"숨겨진 것이 나타남을 뜻할 때 '들어나다'가 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '드러나다'입니다. '들어나다'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'몇 날'을 뜻하는 표준어 표기는 '몇일'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '며칠'입니다. '몇일'은 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고추장에 볶은 떡 요리를 뜻하는 표준어 표기는 '떡볶이'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '떡볶이'가 표준어이며, '떡볶기'나 '떡뽁이'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소고기를 넣어 얼큰하게 끓인 국을 뜻하는 표준어 표기는 '육계장'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '육개장'입니다. '개장국'에서 온 말이라 '육계장'은 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"음식의 양을 두 배로 담은 것을 뜻하는 표준어 표기는 '곱빼기'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '곱빼기'가 표준어이며, '곱배기'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"잘 때 머리에 받치는 물건을 뜻하는 표준어 표기는 '배게'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '베개'입니다. '베다'에서 온 말로 '배게', '벼개'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'어떻게 해'의 준말로 '어떡해'는 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '어떡해'는 '어떻게 해'가 줄어든 말로 올바른 표기입니다. '어떻해'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"넘어져도 다시 일어서는 장난감을 뜻하는 표준어 표기는 '오뚜기'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '오뚝이'입니다. '오뚝하다'의 어근을 밝혀 '오뚝이'로 적습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'구태여', '억지로'라는 뜻의 표준어 표기는 '굳이'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '굳이'가 표준어입니다. 발음은 [구지]이지만 표기는 '굳이'로 적습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"무를 네모나게 썰어 담근 김치를 뜻하는 표준어 표기는 '깎두기'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '깍두기'입니다. '깎두기'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'별 어려움이 없다'는 뜻의 표준어 표기는 '무난하다'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '무난(無難)하다'가 표준어입니다. '문안하다'는 웃어른께 안부를 여쭙는다는 다른 뜻의 말입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"눈에서 나오는 진득한 분비물을 뜻하는 표준어 표기는 '눈꼽'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '눈곱'입니다. 발음은 [눈꼽]이지만 표기는 '눈곱'으로 적습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"국물을 적게 잡아 끓인 반찬 요리를 뜻하는 표준어 표기는 '찌개'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '찌개'가 표준어이며, '찌게'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"재산이나 가업을 물려주는 일을 뜻하는 표준어 표기는 '되물림'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '대물림'입니다. 대(代)를 이어 물려준다는 뜻으로 '되물림'은 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"손으로 한 줌 움켜쥘 만한 분량을 세는 단위는 '움큼'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '움큼'이 표준어이며, '웅큼'은 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'특별히 마음을 먹고 일부러'라는 뜻의 표준어 표기는 '일부로'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '일부러'입니다. '일부로'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"남을 해치려 하는 짓을 뜻하는 표준어 표기는 '해코지'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '해코지'가 표준어이며, '해꼬지'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"나누지 않은 덩어리 전부를 뜻할 때 '통채로'가 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '통째로'입니다. '그대로'의 뜻을 더하는 접미사는 '-째'로 적습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'시간상으로 썩 긴 동안'을 뜻하는 표준어 표기는 '오랫동안'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '오랫동안'이 표준어이며, '오랜동안'은 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사리 분별을 못 하는 어리석은 사람을 뜻하는 표준어 표기는 '쑥맥'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '숙맥'입니다. 콩과 보리도 구별 못 한다는 '숙맥불변(菽麥不辨)'에서 온 말입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'마지막에 가서는'을 뜻하는 표준어 표기는 '급기야'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '급기야(及其也)'가 표준어이며, '급기아'나 '금기야'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"방의 위쪽 면을 뜻하는 표준어 표기는 '천정'이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '천장(天障)'입니다. '천정'은 '천정부지' 같은 일부 말에만 남아 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"혼인한 두 집안의 부모끼리 서로 부르는 말은 '사돈'이 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '사돈(査頓)'이 표준어이며, '사둔'은 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"기존 글이나 영상을 이리저리 편집해 하나로 만드는 일을 '짜집기'라 적는 것이 표준이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 표준어는 '짜깁기'입니다. 옷감의 구멍을 짜서 깁는다는 뜻에서 온 말입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"돌덩이보다 작은 돌을 뜻하는 표준어 표기는 '돌멩이'이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: '돌멩이'가 표준어이며, '돌맹이'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"글이나 그림을 그대로 옮겨 쓴다는 뜻으로 '배끼다'가 올바른 표기다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바른 표기는 '베끼다'입니다. '배끼다'는 잘못된 표기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'오랜만에'와 '오랫만에' 중 바른 표기는? (1) 오랜동안 (2) 오랫동안에 (3) 오랜만에 (4) 오랫만에","acceptedAnswer":{"@type":"Answer","text":"3. 오랜만에 — 해설: '오랜만에'가 맞습니다. 다만 '오랫동안'은 사이시옷을 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'역할'과 '역활' 중 바른 표기는? (1) 역활 (2) 역환 (3) 역할이 (4) 역할","acceptedAnswer":{"@type":"Answer","text":"4. 역할 — 해설: '역할'이 맞습니다. '역활'은 흔한 오기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'되다'와 '돼다' 중 바른 표기와 그 이유는? (1) '되다'가 기본형이다 (2) '돼다'가 기본형이다 (3) 둘 다 기본형이다 (4) 둘 다 틀린 말이다","acceptedAnswer":{"@type":"Answer","text":"1. '되다'가 기본형이다 — 해설: 기본형은 '되다'이고, '돼'는 '되어'의 준말입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'할 수 있다'의 띄어쓰기로 바른 것은? (1) 할 수있다 (2) 할 수 있다 (3) 할수있다 (4) 할수 있다","acceptedAnswer":{"@type":"Answer","text":"2. 할 수 있다 — 해설: 의존명사 '수'는 앞말과 띄어 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'설레다'와 '설레이다' 중 바른 기본형은? (1) 설레임 (2) 설레히다 (3) 설레다 (4) 설레이다","acceptedAnswer":{"@type":"Answer","text":"3. 설레다 — 해설: 기본형은 '설레다'이며 '설렘'이 바른 명사형입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'구시렁거리다'와 '궁시렁거리다' 중 표준어는? (1) 궁시렁거리다 (2) 구시렁대다가 (3) 궁시렁대다 (4) 구시렁거리다","acceptedAnswer":{"@type":"Answer","text":"4. 구시렁거리다 — 해설: '구시렁거리다'가 표준어입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'며칠'과 '몇일' 중 바른 표기를 쓰세요.","acceptedAnswer":{"@type":"Answer","text":"며칠 — 해설: '몇일'은 어떤 경우에도 바른 표기가 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'안 된다'의 '안'은 무엇의 준말인가요?","acceptedAnswer":{"@type":"Answer","text":"아니 / 아니의 준말 / '아니' — 해설: 부사 '아니'의 준말이라 뒷말과 띄어 씁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'왠지'와 '웬지' 중 바른 표기를 쓰세요.","acceptedAnswer":{"@type":"Answer","text":"왠지 — 해설: '왜인지'의 준말이라 '왠지'가 맞습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'낫다'와 '낳다' 중 병이 회복된다는 뜻은?","acceptedAnswer":{"@type":"Answer","text":"낫다 — 해설: '낳다'는 아이를 낳는다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'금새'와 '금세' 중 '바로'라는 뜻의 바른 표기는?","acceptedAnswer":{"@type":"Answer","text":"금세 — 해설: '금시에'의 준말이라 '금세'가 맞습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'바라다'의 명사형으로 바른 것은? ('바램'과 '바람' 중)","acceptedAnswer":{"@type":"Answer","text":"바람 — 해설: '바램'은 색이 바래는 것을 뜻합니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">언어</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.language.spelling">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.language.spelling">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.language.spelling">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.language.spelling.swiq" download="seed.ko.language.spelling.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.language.spelling.json" download="seed.ko.language.spelling.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;되어요&#x27;의 준말로 &#x27;돼요&#x27;는 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;돼&#x27;는 &#x27;되어&#x27;의 준말이라 &#x27;돼요(=되어요)&#x27;는 올바른 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;하지 말라&#x27;는 뜻으로 &#x27;안 돼&#x27;는 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;안 되다&#x27;에서 &#x27;되어&#x27;의 준말인 &#x27;돼&#x27;를 써서 &#x27;안 돼&#x27;가 바른 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 맡은 일을 뜻하는 표준어 표기는 &#x27;역할&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;역할&#x27;이 표준어이고, &#x27;역활&#x27;은 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 보기 드물고 신기하다는 뜻의 표준어는 &#x27;희한하다&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;희한하다&#x27;이며, &#x27;희안하다&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 그릇을 씻는 일을 뜻하는 표준어 표기는 &#x27;설거지&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;설거지&#x27;가 표준어이며, &#x27;설겆이&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;오랜만에&#x27;는 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;오랜만&#x27;은 &#x27;오래간만&#x27;의 준말로 표준어이며, &#x27;오랫만에&#x27;는 틀린 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 당황스럽다는 뜻으로 &#x27;어의없다&#x27;가 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;어이없다&#x27;입니다. &#x27;어의없다&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 시간이 빨리 지남을 뜻할 때 &#x27;금새 끝났다&#x27;가 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 시간의 뜻으로는 &#x27;금세&#x27;가 맞습니다. &#x27;금세&#x27;는 &#x27;금시에&#x27;의 준말입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 마음이 들뜨는 느낌을 뜻하는 표준어는 &#x27;설레임&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;설렘&#x27;입니다. &#x27;설레임&#x27;은 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 어떤 일이 이루어지길 원함을 뜻하는 표준어는 &#x27;바램&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 그 뜻의 표준어는 &#x27;바람&#x27;입니다. &#x27;바램&#x27;은 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 숨겨진 것이 나타남을 뜻할 때 &#x27;들어나다&#x27;가 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;드러나다&#x27;입니다. &#x27;들어나다&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;몇 날&#x27;을 뜻하는 표준어 표기는 &#x27;몇일&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;며칠&#x27;입니다. &#x27;몇일&#x27;은 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고추장에 볶은 떡 요리를 뜻하는 표준어 표기는 &#x27;떡볶이&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;떡볶이&#x27;가 표준어이며, &#x27;떡볶기&#x27;나 &#x27;떡뽁이&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 소고기를 넣어 얼큰하게 끓인 국을 뜻하는 표준어 표기는 &#x27;육계장&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;육개장&#x27;입니다. &#x27;개장국&#x27;에서 온 말이라 &#x27;육계장&#x27;은 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 음식의 양을 두 배로 담은 것을 뜻하는 표준어 표기는 &#x27;곱빼기&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;곱빼기&#x27;가 표준어이며, &#x27;곱배기&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 잘 때 머리에 받치는 물건을 뜻하는 표준어 표기는 &#x27;배게&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;베개&#x27;입니다. &#x27;베다&#x27;에서 온 말로 &#x27;배게&#x27;, &#x27;벼개&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;어떻게 해&#x27;의 준말로 &#x27;어떡해&#x27;는 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;어떡해&#x27;는 &#x27;어떻게 해&#x27;가 줄어든 말로 올바른 표기입니다. &#x27;어떻해&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 넘어져도 다시 일어서는 장난감을 뜻하는 표준어 표기는 &#x27;오뚜기&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;오뚝이&#x27;입니다. &#x27;오뚝하다&#x27;의 어근을 밝혀 &#x27;오뚝이&#x27;로 적습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;구태여&#x27;, &#x27;억지로&#x27;라는 뜻의 표준어 표기는 &#x27;굳이&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;굳이&#x27;가 표준어입니다. 발음은 [구지]이지만 표기는 &#x27;굳이&#x27;로 적습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 무를 네모나게 썰어 담근 김치를 뜻하는 표준어 표기는 &#x27;깎두기&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;깍두기&#x27;입니다. &#x27;깎두기&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;별 어려움이 없다&#x27;는 뜻의 표준어 표기는 &#x27;무난하다&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;무난(無難)하다&#x27;가 표준어입니다. &#x27;문안하다&#x27;는 웃어른께 안부를 여쭙는다는 다른 뜻의 말입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 눈에서 나오는 진득한 분비물을 뜻하는 표준어 표기는 &#x27;눈꼽&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;눈곱&#x27;입니다. 발음은 [눈꼽]이지만 표기는 &#x27;눈곱&#x27;으로 적습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 국물을 적게 잡아 끓인 반찬 요리를 뜻하는 표준어 표기는 &#x27;찌개&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;찌개&#x27;가 표준어이며, &#x27;찌게&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 재산이나 가업을 물려주는 일을 뜻하는 표준어 표기는 &#x27;되물림&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;대물림&#x27;입니다. 대(代)를 이어 물려준다는 뜻으로 &#x27;되물림&#x27;은 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 손으로 한 줌 움켜쥘 만한 분량을 세는 단위는 &#x27;움큼&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;움큼&#x27;이 표준어이며, &#x27;웅큼&#x27;은 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;특별히 마음을 먹고 일부러&#x27;라는 뜻의 표준어 표기는 &#x27;일부로&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;일부러&#x27;입니다. &#x27;일부로&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 남을 해치려 하는 짓을 뜻하는 표준어 표기는 &#x27;해코지&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;해코지&#x27;가 표준어이며, &#x27;해꼬지&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 나누지 않은 덩어리 전부를 뜻할 때 &#x27;통채로&#x27;가 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;통째로&#x27;입니다. &#x27;그대로&#x27;의 뜻을 더하는 접미사는 &#x27;-째&#x27;로 적습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;시간상으로 썩 긴 동안&#x27;을 뜻하는 표준어 표기는 &#x27;오랫동안&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;오랫동안&#x27;이 표준어이며, &#x27;오랜동안&#x27;은 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사리 분별을 못 하는 어리석은 사람을 뜻하는 표준어 표기는 &#x27;쑥맥&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;숙맥&#x27;입니다. 콩과 보리도 구별 못 한다는 &#x27;숙맥불변(菽麥不辨)&#x27;에서 온 말입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;마지막에 가서는&#x27;을 뜻하는 표준어 표기는 &#x27;급기야&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;급기야(及其也)&#x27;가 표준어이며, &#x27;급기아&#x27;나 &#x27;금기야&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 방의 위쪽 면을 뜻하는 표준어 표기는 &#x27;천정&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;천장(天障)&#x27;입니다. &#x27;천정&#x27;은 &#x27;천정부지&#x27; 같은 일부 말에만 남아 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 혼인한 두 집안의 부모끼리 서로 부르는 말은 &#x27;사돈&#x27;이 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;사돈(査頓)&#x27;이 표준어이며, &#x27;사둔&#x27;은 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 기존 글이나 영상을 이리저리 편집해 하나로 만드는 일을 &#x27;짜집기&#x27;라 적는 것이 표준이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 표준어는 &#x27;짜깁기&#x27;입니다. 옷감의 구멍을 짜서 깁는다는 뜻에서 온 말입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 돌덩이보다 작은 돌을 뜻하는 표준어 표기는 &#x27;돌멩이&#x27;이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> &#x27;돌멩이&#x27;가 표준어이며, &#x27;돌맹이&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 글이나 그림을 그대로 옮겨 쓴다는 뜻으로 &#x27;배끼다&#x27;가 올바른 표기다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바른 표기는 &#x27;베끼다&#x27;입니다. &#x27;배끼다&#x27;는 잘못된 표기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;오랜만에&#x27;와 &#x27;오랫만에&#x27; 중 바른 표기는?</p><ol class="clist-choices"><li>오랜동안</li><li>오랫동안에</li><li>오랜만에</li><li>오랫만에</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 오랜만에</p><p class="clist-expl"><b>해설</b> &#x27;오랜만에&#x27;가 맞습니다. 다만 &#x27;오랫동안&#x27;은 사이시옷을 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;역할&#x27;과 &#x27;역활&#x27; 중 바른 표기는?</p><ol class="clist-choices"><li>역활</li><li>역환</li><li>역할이</li><li>역할</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 역할</p><p class="clist-expl"><b>해설</b> &#x27;역할&#x27;이 맞습니다. &#x27;역활&#x27;은 흔한 오기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;되다&#x27;와 &#x27;돼다&#x27; 중 바른 표기와 그 이유는?</p><ol class="clist-choices"><li>&#x27;되다&#x27;가 기본형이다</li><li>&#x27;돼다&#x27;가 기본형이다</li><li>둘 다 기본형이다</li><li>둘 다 틀린 말이다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. &#x27;되다&#x27;가 기본형이다</p><p class="clist-expl"><b>해설</b> 기본형은 &#x27;되다&#x27;이고, &#x27;돼&#x27;는 &#x27;되어&#x27;의 준말입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;할 수 있다&#x27;의 띄어쓰기로 바른 것은?</p><ol class="clist-choices"><li>할 수있다</li><li>할 수 있다</li><li>할수있다</li><li>할수 있다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 할 수 있다</p><p class="clist-expl"><b>해설</b> 의존명사 &#x27;수&#x27;는 앞말과 띄어 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;설레다&#x27;와 &#x27;설레이다&#x27; 중 바른 기본형은?</p><ol class="clist-choices"><li>설레임</li><li>설레히다</li><li>설레다</li><li>설레이다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 설레다</p><p class="clist-expl"><b>해설</b> 기본형은 &#x27;설레다&#x27;이며 &#x27;설렘&#x27;이 바른 명사형입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;구시렁거리다&#x27;와 &#x27;궁시렁거리다&#x27; 중 표준어는?</p><ol class="clist-choices"><li>궁시렁거리다</li><li>구시렁대다가</li><li>궁시렁대다</li><li>구시렁거리다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 구시렁거리다</p><p class="clist-expl"><b>해설</b> &#x27;구시렁거리다&#x27;가 표준어입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;며칠&#x27;과 &#x27;몇일&#x27; 중 바른 표기를 쓰세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 며칠</p><p class="clist-expl"><b>해설</b> &#x27;몇일&#x27;은 어떤 경우에도 바른 표기가 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;안 된다&#x27;의 &#x27;안&#x27;은 무엇의 준말인가요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 아니 <span class="also">(함께 인정: 아니의 준말, &#x27;아니&#x27;)</span></p><p class="clist-expl"><b>해설</b> 부사 &#x27;아니&#x27;의 준말이라 뒷말과 띄어 씁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;왠지&#x27;와 &#x27;웬지&#x27; 중 바른 표기를 쓰세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 왠지</p><p class="clist-expl"><b>해설</b> &#x27;왜인지&#x27;의 준말이라 &#x27;왠지&#x27;가 맞습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;낫다&#x27;와 &#x27;낳다&#x27; 중 병이 회복된다는 뜻은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 낫다</p><p class="clist-expl"><b>해설</b> &#x27;낳다&#x27;는 아이를 낳는다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;금새&#x27;와 &#x27;금세&#x27; 중 &#x27;바로&#x27;라는 뜻의 바른 표기는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 금세</p><p class="clist-expl"><b>해설</b> &#x27;금시에&#x27;의 준말이라 &#x27;금세&#x27;가 맞습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;바라다&#x27;의 명사형으로 바른 것은? (&#x27;바램&#x27;과 &#x27;바람&#x27; 중)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 바람</p><p class="clist-expl"><b>해설</b> &#x27;바램&#x27;은 색이 바래는 것을 뜻합니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

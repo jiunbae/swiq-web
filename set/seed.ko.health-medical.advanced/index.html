@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>인체·의학 심화 퀴즈 | Swiq</title>
-<meta name="description" content="장기와 생리 작용에 관한 심화 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="장기와 생리 작용에 관한 심화 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="인체·의학 심화 퀴즈 | Swiq">
-<meta property="og:description" content="장기와 생리 작용에 관한 심화 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="장기와 생리 작용에 관한 심화 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.health-medical.advanced/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.health-medical.advanced.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="인체·의학 심화 퀴즈 | Swiq">
-<meta name="twitter:description" content="장기와 생리 작용에 관한 심화 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="장기와 생리 작용에 관한 심화 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.health-medical.advanced.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"인체·의학 심화","description":"장기와 생리 작용에 관한 심화 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.health-medical.advanced/","inLanguage":"ko","about":{"@type":"Thing","name":"건강·의학"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"인슐린은 혈당을 낮추는 호르몬이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 인슐린은 이자에서 분비되어 혈당을 낮춥니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"적혈구는 산소가 아니라 이산화탄소만 운반한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 적혈구는 주로 산소를 온몸으로 운반합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"백혈구는 우리 몸의 면역과 방어를 담당한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 백혈구는 세균·바이러스와 싸우는 면역 세포입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"혈액을 걸러 소변을 만드는 기관은 심장이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 소변은 신장(콩팥)에서 혈액을 걸러 만들어집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"간은 해독 작용과 영양소 대사를 담당하는 기관이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 간은 독성 물질을 처리하고 영양소를 저장·대사합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"뇌는 산소 없이도 오랜 시간 정상 기능을 유지할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 뇌는 지속적인 산소 공급이 필요합니다. 공급이 끊기면 몇 분 안에도 뇌세포 손상이 시작될 수 있어 오래 정상 기능을 유지할 수 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"뼈는 혈액을 만드는 골수를 품고 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 뼈 속 골수에서 적혈구·백혈구 등이 만들어집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"혈압에서 수축기 혈압은 심장이 이완할 때의 압력을 뜻한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 수축기 혈압은 심장이 수축해 피를 내보낼 때의 압력입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"DNA는 유전 정보를 담고 있는 물질이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: DNA에는 생명의 설계도인 유전 정보가 담겨 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소화는 위에서만 이루어지고 소장에서는 일어나지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 소장에서도 많은 영양소가 소화·흡수됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"항체는 특정 항원에 대응하여 만들어지는 단백질이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 항체는 특정 항원을 인식하고 결합하는 면역 단백질입니다. 감염 방어에 관여하지만 자기 조직을 표적으로 하는 항체도 생길 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성인의 안정 시 정상 심박수는 보통 분당 약 200회다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 대부분 성인의 안정 시 심박수는 분당 60~100회입니다. 운동선수 등은 이보다 낮을 수 있고 약물·활동 상태 등의 영향도 받습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"신경계는 크게 중추신경계와 말초신경계로 나뉜다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 뇌와 척수는 중추신경계, 그 밖으로 뻗은 신경은 말초신경계에 속합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"일반적인 출생 후 혈액 순환에서 모든 정맥에는 산소가 풍부한 혈액이 흐른다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 체순환의 정맥은 산소가 적은 혈액을 심장으로 되돌립니다. 폐정맥은 폐에서 산소를 공급받은 혈액을 심장으로 운반합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"이자(췌장)는 소화 효소와 호르몬을 모두 분비하는 기관이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 췌장은 소화 효소를 분비하는 외분비와 인슐린 등 호르몬을 분비하는 내분비 기능을 함께 가집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사람의 위액은 강한 염기성(알칼리성)이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 위액은 염산이 들어 있어 강한 산성이며, 이는 소화와 살균에 도움을 줍니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"갑상샘 호르몬은 몸의 대사율을 조절하는 역할을 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 갑상샘 호르몬은 에너지 대사 속도를 조절하며, 부족하거나 넘치면 대사 이상이 나타납니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"대뇌의 좌반구는 주로 몸의 왼쪽을 통제한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 대뇌는 교차 지배를 하여 좌반구가 주로 몸의 오른쪽을, 우반구가 왼쪽을 통제합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"혈소판은 혈액 응고(지혈)에 관여한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 혈소판은 상처 부위에 모여 혈액을 굳혀 출혈을 멈추게 하는 데 관여합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성인의 골격은 뼈가 약 30개로 이루어져 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 성인의 뼈는 약 206개로 이루어져 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"폐포는 산소와 이산화탄소가 교환되는 장소다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 폐포의 얇은 벽을 통해 혈액과 공기 사이에서 산소와 이산화탄소가 교환됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"침(타액)에는 소화 효소가 전혀 들어 있지 않다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 침에는 아밀레이스라는 소화 효소가 들어 있어 녹말 분해를 돕습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"부신은 아드레날린 같은 호르몬을 분비하는 기관이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 콩팥 위에 있는 부신은 아드레날린 등 스트레스 대응 호르몬을 분비합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"대장의 주요 기능은 영양소 대부분을 소화·흡수하는 것이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 영양소 대부분은 소장에서 흡수되고, 대장은 주로 물과 전해질을 흡수합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"혈액에서 세포를 제외한 액체 성분을 혈장이라 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 혈장은 혈액의 액체 성분으로 영양소·노폐물·호르몬 등을 운반합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사람의 세포는 모두 핵을 두 개씩 가지고 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 세포 종류에 따라 핵의 수가 다릅니다. 성숙한 적혈구에는 핵이 없고, 간세포처럼 핵이 두 개인 경우도 있습니다. 모든 사람 세포가 핵을 두 개씩 갖는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"심장의 판막은 혈액이 거꾸로 흐르지 않게 하는 역할을 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 판막은 혈액이 한 방향으로만 흐르도록 하여 역류를 막습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"근육은 오직 뼈에만 붙어 있고 내장 기관에는 근육이 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 위·장·혈관 벽 등에는 민무늬근(평활근)이 있어 내장 운동을 담당합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"콜라겐은 피부·힘줄 등 결합조직을 이루는 단백질이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 콜라겐은 몸에서 가장 많은 단백질로, 피부와 결합조직의 구조를 지탱합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사람의 정상 혈액은 강한 산성으로 pH가 약 2 정도다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 사람의 혈액은 약 pH 7.4로 약알칼리성이며, 좁은 범위로 조절됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"뇌척수액은 뇌와 척수를 감싸 완충하고 보호하는 역할을 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 뇌척수액은 충격을 흡수하고 노폐물을 운반하며 뇌와 척수를 보호합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성숙한 적혈구는 핵이 있어 스스로 분열하며 증식한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 성숙한 적혈구는 핵이 없어 스스로 분열하지 못하며, 골수에서 새로 만들어집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소화된 영양소 대부분은 소장 안쪽의 융털에서 흡수된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 소장의 융털은 표면적을 넓혀 영양소 흡수를 효율적으로 만듭니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"몸의 체온 조절 중추는 심장에 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 체온 조절 중추는 뇌의 시상하부에 있으며 체온을 일정하게 유지합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"림프계는 면역과 체액 균형 유지에 관여한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 림프계는 림프액과 림프절을 통해 면역 반응과 조직 체액 조절에 관여합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"대동맥은 심장에서 온몸으로 혈액을 내보내는 가장 큰 동맥이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 대동맥은 좌심실에서 나와 온몸으로 산소가 풍부한 혈액을 보내는 가장 큰 동맥입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"손상된 혈관 부위에 모여 혈액 응고의 발판을 만드는 작은 세포 조각은? (1) 백혈구 (2) 혈장 (3) 혈소판 (4) 적혈구","acceptedAnswer":{"@type":"Answer","text":"3. 혈소판 — 해설: 혈소판은 손상 부위에 달라붙고 모여 응고가 일어날 발판을 만듭니다. 혈장에 있는 응고 단백질도 지혈에 함께 관여합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"체온 조절과 호르몬 조절의 중추가 있는 뇌 부위는? (1) 소뇌 (2) 연수 (3) 해마 (4) 시상하부","acceptedAnswer":{"@type":"Answer","text":"4. 시상하부 — 해설: 시상하부는 항상성 유지의 중추입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"갑상샘 호르몬이 주로 조절하는 것은? (1) 대사율 (2) 혈당만 (3) 시력 (4) 청력","acceptedAnswer":{"@type":"Answer","text":"1. 대사율 — 해설: 갑상샘 호르몬은 전신의 대사 속도를 조절합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"위의 산성 환경에서 단백질 소화에 작용하는 효소는? (1) 말테이스 (2) 펩신 (3) 아밀레이스 (4) 라이페이스","acceptedAnswer":{"@type":"Answer","text":"2. 펩신 — 해설: 위에서 분비된 펩시노겐은 산성 환경에서 펩신으로 활성화됩니다. 펩신은 단백질을 더 작은 펩타이드로 분해합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"ABO·RhD 혈액형 기준에서 적혈구의 만능 공혈자로 알려진 혈액형은? (1) B형 (2) AB형 (3) O형(Rh-) (4) A형","acceptedAnswer":{"@type":"Answer","text":"3. O형(Rh-) — 해설: O형 RhD 음성 적혈구는 A·B·RhD 항원이 없어 만능 공혈자로 알려져 있습니다. 실제 수혈에서는 다른 항원과 항체도 고려해 의료진이 적합성을 판단합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"폐에서 산소와 이산화탄소가 교환되는 부위는? (1) 기관지 (2) 후두 (3) 횡격막 (4) 폐포","acceptedAnswer":{"@type":"Answer","text":"4. 폐포 — 해설: 폐포의 얇은 벽에서 기체 교환이 일어납니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"면역에서 항원에 결합해 제거를 돕는 단백질의 이름은?","acceptedAnswer":{"@type":"Answer","text":"항체 / 면역글로불린 — 해설: 항체는 B세포가 만드는 면역글로불린입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"간에서 만들어져 지방 소화를 돕는 액체의 이름은?","acceptedAnswer":{"@type":"Answer","text":"쓸개즙 / 담즙 — 해설: 간에서 만들어 쓸개에 저장했다가 분비합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"신경세포를 부르는 다른 이름을 쓰세요.","acceptedAnswer":{"@type":"Answer","text":"뉴런 / neuron — 해설: 뉴런은 신경계의 기본 단위입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"혈당을 낮추는 호르몬의 이름은?","acceptedAnswer":{"@type":"Answer","text":"인슐린 — 해설: 인슐린은 혈당을 낮추는 호르몬입니다. 반대로 글루카곤은 혈당을 높이는 역할을 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"적혈구가 주로 만들어지는 곳은?","acceptedAnswer":{"@type":"Answer","text":"골수 / 뼈속질 / 적색골수 — 해설: 골수에서 조혈이 일어납니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"심전도를 나타내는 약자를 쓰세요.","acceptedAnswer":{"@type":"Answer","text":"ECG / EKG — 해설: 심전도(electrocardiogram)는 ECG 또는 EKG로 표기합니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">건강·의학</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.health-medical.advanced">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.health-medical.advanced">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.health-medical.advanced">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.health-medical.advanced.swiq" download="seed.ko.health-medical.advanced.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.health-medical.advanced.json" download="seed.ko.health-medical.advanced.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 인슐린은 혈당을 낮추는 호르몬이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 인슐린은 이자에서 분비되어 혈당을 낮춥니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 적혈구는 산소가 아니라 이산화탄소만 운반한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 적혈구는 주로 산소를 온몸으로 운반합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 백혈구는 우리 몸의 면역과 방어를 담당한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 백혈구는 세균·바이러스와 싸우는 면역 세포입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 혈액을 걸러 소변을 만드는 기관은 심장이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 소변은 신장(콩팥)에서 혈액을 걸러 만들어집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 간은 해독 작용과 영양소 대사를 담당하는 기관이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 간은 독성 물질을 처리하고 영양소를 저장·대사합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 뇌는 산소 없이도 오랜 시간 정상 기능을 유지할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 뇌는 지속적인 산소 공급이 필요합니다. 공급이 끊기면 몇 분 안에도 뇌세포 손상이 시작될 수 있어 오래 정상 기능을 유지할 수 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 뼈는 혈액을 만드는 골수를 품고 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 뼈 속 골수에서 적혈구·백혈구 등이 만들어집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 혈압에서 수축기 혈압은 심장이 이완할 때의 압력을 뜻한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 수축기 혈압은 심장이 수축해 피를 내보낼 때의 압력입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> DNA는 유전 정보를 담고 있는 물질이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> DNA에는 생명의 설계도인 유전 정보가 담겨 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 소화는 위에서만 이루어지고 소장에서는 일어나지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 소장에서도 많은 영양소가 소화·흡수됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 항체는 특정 항원에 대응하여 만들어지는 단백질이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 항체는 특정 항원을 인식하고 결합하는 면역 단백질입니다. 감염 방어에 관여하지만 자기 조직을 표적으로 하는 항체도 생길 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성인의 안정 시 정상 심박수는 보통 분당 약 200회다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 대부분 성인의 안정 시 심박수는 분당 60~100회입니다. 운동선수 등은 이보다 낮을 수 있고 약물·활동 상태 등의 영향도 받습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 신경계는 크게 중추신경계와 말초신경계로 나뉜다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 뇌와 척수는 중추신경계, 그 밖으로 뻗은 신경은 말초신경계에 속합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 일반적인 출생 후 혈액 순환에서 모든 정맥에는 산소가 풍부한 혈액이 흐른다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 체순환의 정맥은 산소가 적은 혈액을 심장으로 되돌립니다. 폐정맥은 폐에서 산소를 공급받은 혈액을 심장으로 운반합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 이자(췌장)는 소화 효소와 호르몬을 모두 분비하는 기관이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 췌장은 소화 효소를 분비하는 외분비와 인슐린 등 호르몬을 분비하는 내분비 기능을 함께 가집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사람의 위액은 강한 염기성(알칼리성)이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 위액은 염산이 들어 있어 강한 산성이며, 이는 소화와 살균에 도움을 줍니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 갑상샘 호르몬은 몸의 대사율을 조절하는 역할을 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 갑상샘 호르몬은 에너지 대사 속도를 조절하며, 부족하거나 넘치면 대사 이상이 나타납니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 대뇌의 좌반구는 주로 몸의 왼쪽을 통제한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 대뇌는 교차 지배를 하여 좌반구가 주로 몸의 오른쪽을, 우반구가 왼쪽을 통제합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 혈소판은 혈액 응고(지혈)에 관여한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 혈소판은 상처 부위에 모여 혈액을 굳혀 출혈을 멈추게 하는 데 관여합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성인의 골격은 뼈가 약 30개로 이루어져 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 성인의 뼈는 약 206개로 이루어져 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 폐포는 산소와 이산화탄소가 교환되는 장소다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 폐포의 얇은 벽을 통해 혈액과 공기 사이에서 산소와 이산화탄소가 교환됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 침(타액)에는 소화 효소가 전혀 들어 있지 않다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 침에는 아밀레이스라는 소화 효소가 들어 있어 녹말 분해를 돕습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 부신은 아드레날린 같은 호르몬을 분비하는 기관이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 콩팥 위에 있는 부신은 아드레날린 등 스트레스 대응 호르몬을 분비합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 대장의 주요 기능은 영양소 대부분을 소화·흡수하는 것이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 영양소 대부분은 소장에서 흡수되고, 대장은 주로 물과 전해질을 흡수합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 혈액에서 세포를 제외한 액체 성분을 혈장이라 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 혈장은 혈액의 액체 성분으로 영양소·노폐물·호르몬 등을 운반합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사람의 세포는 모두 핵을 두 개씩 가지고 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 세포 종류에 따라 핵의 수가 다릅니다. 성숙한 적혈구에는 핵이 없고, 간세포처럼 핵이 두 개인 경우도 있습니다. 모든 사람 세포가 핵을 두 개씩 갖는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 심장의 판막은 혈액이 거꾸로 흐르지 않게 하는 역할을 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 판막은 혈액이 한 방향으로만 흐르도록 하여 역류를 막습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 근육은 오직 뼈에만 붙어 있고 내장 기관에는 근육이 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 위·장·혈관 벽 등에는 민무늬근(평활근)이 있어 내장 운동을 담당합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 콜라겐은 피부·힘줄 등 결합조직을 이루는 단백질이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 콜라겐은 몸에서 가장 많은 단백질로, 피부와 결합조직의 구조를 지탱합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사람의 정상 혈액은 강한 산성으로 pH가 약 2 정도다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 사람의 혈액은 약 pH 7.4로 약알칼리성이며, 좁은 범위로 조절됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 뇌척수액은 뇌와 척수를 감싸 완충하고 보호하는 역할을 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 뇌척수액은 충격을 흡수하고 노폐물을 운반하며 뇌와 척수를 보호합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성숙한 적혈구는 핵이 있어 스스로 분열하며 증식한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 성숙한 적혈구는 핵이 없어 스스로 분열하지 못하며, 골수에서 새로 만들어집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 소화된 영양소 대부분은 소장 안쪽의 융털에서 흡수된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 소장의 융털은 표면적을 넓혀 영양소 흡수를 효율적으로 만듭니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 몸의 체온 조절 중추는 심장에 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 체온 조절 중추는 뇌의 시상하부에 있으며 체온을 일정하게 유지합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 림프계는 면역과 체액 균형 유지에 관여한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 림프계는 림프액과 림프절을 통해 면역 반응과 조직 체액 조절에 관여합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 대동맥은 심장에서 온몸으로 혈액을 내보내는 가장 큰 동맥이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 대동맥은 좌심실에서 나와 온몸으로 산소가 풍부한 혈액을 보내는 가장 큰 동맥입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 손상된 혈관 부위에 모여 혈액 응고의 발판을 만드는 작은 세포 조각은?</p><ol class="clist-choices"><li>백혈구</li><li>혈장</li><li>혈소판</li><li>적혈구</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 혈소판</p><p class="clist-expl"><b>해설</b> 혈소판은 손상 부위에 달라붙고 모여 응고가 일어날 발판을 만듭니다. 혈장에 있는 응고 단백질도 지혈에 함께 관여합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 체온 조절과 호르몬 조절의 중추가 있는 뇌 부위는?</p><ol class="clist-choices"><li>소뇌</li><li>연수</li><li>해마</li><li>시상하부</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 시상하부</p><p class="clist-expl"><b>해설</b> 시상하부는 항상성 유지의 중추입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 갑상샘 호르몬이 주로 조절하는 것은?</p><ol class="clist-choices"><li>대사율</li><li>혈당만</li><li>시력</li><li>청력</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 대사율</p><p class="clist-expl"><b>해설</b> 갑상샘 호르몬은 전신의 대사 속도를 조절합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 위의 산성 환경에서 단백질 소화에 작용하는 효소는?</p><ol class="clist-choices"><li>말테이스</li><li>펩신</li><li>아밀레이스</li><li>라이페이스</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 펩신</p><p class="clist-expl"><b>해설</b> 위에서 분비된 펩시노겐은 산성 환경에서 펩신으로 활성화됩니다. 펩신은 단백질을 더 작은 펩타이드로 분해합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> ABO·RhD 혈액형 기준에서 적혈구의 만능 공혈자로 알려진 혈액형은?</p><ol class="clist-choices"><li>B형</li><li>AB형</li><li>O형(Rh-)</li><li>A형</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. O형(Rh-)</p><p class="clist-expl"><b>해설</b> O형 RhD 음성 적혈구는 A·B·RhD 항원이 없어 만능 공혈자로 알려져 있습니다. 실제 수혈에서는 다른 항원과 항체도 고려해 의료진이 적합성을 판단합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 폐에서 산소와 이산화탄소가 교환되는 부위는?</p><ol class="clist-choices"><li>기관지</li><li>후두</li><li>횡격막</li><li>폐포</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 폐포</p><p class="clist-expl"><b>해설</b> 폐포의 얇은 벽에서 기체 교환이 일어납니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> 면역에서 항원에 결합해 제거를 돕는 단백질의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 항체 <span class="also">(함께 인정: 면역글로불린)</span></p><p class="clist-expl"><b>해설</b> 항체는 B세포가 만드는 면역글로불린입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> 간에서 만들어져 지방 소화를 돕는 액체의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 쓸개즙 <span class="also">(함께 인정: 담즙)</span></p><p class="clist-expl"><b>해설</b> 간에서 만들어 쓸개에 저장했다가 분비합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> 신경세포를 부르는 다른 이름을 쓰세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 뉴런 <span class="also">(함께 인정: neuron)</span></p><p class="clist-expl"><b>해설</b> 뉴런은 신경계의 기본 단위입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> 혈당을 낮추는 호르몬의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 인슐린</p><p class="clist-expl"><b>해설</b> 인슐린은 혈당을 낮추는 호르몬입니다. 반대로 글루카곤은 혈당을 높이는 역할을 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> 적혈구가 주로 만들어지는 곳은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 골수 <span class="also">(함께 인정: 뼈속질, 적색골수)</span></p><p class="clist-expl"><b>해설</b> 골수에서 조혈이 일어납니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> 심전도를 나타내는 약자를 쓰세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> ECG <span class="also">(함께 인정: EKG)</span></p><p class="clist-expl"><b>해설</b> 심전도(electrocardiogram)는 ECG 또는 EKG로 표기합니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

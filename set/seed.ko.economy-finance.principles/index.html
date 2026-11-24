@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>경제 원리 심화 퀴즈 | Swiq</title>
-<meta name="description" content="수요·공급부터 거시경제까지. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="수요·공급부터 거시경제까지. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="경제 원리 심화 퀴즈 | Swiq">
-<meta property="og:description" content="수요·공급부터 거시경제까지. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="수요·공급부터 거시경제까지. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.economy-finance.principles/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.economy-finance.principles.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="경제 원리 심화 퀴즈 | Swiq">
-<meta name="twitter:description" content="수요·공급부터 거시경제까지. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="수요·공급부터 거시경제까지. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.economy-finance.principles.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"경제 원리 심화","description":"수요·공급부터 거시경제까지. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.economy-finance.principles/","inLanguage":"ko","about":{"@type":"Thing","name":"경제·금융"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"일반적으로 어떤 재화의 가격이 오르면 수요량은 줄어드는 경향이 있다(수요의 법칙).","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 다른 조건이 같을 때 가격 상승은 수요량 감소로 이어지는 것이 수요의 법칙입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인플레이션은 물가가 지속적으로 상승하여 화폐의 구매력이 떨어지는 현상이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 인플레이션은 전반적 물가 상승으로 같은 돈으로 살 수 있는 양이 줄어드는 현상입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"기회비용은 어떤 선택을 함으로써 포기하게 되는 다른 대안의 가치를 뜻한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 기회비용은 선택으로 포기한 최선의 대안이 주었을 가치를 말합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"중앙은행이 기준금리를 인상하면 일반적으로 시중의 대출과 소비·투자가 위축되는 효과가 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 금리 인상은 차입 비용을 높여 소비와 투자를 줄이고 물가 상승 압력을 낮추는 경향이 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"GDP(국내총생산)는 한 나라 안에서 일정 기간 생산된 최종 재화와 서비스의 시장가치 합계다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: GDP는 한 나라 국경 안에서 일정 기간 새로 생산된 최종 생산물의 시장가치를 합한 지표입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"공급의 법칙에 따르면 다른 조건이 같을 때 가격이 오르면 공급량이 줄어든다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 공급의 법칙은 반대입니다. 다른 조건이 같을 때 가격이 오르면 공급량은 늘어납니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"독점 시장은 다수의 기업이 동질적 상품을 공급해 가격을 자유롭게 정할 수 없는 시장이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 독점은 한 공급자가 시장을 지배하는 형태로, 다수 기업이 경쟁하는 완전경쟁과 반대입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"디플레이션은 물가가 지속적으로 하락하는 현상으로, 심하면 소비 위축과 경기 침체로 이어질 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 디플레이션은 지속적 물가 하락이며, 소비를 미루게 해 경기 침체를 악화시킬 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"중앙은행이 물가 안정을 위해 시중 통화량과 금리를 조절하는 정책을 무엇이라 하나요? (1) 무역정책 (2) 산업정책 (3) 통화정책 (4) 재정정책","acceptedAnswer":{"@type":"Answer","text":"3. 통화정책 — 해설: 통화정책은 중앙은행이 금리·통화량을 조절해 물가와 경기를 관리하는 정책입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"수요와 공급이 일치하여 가격과 거래량이 결정되는 지점을 무엇이라 하나요? (1) 손익분기점 (2) 한계점 (3) 임계점 (4) 균형점","acceptedAnswer":{"@type":"Answer","text":"4. 균형점 — 해설: 시장 균형점에서 수요량과 공급량이 같아져 균형 가격과 거래량이 정해집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"국가가 세금을 걷고 지출을 조절하여 경기를 조정하는 정책을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"재정정책 / 재정 정책 / fiscal policy — 해설: 재정정책은 정부가 조세와 재정지출을 통해 총수요와 경기를 조절하는 정책입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"물가 상승률과 실업률이 일반적으로 반대로 움직이는 관계를 보여주는 곡선의 이름은?","acceptedAnswer":{"@type":"Answer","text":"필립스 곡선 / 필립스곡선 / phillips curve / 필립스 커브 — 해설: 필립스 곡선은 단기적으로 실업률과 물가 상승률 사이의 상충 관계를 나타냅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"매몰비용은 이미 지출되어 회수할 수 없는 비용으로, 합리적인 선택에서는 고려하지 않는 것이 바람직하다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 매몰비용은 어떤 선택을 하든 돌아오지 않으므로, 앞으로의 편익과 비용만 비교하는 것이 합리적입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"보완재의 가격이 오르면 함께 쓰는 재화의 수요도 늘어나는 경향이 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 프린터와 잉크처럼 함께 쓰는 보완재는 한쪽의 가격이 오르면 다른 쪽의 수요가 줄어드는 경향이 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"규모의 경제는 생산량이 늘어날수록 제품 한 단위당 평균 비용이 낮아지는 현상이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 생산 규모가 커지면 고정비가 분산되어 단위당 비용이 낮아지는데, 이를 규모의 경제라고 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"생산량을 한 단위 더 늘릴 때 추가로 드는 비용을 무엇이라 하나요? (1) 한계비용 (2) 고정비용 (3) 매몰비용 (4) 평균비용","acceptedAnswer":{"@type":"Answer","text":"1. 한계비용 — 해설: 한계비용은 생산을 한 단위 늘릴 때 추가로 발생하는 비용으로, 기업의 생산 결정에 중요한 기준입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"열등재는 소득이 늘어날수록 수요가 증가하는 재화다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 열등재는 소득이 늘면 오히려 수요가 줄어드는 재화입니다. 소득 증가에 따라 수요가 늘어나는 것은 정상재입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정부가 시장 균형가격보다 낮은 수준으로 가격 상한을 정하면 초과수요(공급 부족)가 나타날 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 균형가격보다 낮은 가격상한제에서는 사려는 양이 팔려는 양보다 많아져 물량 부족이 생길 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"시장 거래가 거래 당사자가 아닌 제3자에게 의도치 않은 이익이나 피해를 주는 현상을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"외부효과 / 외부 효과 / 외부성 / externality — 해설: 외부효과는 공해(부정적)나 예방접종(긍정적)처럼 시장 거래가 제3자에게 영향을 주는 현상입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"수요의 가격탄력성이 큰 재화는 가격이 올라도 수요량이 거의 줄지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 탄력성이 크다는 것은 가격 변화에 수요량이 민감하게 반응한다는 뜻이므로, 가격이 오르면 수요량이 크게 줄어듭니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"어떤 재화를 대신해 쓸 수 있는 대체재의 가격이 오르면 그 재화의 수요는 늘어나는 경향이 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 콜라 값이 오르면 사이다를 더 찾듯, 대체재의 가격 상승은 해당 재화의 수요 증가로 이어지는 경향이 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"대표적인 상품과 서비스의 가격을 종합하여 소비자가 체감하는 물가 수준을 보여 주는 지표는 무엇인가요? (1) 실업률 (2) 소비자물가지수 (3) 경제성장률 (4) 국내총생산","acceptedAnswer":{"@type":"Answer","text":"2. 소비자물가지수 — 해설: 소비자물가지수(CPI)는 가계가 주로 구입하는 품목의 가격 변화를 지수로 만든 대표적인 물가 지표입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"완전고용 상태에서는 실업률이 0%가 된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 완전고용 상태에서도 이직 과정에서 생기는 마찰적 실업 등은 남아 있어 실업률이 0%가 되지는 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"비교우위론에 따르면 각 나라가 기회비용이 상대적으로 낮은 재화에 특화하여 교역하면 서로 이득을 볼 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 비교우위론은 모든 재화에서 열세인 나라도 상대적으로 잘하는 분야에 특화하면 무역의 이득을 얻을 수 있음을 보여 줍니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"물가는 계속 오르는데 경기는 침체되는 현상이 동시에 나타나는 것을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"스태그플레이션 / 스테그플레이션 / stagflation — 해설: 스태그플레이션은 경기 침체(stagnation)와 인플레이션(inflation)이 겹친 현상으로, 정책 대응이 특히 어렵습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"예상보다 높은 인플레이션이 발생하면 고정된 금액을 돌려받는 채권자(돈을 빌려준 사람)에게 유리하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 예상 밖의 인플레이션은 갚을 돈의 실질 가치를 떨어뜨려 채무자에게 유리하고 채권자에게 불리합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"공공재는 여러 사람이 동시에 소비할 수 있고, 대가를 내지 않은 사람의 소비를 막기 어렵다는 특징이 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 국방이나 가로등 같은 공공재는 비경합성과 비배제성을 지녀 시장에만 맡기면 충분히 공급되기 어렵습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"개인들이 각자 자신의 이익을 좇아 행동해도 시장에서 자원이 효율적으로 배분된다는 애덤 스미스의 표현은 무엇인가요? (1) 시장의 함정 (2) 철의 법칙 (3) 보이지 않는 손 (4) 보이는 손","acceptedAnswer":{"@type":"Answer","text":"3. 보이지 않는 손 — 해설: 애덤 스미스는 가격이 자원을 효율적으로 배분하는 시장의 기능을 '보이지 않는 손'에 비유했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"누진세는 소득이 높아질수록 더 낮은 세율을 적용하는 제도다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 누진세는 소득이 높을수록 더 높은 세율을 적용하여 소득 재분배 효과를 내는 제도입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"명목 GDP는 물가 변동이 반영되므로, 실질 생산이 늘지 않아도 물가가 오르면 커질 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 명목 GDP는 그해의 가격으로 계산하므로 물가 상승만으로도 커질 수 있어, 실제 성장은 실질 GDP로 판단합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소수의 몇몇 기업이 시장 대부분을 차지하고 있는 시장 형태를 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"과점 / 과점시장 / 과점 시장 / oligopoly — 해설: 과점은 소수의 기업이 지배하는 시장으로, 이동통신 시장처럼 기업 간 상호 의존이 큰 것이 특징입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"최저임금을 시장 균형임금보다 높게 설정하면 노동에 대한 초과수요가 발생한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 균형임금보다 높은 최저임금은 일하려는 사람(공급)을 늘리고 고용(수요)을 줄여 노동의 초과공급으로 이어질 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"은행이 예금 중 일부만 남기고 대출하는 과정이 반복되면 시중 통화량이 늘어나는데, 이를 신용창조라 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 은행이 지급준비금을 뺀 돈을 대출하고 그 돈이 다시 예금되는 과정이 반복되며 통화량이 불어나는 것이 신용창조입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"일할 의사와 능력이 있는 경제활동인구 가운데 일자리를 구하지 못한 사람의 비율을 나타내는 지표는 무엇인가요? (1) 고용률 (2) 물가상승률 (3) 경제활동참가율 (4) 실업률","acceptedAnswer":{"@type":"Answer","text":"4. 실업률 — 해설: 실업률은 경제활동인구 중 실업자가 차지하는 비율로, 고용 상황을 보여 주는 대표 지표입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"생산가능곡선 안쪽의 점은 자원이 가장 효율적으로 사용되고 있는 상태를 나타낸다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 효율적인 생산은 생산가능곡선 위의 점이며, 안쪽의 점은 자원이 놀고 있거나 비효율적으로 쓰이는 상태입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"국내총생산(GDP)과 달리, 한 나라 국민이 국내외에서 벌어들인 소득을 기준으로 하는 지표를 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"국민총소득 / GNI / 지엔아이 — 해설: GNI(국민총소득)는 영토 기준인 GDP와 달리 국민 기준의 지표로, 우리 국민이 해외에서 번 소득도 포함합니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">경제·금융</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.economy-finance.principles">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.economy-finance.principles">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.economy-finance.principles">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.economy-finance.principles.swiq" download="seed.ko.economy-finance.principles.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.economy-finance.principles.json" download="seed.ko.economy-finance.principles.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 일반적으로 어떤 재화의 가격이 오르면 수요량은 줄어드는 경향이 있다(수요의 법칙).</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 다른 조건이 같을 때 가격 상승은 수요량 감소로 이어지는 것이 수요의 법칙입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 인플레이션은 물가가 지속적으로 상승하여 화폐의 구매력이 떨어지는 현상이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 인플레이션은 전반적 물가 상승으로 같은 돈으로 살 수 있는 양이 줄어드는 현상입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 기회비용은 어떤 선택을 함으로써 포기하게 되는 다른 대안의 가치를 뜻한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 기회비용은 선택으로 포기한 최선의 대안이 주었을 가치를 말합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 중앙은행이 기준금리를 인상하면 일반적으로 시중의 대출과 소비·투자가 위축되는 효과가 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 금리 인상은 차입 비용을 높여 소비와 투자를 줄이고 물가 상승 압력을 낮추는 경향이 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> GDP(국내총생산)는 한 나라 안에서 일정 기간 생산된 최종 재화와 서비스의 시장가치 합계다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> GDP는 한 나라 국경 안에서 일정 기간 새로 생산된 최종 생산물의 시장가치를 합한 지표입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 공급의 법칙에 따르면 다른 조건이 같을 때 가격이 오르면 공급량이 줄어든다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 공급의 법칙은 반대입니다. 다른 조건이 같을 때 가격이 오르면 공급량은 늘어납니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 독점 시장은 다수의 기업이 동질적 상품을 공급해 가격을 자유롭게 정할 수 없는 시장이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 독점은 한 공급자가 시장을 지배하는 형태로, 다수 기업이 경쟁하는 완전경쟁과 반대입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 디플레이션은 물가가 지속적으로 하락하는 현상으로, 심하면 소비 위축과 경기 침체로 이어질 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 디플레이션은 지속적 물가 하락이며, 소비를 미루게 해 경기 침체를 악화시킬 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 중앙은행이 물가 안정을 위해 시중 통화량과 금리를 조절하는 정책을 무엇이라 하나요?</p><ol class="clist-choices"><li>무역정책</li><li>산업정책</li><li>통화정책</li><li>재정정책</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 통화정책</p><p class="clist-expl"><b>해설</b> 통화정책은 중앙은행이 금리·통화량을 조절해 물가와 경기를 관리하는 정책입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 수요와 공급이 일치하여 가격과 거래량이 결정되는 지점을 무엇이라 하나요?</p><ol class="clist-choices"><li>손익분기점</li><li>한계점</li><li>임계점</li><li>균형점</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 균형점</p><p class="clist-expl"><b>해설</b> 시장 균형점에서 수요량과 공급량이 같아져 균형 가격과 거래량이 정해집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">주관식</span> 국가가 세금을 걷고 지출을 조절하여 경기를 조정하는 정책을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 재정정책 <span class="also">(함께 인정: 재정 정책, fiscal policy)</span></p><p class="clist-expl"><b>해설</b> 재정정책은 정부가 조세와 재정지출을 통해 총수요와 경기를 조절하는 정책입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">주관식</span> 물가 상승률과 실업률이 일반적으로 반대로 움직이는 관계를 보여주는 곡선의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 필립스 곡선 <span class="also">(함께 인정: 필립스곡선, phillips curve, 필립스 커브)</span></p><p class="clist-expl"><b>해설</b> 필립스 곡선은 단기적으로 실업률과 물가 상승률 사이의 상충 관계를 나타냅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 매몰비용은 이미 지출되어 회수할 수 없는 비용으로, 합리적인 선택에서는 고려하지 않는 것이 바람직하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 매몰비용은 어떤 선택을 하든 돌아오지 않으므로, 앞으로의 편익과 비용만 비교하는 것이 합리적입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 보완재의 가격이 오르면 함께 쓰는 재화의 수요도 늘어나는 경향이 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 프린터와 잉크처럼 함께 쓰는 보완재는 한쪽의 가격이 오르면 다른 쪽의 수요가 줄어드는 경향이 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 규모의 경제는 생산량이 늘어날수록 제품 한 단위당 평균 비용이 낮아지는 현상이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 생산 규모가 커지면 고정비가 분산되어 단위당 비용이 낮아지는데, 이를 규모의 경제라고 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 생산량을 한 단위 더 늘릴 때 추가로 드는 비용을 무엇이라 하나요?</p><ol class="clist-choices"><li>한계비용</li><li>고정비용</li><li>매몰비용</li><li>평균비용</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 한계비용</p><p class="clist-expl"><b>해설</b> 한계비용은 생산을 한 단위 늘릴 때 추가로 발생하는 비용으로, 기업의 생산 결정에 중요한 기준입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 열등재는 소득이 늘어날수록 수요가 증가하는 재화다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 열등재는 소득이 늘면 오히려 수요가 줄어드는 재화입니다. 소득 증가에 따라 수요가 늘어나는 것은 정상재입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정부가 시장 균형가격보다 낮은 수준으로 가격 상한을 정하면 초과수요(공급 부족)가 나타날 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 균형가격보다 낮은 가격상한제에서는 사려는 양이 팔려는 양보다 많아져 물량 부족이 생길 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">주관식</span> 시장 거래가 거래 당사자가 아닌 제3자에게 의도치 않은 이익이나 피해를 주는 현상을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 외부효과 <span class="also">(함께 인정: 외부 효과, 외부성, externality)</span></p><p class="clist-expl"><b>해설</b> 외부효과는 공해(부정적)나 예방접종(긍정적)처럼 시장 거래가 제3자에게 영향을 주는 현상입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 수요의 가격탄력성이 큰 재화는 가격이 올라도 수요량이 거의 줄지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 탄력성이 크다는 것은 가격 변화에 수요량이 민감하게 반응한다는 뜻이므로, 가격이 오르면 수요량이 크게 줄어듭니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 어떤 재화를 대신해 쓸 수 있는 대체재의 가격이 오르면 그 재화의 수요는 늘어나는 경향이 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 콜라 값이 오르면 사이다를 더 찾듯, 대체재의 가격 상승은 해당 재화의 수요 증가로 이어지는 경향이 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 대표적인 상품과 서비스의 가격을 종합하여 소비자가 체감하는 물가 수준을 보여 주는 지표는 무엇인가요?</p><ol class="clist-choices"><li>실업률</li><li>소비자물가지수</li><li>경제성장률</li><li>국내총생산</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 소비자물가지수</p><p class="clist-expl"><b>해설</b> 소비자물가지수(CPI)는 가계가 주로 구입하는 품목의 가격 변화를 지수로 만든 대표적인 물가 지표입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 완전고용 상태에서는 실업률이 0%가 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 완전고용 상태에서도 이직 과정에서 생기는 마찰적 실업 등은 남아 있어 실업률이 0%가 되지는 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 비교우위론에 따르면 각 나라가 기회비용이 상대적으로 낮은 재화에 특화하여 교역하면 서로 이득을 볼 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 비교우위론은 모든 재화에서 열세인 나라도 상대적으로 잘하는 분야에 특화하면 무역의 이득을 얻을 수 있음을 보여 줍니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">주관식</span> 물가는 계속 오르는데 경기는 침체되는 현상이 동시에 나타나는 것을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 스태그플레이션 <span class="also">(함께 인정: 스테그플레이션, stagflation)</span></p><p class="clist-expl"><b>해설</b> 스태그플레이션은 경기 침체(stagnation)와 인플레이션(inflation)이 겹친 현상으로, 정책 대응이 특히 어렵습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 예상보다 높은 인플레이션이 발생하면 고정된 금액을 돌려받는 채권자(돈을 빌려준 사람)에게 유리하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 예상 밖의 인플레이션은 갚을 돈의 실질 가치를 떨어뜨려 채무자에게 유리하고 채권자에게 불리합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 공공재는 여러 사람이 동시에 소비할 수 있고, 대가를 내지 않은 사람의 소비를 막기 어렵다는 특징이 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 국방이나 가로등 같은 공공재는 비경합성과 비배제성을 지녀 시장에만 맡기면 충분히 공급되기 어렵습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 개인들이 각자 자신의 이익을 좇아 행동해도 시장에서 자원이 효율적으로 배분된다는 애덤 스미스의 표현은 무엇인가요?</p><ol class="clist-choices"><li>시장의 함정</li><li>철의 법칙</li><li>보이지 않는 손</li><li>보이는 손</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 보이지 않는 손</p><p class="clist-expl"><b>해설</b> 애덤 스미스는 가격이 자원을 효율적으로 배분하는 시장의 기능을 &#x27;보이지 않는 손&#x27;에 비유했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 누진세는 소득이 높아질수록 더 낮은 세율을 적용하는 제도다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 누진세는 소득이 높을수록 더 높은 세율을 적용하여 소득 재분배 효과를 내는 제도입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 명목 GDP는 물가 변동이 반영되므로, 실질 생산이 늘지 않아도 물가가 오르면 커질 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 명목 GDP는 그해의 가격으로 계산하므로 물가 상승만으로도 커질 수 있어, 실제 성장은 실질 GDP로 판단합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">주관식</span> 소수의 몇몇 기업이 시장 대부분을 차지하고 있는 시장 형태를 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 과점 <span class="also">(함께 인정: 과점시장, 과점 시장, oligopoly)</span></p><p class="clist-expl"><b>해설</b> 과점은 소수의 기업이 지배하는 시장으로, 이동통신 시장처럼 기업 간 상호 의존이 큰 것이 특징입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 최저임금을 시장 균형임금보다 높게 설정하면 노동에 대한 초과수요가 발생한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 균형임금보다 높은 최저임금은 일하려는 사람(공급)을 늘리고 고용(수요)을 줄여 노동의 초과공급으로 이어질 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 은행이 예금 중 일부만 남기고 대출하는 과정이 반복되면 시중 통화량이 늘어나는데, 이를 신용창조라 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 은행이 지급준비금을 뺀 돈을 대출하고 그 돈이 다시 예금되는 과정이 반복되며 통화량이 불어나는 것이 신용창조입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 일할 의사와 능력이 있는 경제활동인구 가운데 일자리를 구하지 못한 사람의 비율을 나타내는 지표는 무엇인가요?</p><ol class="clist-choices"><li>고용률</li><li>물가상승률</li><li>경제활동참가율</li><li>실업률</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 실업률</p><p class="clist-expl"><b>해설</b> 실업률은 경제활동인구 중 실업자가 차지하는 비율로, 고용 상황을 보여 주는 대표 지표입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 생산가능곡선 안쪽의 점은 자원이 가장 효율적으로 사용되고 있는 상태를 나타낸다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 효율적인 생산은 생산가능곡선 위의 점이며, 안쪽의 점은 자원이 놀고 있거나 비효율적으로 쓰이는 상태입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">주관식</span> 국내총생산(GDP)과 달리, 한 나라 국민이 국내외에서 벌어들인 소득을 기준으로 하는 지표를 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 국민총소득 <span class="also">(함께 인정: GNI, 지엔아이)</span></p><p class="clist-expl"><b>해설</b> GNI(국민총소득)는 영토 기준인 GDP와 달리 국민 기준의 지표로, 우리 국민이 해외에서 번 소득도 포함합니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

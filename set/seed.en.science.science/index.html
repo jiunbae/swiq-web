@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Science Basics — quiz | Swiq</title>
-<meta name="description" content="Everyday facts about the natural world. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="description" content="Everyday facts about the natural world. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="Science Basics — quiz | Swiq">
-<meta property="og:description" content="Everyday facts about the natural world. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta property="og:description" content="Everyday facts about the natural world. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.en.science.science/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.science.science.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Science Basics — quiz | Swiq">
-<meta name="twitter:description" content="Everyday facts about the natural world. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="twitter:description" content="Everyday facts about the natural world. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.science.science.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"Science Basics","description":"Everyday facts about the natural world. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.","url":"https://swiq.jiun.dev/set/seed.en.science.science/","inLanguage":"en","about":{"@type":"Thing","name":"Science"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"Pure water has a freezing point of about 0 degrees Celsius at standard atmospheric pressure.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: At standard atmospheric pressure, pure water has a freezing point of approximately 0 degrees Celsius (32 degrees Fahrenheit). Dissolved substances can change the freezing point."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Sun is a star.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The Sun is the star at the center of our Solar System, producing light and heat by nuclear fusion."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Humans breathe in oxygen and breathe out carbon dioxide.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: In respiration, we take in oxygen and release carbon dioxide as a waste product."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Most plants make their own food through photosynthesis.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Most plants use sunlight, water, and carbon dioxide to make sugars through photosynthesis. Some plants obtain food from other organisms instead."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The chemical formula for water is H2O.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Each water molecule is made of two hydrogen atoms and one oxygen atom, written as H2O."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In air, sound travels slower than light.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: In air, light travels vastly faster than sound. Sound travels at about 340 metres per second near room temperature, with its speed changing as the temperature changes."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Earth is the largest planet in the Solar System.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Jupiter is the largest planet; the Earth is much smaller."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A healthy human has two hearts.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A human normally has one heart that pumps blood around the body."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Sun revolves around the Earth.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The Earth and other planets orbit the Sun, not the other way around."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Bats are a kind of bird.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Bats can fly, but they are mammals that feed milk to their young, not birds."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Diamond is made of gold.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Diamond is made of carbon atoms, not gold."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A year on Earth is exactly 100 days long.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A year on Earth is about 365 days, the time it takes to orbit the Sun once."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Lightning can heat air to a temperature higher than the Sun's surface.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Air heated by lightning can reach roughly 28,000 degrees Celsius, well above the temperature of the Sun's surface."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Humans use only 10 percent of their brains.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The 10-percent claim is a myth. Brain imaging shows that many regions contribute to different activities; we use the whole brain over time, rather than every part being equally active at once."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Goldfish can only remember things for three seconds.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Goldfish memory is not limited to three seconds. In a controlled conditioning experiment, researchers tested learned fear responses 24 hours after training. How long a memory lasts depends on the task and conditions."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Water often makes up more than half of an adult's body weight.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Adults commonly have water fractions around 55 to 60 percent of body weight, but the proportion varies with age and body composition."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Sound cannot travel through a vacuum.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Sound needs a material medium, such as air, water, or a solid, to carry vibrations. An ideal vacuum contains no matter to carry sound."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Penguins live in the wild at the North Pole.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Wild penguins do not live at the North Pole. The most northerly species is the Galapagos penguin, with some colonies just north of the Equator."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"An octopus has three hearts.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: An octopus has one main heart that pumps blood around the body and two extra hearts that pump blood through the gills."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Earth's seasons are caused by the planet being closer to the Sun in summer.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Seasons are caused by the tilt of Earth's axis, which changes how directly sunlight hits each hemisphere, not by the distance to the Sun."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The blood inside your veins is blue.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Blood is always red; it is darker when low in oxygen. Veins only look bluish because of how light passes through skin."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Venus is the hottest planet in the Solar System.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Although Mercury is closer to the Sun, Venus is hotter because its thick carbon dioxide atmosphere traps heat, keeping the surface around 460 degrees Celsius."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Moon's gravity is the main cause of ocean tides on Earth.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The Moon's gravitational pull on Earth's oceans is the main driver of the tides, with the Sun adding a smaller effect."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Botanically, a tomato is a vegetable.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Botanically, a tomato is a fruit because it develops from a flower and contains seeds, even though it is used as a vegetable in cooking."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"An adult human skeleton normally has 206 bones.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Babies are born with about 300 bones, but many fuse during growth, leaving an adult with 206 bones."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Sharks are fish.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Sharks are fish with skeletons made of cartilage instead of bone, and they breathe through gills like other fish."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Antibiotics can cure illnesses caused by viruses.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Antibiotics only work against bacteria. Viral illnesses like colds and flu are not cured by antibiotics."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Sound travels faster in air than in water.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Under typical conditions, sound travels about four times faster in water than in air. Sound speed depends on a material's elasticity and density, not just how closely its particles are packed."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Spiders have eight legs.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Spiders are arachnids with eight legs, which sets them apart from insects, which have six."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Lightning never strikes the same place twice.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Lightning often strikes the same spot repeatedly; tall structures like skyscrapers are hit many times every year."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Iron is attracted to magnets.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Iron is a ferromagnetic metal, which means magnets pull on it strongly; many other metals, like copper, are not attracted."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Cattle cannot see any colors at all.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Cattle have two cone mechanisms that provide the basis for dichromatic color vision. They are not completely color-blind. Color vision alone does not establish why a bull charges."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Ostriches bury their heads in the sand when they are scared.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: This is a myth. Ostriches may lower their heads to the ground or run away, but they do not bury their heads in sand."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Earth's atmosphere is made up mostly of nitrogen.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Dry air, excluding water vapour, is about 78 percent nitrogen and 21 percent oxygen, with small amounts of other gases."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A rainbow forms when sunlight is bent and reflected by water droplets.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Raindrops refract and reflect sunlight, splitting it into its different colors and creating a rainbow."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Early humans lived at the same time as dinosaurs like Tyrannosaurus rex.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Non-bird dinosaurs died out about 66 million years ago, tens of millions of years before the first humans appeared."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which gas do plants absorb from the air for photosynthesis? (1) Nitrogen (2) Hydrogen (3) Carbon dioxide (4) Oxygen","acceptedAnswer":{"@type":"Answer","text":"3. Carbon dioxide — Explanation: Plants take in carbon dioxide and release oxygen as a by-product of photosynthesis."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the closest planet to the Sun? (1) Venus (2) Earth (3) Mars (4) Mercury","acceptedAnswer":{"@type":"Answer","text":"4. Mercury — Explanation: Mercury is the closest planet to the Sun. Its average distance from the Sun is about 58 million kilometres."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which blood cells carry oxygen around the body? (1) Red blood cells (2) White blood cells (3) Platelets (4) Plasma cells","acceptedAnswer":{"@type":"Answer","text":"1. Red blood cells — Explanation: Red blood cells contain haemoglobin, the protein that binds oxygen."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What force keeps the planets in orbit around the Sun? (1) Air pressure (2) Gravity (3) Magnetism (4) Friction","acceptedAnswer":{"@type":"Answer","text":"2. Gravity — Explanation: Gravity is the mutual attraction between masses; it curves each planet's path into an orbit."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which part of the plant cell carries out photosynthesis? (1) Mitochondrion (2) Ribosome (3) Chloroplast (4) Nucleus","acceptedAnswer":{"@type":"Answer","text":"3. Chloroplast — Explanation: Chloroplasts hold chlorophyll, the pigment that captures light energy."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What state of matter has a fixed volume but no fixed shape? (1) Solid (2) Gas (3) Plasma (4) Liquid","acceptedAnswer":{"@type":"Answer","text":"4. Liquid — Explanation: A liquid keeps its volume but takes the shape of its container."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the chemical symbol for gold?","acceptedAnswer":{"@type":"Answer","text":"Au — Explanation: Au, from the Latin aurum."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the chemical formula for water?","acceptedAnswer":{"@type":"Answer","text":"H2O — Explanation: Two hydrogen atoms bonded to one oxygen atom."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Name the process by which plants make food using sunlight.","acceptedAnswer":{"@type":"Answer","text":"photosynthesis — Explanation: Photosynthesis converts light energy, water and carbon dioxide into glucose."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the largest planet in our solar system?","acceptedAnswer":{"@type":"Answer","text":"Jupiter — Explanation: Jupiter's mass is more than twice that of all other planets combined."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What organ pumps blood around the human body?","acceptedAnswer":{"@type":"Answer","text":"heart / the heart — Explanation: The heart is a muscular pump with four chambers."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What gas makes up about 78 percent of Earth's dry atmosphere, excluding water vapour?","acceptedAnswer":{"@type":"Answer","text":"nitrogen / N2 — Explanation: Nitrogen makes up about 78 percent of dry air; oxygen accounts for about 21 percent."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/?lang=en">← All sets</a>
   <span class="cat-badge">Science</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">If the app is installed, ‘Open in the app’ opens this set directly.</p>
     <div class="tf-line">
       <span>Don’t have the app yet?</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">Get it on App Store</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.en.science.science">Get it on App Store</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>43 more cards are in the app. If you have it, the button below opens this set; after installing, come back to this page and tap it again.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.en.science.science">Open this set in the app</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">Get it on App Store</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.en.science.science">Get it on App Store</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">Looks like the app isn&#x27;t installed. Get it on App Store, then come back and tap again.</p>
     </div>
-    <p class="lock">Answers &amp; explanations are not in this page; they load only when you answer. View the full content in the app or download files.</p>
+    <p class="lock">Every card&#x27;s answer and explanation is under &#x27;All cards&#x27; below. The same content is in the download files, which open in the app.</p>
     <p class="dl-line">Files:
       <a href="seed.en.science.science.swiq" download="seed.en.science.science.swiq">Download .swiq</a> ·
       <a href="seed.en.science.science.json" download="seed.en.science.science.json">Download .json</a> ·
       <a href="/format/">Format</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">All 48 cards</h2>
+    <p class="sub">Tap a card to show its answer.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> Pure water has a freezing point of about 0 degrees Celsius at standard atmospheric pressure.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> At standard atmospheric pressure, pure water has a freezing point of approximately 0 degrees Celsius (32 degrees Fahrenheit). Dissolved substances can change the freezing point.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Sun is a star.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The Sun is the star at the center of our Solar System, producing light and heat by nuclear fusion.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> Humans breathe in oxygen and breathe out carbon dioxide.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> In respiration, we take in oxygen and release carbon dioxide as a waste product.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> Most plants make their own food through photosynthesis.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Most plants use sunlight, water, and carbon dioxide to make sugars through photosynthesis. Some plants obtain food from other organisms instead.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> The chemical formula for water is H2O.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Each water molecule is made of two hydrogen atoms and one oxygen atom, written as H2O.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> In air, sound travels slower than light.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> In air, light travels vastly faster than sound. Sound travels at about 340 metres per second near room temperature, with its speed changing as the temperature changes.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Earth is the largest planet in the Solar System.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Jupiter is the largest planet; the Earth is much smaller.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> A healthy human has two hearts.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A human normally has one heart that pumps blood around the body.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Sun revolves around the Earth.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The Earth and other planets orbit the Sun, not the other way around.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> Bats are a kind of bird.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Bats can fly, but they are mammals that feed milk to their young, not birds.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> Diamond is made of gold.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Diamond is made of carbon atoms, not gold.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> A year on Earth is exactly 100 days long.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A year on Earth is about 365 days, the time it takes to orbit the Sun once.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> Lightning can heat air to a temperature higher than the Sun&#x27;s surface.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Air heated by lightning can reach roughly 28,000 degrees Celsius, well above the temperature of the Sun&#x27;s surface.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> Humans use only 10 percent of their brains.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The 10-percent claim is a myth. Brain imaging shows that many regions contribute to different activities; we use the whole brain over time, rather than every part being equally active at once.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> Goldfish can only remember things for three seconds.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Goldfish memory is not limited to three seconds. In a controlled conditioning experiment, researchers tested learned fear responses 24 hours after training. How long a memory lasts depends on the task and conditions.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> Water often makes up more than half of an adult&#x27;s body weight.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Adults commonly have water fractions around 55 to 60 percent of body weight, but the proportion varies with age and body composition.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> Sound cannot travel through a vacuum.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Sound needs a material medium, such as air, water, or a solid, to carry vibrations. An ideal vacuum contains no matter to carry sound.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> Penguins live in the wild at the North Pole.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Wild penguins do not live at the North Pole. The most northerly species is the Galapagos penguin, with some colonies just north of the Equator.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> An octopus has three hearts.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> An octopus has one main heart that pumps blood around the body and two extra hearts that pump blood through the gills.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> Earth&#x27;s seasons are caused by the planet being closer to the Sun in summer.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Seasons are caused by the tilt of Earth&#x27;s axis, which changes how directly sunlight hits each hemisphere, not by the distance to the Sun.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> The blood inside your veins is blue.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Blood is always red; it is darker when low in oxygen. Veins only look bluish because of how light passes through skin.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> Venus is the hottest planet in the Solar System.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Although Mercury is closer to the Sun, Venus is hotter because its thick carbon dioxide atmosphere traps heat, keeping the surface around 460 degrees Celsius.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Moon&#x27;s gravity is the main cause of ocean tides on Earth.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The Moon&#x27;s gravitational pull on Earth&#x27;s oceans is the main driver of the tides, with the Sun adding a smaller effect.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> Botanically, a tomato is a vegetable.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Botanically, a tomato is a fruit because it develops from a flower and contains seeds, even though it is used as a vegetable in cooking.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> An adult human skeleton normally has 206 bones.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Babies are born with about 300 bones, but many fuse during growth, leaving an adult with 206 bones.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> Sharks are fish.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Sharks are fish with skeletons made of cartilage instead of bone, and they breathe through gills like other fish.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> Antibiotics can cure illnesses caused by viruses.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Antibiotics only work against bacteria. Viral illnesses like colds and flu are not cured by antibiotics.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> Sound travels faster in air than in water.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Under typical conditions, sound travels about four times faster in water than in air. Sound speed depends on a material&#x27;s elasticity and density, not just how closely its particles are packed.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> Spiders have eight legs.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Spiders are arachnids with eight legs, which sets them apart from insects, which have six.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> Lightning never strikes the same place twice.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Lightning often strikes the same spot repeatedly; tall structures like skyscrapers are hit many times every year.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> Iron is attracted to magnets.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Iron is a ferromagnetic metal, which means magnets pull on it strongly; many other metals, like copper, are not attracted.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> Cattle cannot see any colors at all.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Cattle have two cone mechanisms that provide the basis for dichromatic color vision. They are not completely color-blind. Color vision alone does not establish why a bull charges.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> Ostriches bury their heads in the sand when they are scared.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> This is a myth. Ostriches may lower their heads to the ground or run away, but they do not bury their heads in sand.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> Earth&#x27;s atmosphere is made up mostly of nitrogen.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Dry air, excluding water vapour, is about 78 percent nitrogen and 21 percent oxygen, with small amounts of other gases.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> A rainbow forms when sunlight is bent and reflected by water droplets.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Raindrops refract and reflect sunlight, splitting it into its different colors and creating a rainbow.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> Early humans lived at the same time as dinosaurs like Tyrannosaurus rex.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Non-bird dinosaurs died out about 66 million years ago, tens of millions of years before the first humans appeared.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which gas do plants absorb from the air for photosynthesis?</p><ol class="clist-choices"><li>Nitrogen</li><li>Hydrogen</li><li>Carbon dioxide</li><li>Oxygen</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 3. Carbon dioxide</p><p class="clist-expl"><b>Explanation</b> Plants take in carbon dioxide and release oxygen as a by-product of photosynthesis.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> What is the closest planet to the Sun?</p><ol class="clist-choices"><li>Venus</li><li>Earth</li><li>Mars</li><li>Mercury</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4. Mercury</p><p class="clist-expl"><b>Explanation</b> Mercury is the closest planet to the Sun. Its average distance from the Sun is about 58 million kilometres.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which blood cells carry oxygen around the body?</p><ol class="clist-choices"><li>Red blood cells</li><li>White blood cells</li><li>Platelets</li><li>Plasma cells</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 1. Red blood cells</p><p class="clist-expl"><b>Explanation</b> Red blood cells contain haemoglobin, the protein that binds oxygen.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> What force keeps the planets in orbit around the Sun?</p><ol class="clist-choices"><li>Air pressure</li><li>Gravity</li><li>Magnetism</li><li>Friction</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 2. Gravity</p><p class="clist-expl"><b>Explanation</b> Gravity is the mutual attraction between masses; it curves each planet&#x27;s path into an orbit.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which part of the plant cell carries out photosynthesis?</p><ol class="clist-choices"><li>Mitochondrion</li><li>Ribosome</li><li>Chloroplast</li><li>Nucleus</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 3. Chloroplast</p><p class="clist-expl"><b>Explanation</b> Chloroplasts hold chlorophyll, the pigment that captures light energy.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> What state of matter has a fixed volume but no fixed shape?</p><ol class="clist-choices"><li>Solid</li><li>Gas</li><li>Plasma</li><li>Liquid</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4. Liquid</p><p class="clist-expl"><b>Explanation</b> A liquid keeps its volume but takes the shape of its container.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the chemical symbol for gold?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Au</p><p class="clist-expl"><b>Explanation</b> Au, from the Latin aurum.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the chemical formula for water?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> H2O</p><p class="clist-expl"><b>Explanation</b> Two hydrogen atoms bonded to one oxygen atom.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">Short answer</span> Name the process by which plants make food using sunlight.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> photosynthesis</p><p class="clist-expl"><b>Explanation</b> Photosynthesis converts light energy, water and carbon dioxide into glucose.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the largest planet in our solar system?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Jupiter</p><p class="clist-expl"><b>Explanation</b> Jupiter&#x27;s mass is more than twice that of all other planets combined.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What organ pumps blood around the human body?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> heart <span class="also">(also accepted: the heart)</span></p><p class="clist-expl"><b>Explanation</b> The heart is a muscular pump with four chambers.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What gas makes up about 78 percent of Earth&#x27;s dry atmosphere, excluding water vapour?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> nitrogen <span class="also">(also accepted: N2)</span></p><p class="clist-expl"><b>Explanation</b> Nitrogen makes up about 78 percent of dry air; oxygen accounts for about 21 percent.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="Content review">
     <h2>Content review</h2>

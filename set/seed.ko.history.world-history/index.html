@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>세계사 퀴즈 | Swiq</title>
-<meta name="description" content="세계 역사의 흐름과 사건. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="세계 역사의 흐름과 사건. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="세계사 퀴즈 | Swiq">
-<meta property="og:description" content="세계 역사의 흐름과 사건. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="세계 역사의 흐름과 사건. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.history.world-history/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.history.world-history.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="세계사 퀴즈 | Swiq">
-<meta name="twitter:description" content="세계 역사의 흐름과 사건. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="세계 역사의 흐름과 사건. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.history.world-history.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"세계사","description":"세계 역사의 흐름과 사건. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.history.world-history/","inLanguage":"ko","about":{"@type":"Thing","name":"역사"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"로마 제국은 지중해를 둘러싼 넓은 영토를 지배했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 전성기의 로마 제국은 지중해 전역과 유럽·북아프리카·서아시아 일부를 지배했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"르네상스는 이탈리아에서 시작된 문예 부흥 운동이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 르네상스는 14~16세기 이탈리아에서 시작되어 유럽으로 퍼진 문예·학문 부흥 운동입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"산업혁명은 영국에서 시작되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 산업혁명은 18세기 후반 영국에서 시작되어 기계와 공장 중심의 생산으로 사회를 바꿨습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미국은 1776년에 독립을 선언했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 미국은 1776년 7월 4일 독립선언서를 채택하며 독립을 선언했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인류가 처음으로 달에 착륙한 것은 1969년이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1969년 아폴로 11호를 통해 인류가 처음으로 달에 발을 디뎠습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"진시황은 중국을 최초로 통일한 황제다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 진시황은 기원전 221년 여러 나라로 갈라져 있던 중국을 처음으로 통일했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"제2차 세계대전은 제1차 세계대전보다 먼저 일어났다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 제1차 세계대전(1914~1918)이 제2차 세계대전(1939~1945)보다 먼저 일어났습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"나폴레옹은 영국의 황제였다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 나폴레옹은 프랑스의 황제였습니다. 오히려 영국과 여러 차례 전쟁을 벌였습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"마젤란 탐험대는 대서양을 한 번도 건너지 않고 세계를 일주했다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 마젤란 탐험대는 대서양을 건너 남아메리카를 돌아 태평양을 지나 세계를 일주했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"종이는 유럽에서 처음 발명되었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 종이는 고대 중국에서 발명되었으며, 후한의 채륜이 제지법을 개량한 것으로 전해집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"냉전은 미국과 일본 사이의 대립이었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 냉전은 제2차 세계대전 이후 미국과 소련을 중심으로 한 대립이었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"베를린 장벽은 21세기에 무너졌다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 베를린 장벽은 1989년, 즉 20세기에 무너졌습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"알렉산더 대왕은 그리스에서 인도에 이르는 대제국을 건설했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 마케도니아의 알렉산더 대왕은 페르시아를 정복하고 인도 서북부까지 진출해 대제국을 건설했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"흑사병은 18세기 유럽에서 크게 유행했다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 흑사병은 14세기 중반 유럽에서 크게 유행해 유럽 인구의 약 3분의 1이 목숨을 잃은 것으로 추정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"몽골 제국은 칭기즈 칸이 세웠다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 칭기즈 칸은 13세기 초 몽골 부족을 통일하고 역사상 손꼽히는 대제국인 몽골 제국을 세웠습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"백년전쟁은 독일과 이탈리아 사이의 전쟁이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 백년전쟁(1337~1453)은 왕위 계승과 영토 문제를 둘러싼 영국과 프랑스 사이의 전쟁입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"함무라비 법전은 고대 바빌로니아에서 만들어졌다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 함무라비 법전은 고대 바빌로니아의 함무라비왕이 만든 법전으로, 세계에서 가장 오래된 법전 중 하나입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"카이사르는 고대 그리스의 정치가였다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 율리우스 카이사르는 고대 로마의 정치가이자 장군으로, 갈리아 원정 등으로 유명합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"실크로드는 동양과 서양을 잇던 교역로였다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 실크로드(비단길)는 중국과 서아시아·유럽을 잇던 교역로로, 비단·향신료와 함께 문화와 종교도 오갔습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고대 도시 폼페이는 홍수로 물에 잠겨 사라졌다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 폼페이는 서기 79년 베수비오 화산 폭발로 화산재에 묻혀 사라진 로마의 도시입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미국 남북전쟁 중에 링컨은 노예 해방을 선언했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 링컨 대통령은 남북전쟁 중인 1863년 노예해방선언을 발표했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"아편전쟁은 청나라와 프랑스 사이에 벌어졌다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 아편전쟁은 아편 무역 문제를 둘러싸고 청나라와 영국 사이에 벌어진 전쟁입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"간디는 비폭력 운동으로 인도의 독립운동을 이끌었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 간디는 비폭력·불복종 운동을 통해 영국의 지배에 맞서 인도의 독립운동을 이끌었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"십자군 전쟁의 주요 목표는 예루살렘이었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 십자군 전쟁은 중세 유럽의 그리스도교 세력이 성지 예루살렘을 되찾는 것을 내세워 일으킨 원정입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"국제연합(UN)은 제1차 세계대전 직후에 창설되었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 국제연합은 제2차 세계대전이 끝난 1945년에 창설되었습니다. 제1차 세계대전 후에 만들어진 것은 국제연맹입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"오스만 제국은 1453년 콘스탄티노폴리스를 함락했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 오스만 제국은 1453년 콘스탄티노폴리스를 함락해 비잔티움 제국(동로마 제국)을 멸망시켰습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"스파르타와 아테네는 고대 로마의 도시국가였다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 스파르타와 아테네는 고대 그리스의 대표적인 도시국가(폴리스)였습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"메이지 유신을 계기로 일본은 근대화를 추진했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1868년 메이지 유신 이후 일본은 서양 문물을 받아들이며 빠르게 근대화를 추진했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"마틴 루서 킹은 남아프리카공화국의 인권 운동가였다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 마틴 루서 킹은 미국의 흑인 민권 운동가입니다. 남아프리카공화국의 인권 운동가로는 넬슨 만델라가 유명합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세계 대공황은 1929년 미국의 주가 폭락으로 시작되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1929년 뉴욕 증권거래소의 주가 대폭락을 시작으로 세계 대공황이 퍼져 나갔습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"일본의 진주만 공격을 계기로 미국은 제2차 세계대전에 참전했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1941년 12월 일본이 하와이 진주만을 공격하자 미국은 제2차 세계대전에 참전했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"바이킹은 아프리카에서 기원한 민족이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 바이킹은 스칸디나비아반도 일대에서 살던 북유럽 민족으로, 배를 타고 유럽 각지로 진출했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"프랑스의 루이 14세는 '태양왕'으로 불렸다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 루이 14세는 절대 왕정의 전성기를 이끈 프랑스 왕으로 '태양왕'이라 불렸고, 베르사유 궁전을 지었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"마야 문명은 유럽에서 번성했다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 마야 문명은 중앙아메리카의 유카탄반도 일대에서 번성한 문명으로, 발달한 달력과 문자로 유명합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"노르망디 상륙작전은 제2차 세계대전 중에 이루어졌다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 노르망디 상륙작전은 1944년 연합군이 프랑스 노르망디 해안에 상륙한 작전으로, 서부 전선의 전환점이 되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인더스 문명은 이집트에서 발달했다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 인더스 문명은 인도와 파키스탄 일대의 인더스강 유역에서 발달했으며, 모헨조다로와 하라파가 대표 유적입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'모든 길은 로마로 통한다'는 말이 나온 제국은? (1) 로마 제국 (2) 페르시아 제국 (3) 몽골 제국 (4) 오스만 제국","acceptedAnswer":{"@type":"Answer","text":"1. 로마 제국 — 해설: 로마는 광대한 도로망으로 제국을 연결했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"몽골 제국을 세운 인물은? (1) 아틸라 (2) 칭기즈 칸 (3) 쿠빌라이 칸 (4) 티무르","acceptedAnswer":{"@type":"Answer","text":"2. 칭기즈 칸 — 해설: 칭기즈 칸이 13세기 초 몽골 부족을 통일했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'인간은 만물의 척도'라는 말이 나온 문명은? (1) 고대 인도 (2) 고대 중국 (3) 고대 그리스 (4) 고대 이집트","acceptedAnswer":{"@type":"Answer","text":"3. 고대 그리스 — 해설: 소피스트 프로타고라스의 말로 전해집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1789년 프랑스 혁명 당시 내건 세 가지 이념은? (1) 자유·질서·번영 (2) 평등·정의·평화 (3) 자유·신앙·왕권 (4) 자유·평등·박애","acceptedAnswer":{"@type":"Answer","text":"4. 자유·평등·박애 — 해설: 자유(liberté)·평등(égalité)·박애(fraternité)입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"제2차 세계대전을 일으킨 독일의 지도자는? (1) 히틀러 (2) 무솔리니 (3) 스탈린 (4) 비스마르크","acceptedAnswer":{"@type":"Answer","text":"1. 히틀러 — 해설: 히틀러의 나치 독일이 1939년 폴란드를 침공했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미국 남북전쟁 당시 노예 해방을 선언한 대통령은? (1) 루스벨트 (2) 링컨 (3) 워싱턴 (4) 제퍼슨","acceptedAnswer":{"@type":"Answer","text":"2. 링컨 — 해설: 링컨이 1863년 노예 해방을 선언했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'종의 기원'을 써서 진화론을 제시한 학자는?","acceptedAnswer":{"@type":"Answer","text":"다윈 / 찰스 다윈 — 해설: 1859년 출간되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"이집트 문명이 발달한 강의 이름은?","acceptedAnswer":{"@type":"Answer","text":"나일강 / 나일 — 해설: 나일강의 범람이 비옥한 농토를 만들었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인쇄술을 개량해 성서를 대량 인쇄한 독일 사람은?","acceptedAnswer":{"@type":"Answer","text":"구텐베르크 / 요하네스 구텐베르크 — 해설: 15세기 금속 활자 인쇄술로 지식 확산을 앞당겼습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"만리장성을 쌓기 시작한 중국 최초의 통일 왕조는?","acceptedAnswer":{"@type":"Answer","text":"진 / 진나라 / 진 왕조 — 해설: 진시황이 기존 성벽을 이어 만리장성을 정비했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1969년 인류를 달에 보낸 미국의 우주 계획 이름은?","acceptedAnswer":{"@type":"Answer","text":"아폴로 / 아폴로 계획 / 아폴로 프로젝트 — 해설: 아폴로 11호가 첫 유인 달 착륙에 성공했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"제1차 세계대전 후 국제 평화를 위해 만들어진 기구는?","acceptedAnswer":{"@type":"Answer","text":"국제연맹 / 국제 연맹 — 해설: 1920년 창설되었으나 실효성이 부족했습니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">역사</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.history.world-history">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.history.world-history">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.history.world-history">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.history.world-history.swiq" download="seed.ko.history.world-history.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.history.world-history.json" download="seed.ko.history.world-history.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 로마 제국은 지중해를 둘러싼 넓은 영토를 지배했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 전성기의 로마 제국은 지중해 전역과 유럽·북아프리카·서아시아 일부를 지배했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 르네상스는 이탈리아에서 시작된 문예 부흥 운동이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 르네상스는 14~16세기 이탈리아에서 시작되어 유럽으로 퍼진 문예·학문 부흥 운동입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 산업혁명은 영국에서 시작되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 산업혁명은 18세기 후반 영국에서 시작되어 기계와 공장 중심의 생산으로 사회를 바꿨습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 미국은 1776년에 독립을 선언했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 미국은 1776년 7월 4일 독립선언서를 채택하며 독립을 선언했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 인류가 처음으로 달에 착륙한 것은 1969년이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1969년 아폴로 11호를 통해 인류가 처음으로 달에 발을 디뎠습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 진시황은 중국을 최초로 통일한 황제다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 진시황은 기원전 221년 여러 나라로 갈라져 있던 중국을 처음으로 통일했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 제2차 세계대전은 제1차 세계대전보다 먼저 일어났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 제1차 세계대전(1914~1918)이 제2차 세계대전(1939~1945)보다 먼저 일어났습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 나폴레옹은 영국의 황제였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 나폴레옹은 프랑스의 황제였습니다. 오히려 영국과 여러 차례 전쟁을 벌였습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 마젤란 탐험대는 대서양을 한 번도 건너지 않고 세계를 일주했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 마젤란 탐험대는 대서양을 건너 남아메리카를 돌아 태평양을 지나 세계를 일주했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 종이는 유럽에서 처음 발명되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 종이는 고대 중국에서 발명되었으며, 후한의 채륜이 제지법을 개량한 것으로 전해집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 냉전은 미국과 일본 사이의 대립이었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 냉전은 제2차 세계대전 이후 미국과 소련을 중심으로 한 대립이었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 베를린 장벽은 21세기에 무너졌다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 베를린 장벽은 1989년, 즉 20세기에 무너졌습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 알렉산더 대왕은 그리스에서 인도에 이르는 대제국을 건설했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 마케도니아의 알렉산더 대왕은 페르시아를 정복하고 인도 서북부까지 진출해 대제국을 건설했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 흑사병은 18세기 유럽에서 크게 유행했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 흑사병은 14세기 중반 유럽에서 크게 유행해 유럽 인구의 약 3분의 1이 목숨을 잃은 것으로 추정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 몽골 제국은 칭기즈 칸이 세웠다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 칭기즈 칸은 13세기 초 몽골 부족을 통일하고 역사상 손꼽히는 대제국인 몽골 제국을 세웠습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 백년전쟁은 독일과 이탈리아 사이의 전쟁이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 백년전쟁(1337~1453)은 왕위 계승과 영토 문제를 둘러싼 영국과 프랑스 사이의 전쟁입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 함무라비 법전은 고대 바빌로니아에서 만들어졌다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 함무라비 법전은 고대 바빌로니아의 함무라비왕이 만든 법전으로, 세계에서 가장 오래된 법전 중 하나입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 카이사르는 고대 그리스의 정치가였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 율리우스 카이사르는 고대 로마의 정치가이자 장군으로, 갈리아 원정 등으로 유명합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 실크로드는 동양과 서양을 잇던 교역로였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 실크로드(비단길)는 중국과 서아시아·유럽을 잇던 교역로로, 비단·향신료와 함께 문화와 종교도 오갔습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 고대 도시 폼페이는 홍수로 물에 잠겨 사라졌다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 폼페이는 서기 79년 베수비오 화산 폭발로 화산재에 묻혀 사라진 로마의 도시입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 미국 남북전쟁 중에 링컨은 노예 해방을 선언했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 링컨 대통령은 남북전쟁 중인 1863년 노예해방선언을 발표했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 아편전쟁은 청나라와 프랑스 사이에 벌어졌다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 아편전쟁은 아편 무역 문제를 둘러싸고 청나라와 영국 사이에 벌어진 전쟁입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 간디는 비폭력 운동으로 인도의 독립운동을 이끌었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 간디는 비폭력·불복종 운동을 통해 영국의 지배에 맞서 인도의 독립운동을 이끌었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 십자군 전쟁의 주요 목표는 예루살렘이었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 십자군 전쟁은 중세 유럽의 그리스도교 세력이 성지 예루살렘을 되찾는 것을 내세워 일으킨 원정입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 국제연합(UN)은 제1차 세계대전 직후에 창설되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 국제연합은 제2차 세계대전이 끝난 1945년에 창설되었습니다. 제1차 세계대전 후에 만들어진 것은 국제연맹입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 오스만 제국은 1453년 콘스탄티노폴리스를 함락했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 오스만 제국은 1453년 콘스탄티노폴리스를 함락해 비잔티움 제국(동로마 제국)을 멸망시켰습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 스파르타와 아테네는 고대 로마의 도시국가였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 스파르타와 아테네는 고대 그리스의 대표적인 도시국가(폴리스)였습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 메이지 유신을 계기로 일본은 근대화를 추진했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1868년 메이지 유신 이후 일본은 서양 문물을 받아들이며 빠르게 근대화를 추진했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 마틴 루서 킹은 남아프리카공화국의 인권 운동가였다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 마틴 루서 킹은 미국의 흑인 민권 운동가입니다. 남아프리카공화국의 인권 운동가로는 넬슨 만델라가 유명합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 세계 대공황은 1929년 미국의 주가 폭락으로 시작되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1929년 뉴욕 증권거래소의 주가 대폭락을 시작으로 세계 대공황이 퍼져 나갔습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 일본의 진주만 공격을 계기로 미국은 제2차 세계대전에 참전했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1941년 12월 일본이 하와이 진주만을 공격하자 미국은 제2차 세계대전에 참전했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 바이킹은 아프리카에서 기원한 민족이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 바이킹은 스칸디나비아반도 일대에서 살던 북유럽 민족으로, 배를 타고 유럽 각지로 진출했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 프랑스의 루이 14세는 &#x27;태양왕&#x27;으로 불렸다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 루이 14세는 절대 왕정의 전성기를 이끈 프랑스 왕으로 &#x27;태양왕&#x27;이라 불렸고, 베르사유 궁전을 지었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 마야 문명은 유럽에서 번성했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 마야 문명은 중앙아메리카의 유카탄반도 일대에서 번성한 문명으로, 발달한 달력과 문자로 유명합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 노르망디 상륙작전은 제2차 세계대전 중에 이루어졌다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 노르망디 상륙작전은 1944년 연합군이 프랑스 노르망디 해안에 상륙한 작전으로, 서부 전선의 전환점이 되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 인더스 문명은 이집트에서 발달했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 인더스 문명은 인도와 파키스탄 일대의 인더스강 유역에서 발달했으며, 모헨조다로와 하라파가 대표 유적입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;모든 길은 로마로 통한다&#x27;는 말이 나온 제국은?</p><ol class="clist-choices"><li>로마 제국</li><li>페르시아 제국</li><li>몽골 제국</li><li>오스만 제국</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 로마 제국</p><p class="clist-expl"><b>해설</b> 로마는 광대한 도로망으로 제국을 연결했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 몽골 제국을 세운 인물은?</p><ol class="clist-choices"><li>아틸라</li><li>칭기즈 칸</li><li>쿠빌라이 칸</li><li>티무르</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 칭기즈 칸</p><p class="clist-expl"><b>해설</b> 칭기즈 칸이 13세기 초 몽골 부족을 통일했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> &#x27;인간은 만물의 척도&#x27;라는 말이 나온 문명은?</p><ol class="clist-choices"><li>고대 인도</li><li>고대 중국</li><li>고대 그리스</li><li>고대 이집트</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 고대 그리스</p><p class="clist-expl"><b>해설</b> 소피스트 프로타고라스의 말로 전해집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 1789년 프랑스 혁명 당시 내건 세 가지 이념은?</p><ol class="clist-choices"><li>자유·질서·번영</li><li>평등·정의·평화</li><li>자유·신앙·왕권</li><li>자유·평등·박애</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 자유·평등·박애</p><p class="clist-expl"><b>해설</b> 자유(liberté)·평등(égalité)·박애(fraternité)입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 제2차 세계대전을 일으킨 독일의 지도자는?</p><ol class="clist-choices"><li>히틀러</li><li>무솔리니</li><li>스탈린</li><li>비스마르크</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 히틀러</p><p class="clist-expl"><b>해설</b> 히틀러의 나치 독일이 1939년 폴란드를 침공했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 미국 남북전쟁 당시 노예 해방을 선언한 대통령은?</p><ol class="clist-choices"><li>루스벨트</li><li>링컨</li><li>워싱턴</li><li>제퍼슨</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 링컨</p><p class="clist-expl"><b>해설</b> 링컨이 1863년 노예 해방을 선언했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> &#x27;종의 기원&#x27;을 써서 진화론을 제시한 학자는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 다윈 <span class="also">(함께 인정: 찰스 다윈)</span></p><p class="clist-expl"><b>해설</b> 1859년 출간되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> 이집트 문명이 발달한 강의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 나일강 <span class="also">(함께 인정: 나일)</span></p><p class="clist-expl"><b>해설</b> 나일강의 범람이 비옥한 농토를 만들었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> 인쇄술을 개량해 성서를 대량 인쇄한 독일 사람은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 구텐베르크 <span class="also">(함께 인정: 요하네스 구텐베르크)</span></p><p class="clist-expl"><b>해설</b> 15세기 금속 활자 인쇄술로 지식 확산을 앞당겼습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> 만리장성을 쌓기 시작한 중국 최초의 통일 왕조는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 진 <span class="also">(함께 인정: 진나라, 진 왕조)</span></p><p class="clist-expl"><b>해설</b> 진시황이 기존 성벽을 이어 만리장성을 정비했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> 1969년 인류를 달에 보낸 미국의 우주 계획 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 아폴로 <span class="also">(함께 인정: 아폴로 계획, 아폴로 프로젝트)</span></p><p class="clist-expl"><b>해설</b> 아폴로 11호가 첫 유인 달 착륙에 성공했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> 제1차 세계대전 후 국제 평화를 위해 만들어진 기구는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 국제연맹 <span class="also">(함께 인정: 국제 연맹)</span></p><p class="clist-expl"><b>해설</b> 1920년 창설되었으나 실효성이 부족했습니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

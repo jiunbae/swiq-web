@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>수학 개념 심화 퀴즈 | Swiq</title>
-<meta name="description" content="수와 도형, 확률의 핵심 개념. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="수와 도형, 확률의 핵심 개념. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="수학 개념 심화 퀴즈 | Swiq">
-<meta property="og:description" content="수와 도형, 확률의 핵심 개념. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="수와 도형, 확률의 핵심 개념. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.general-knowledge.math-concepts/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.general-knowledge.math-concepts.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="수학 개념 심화 퀴즈 | Swiq">
-<meta name="twitter:description" content="수와 도형, 확률의 핵심 개념. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="수와 도형, 확률의 핵심 개념. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.general-knowledge.math-concepts.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"수학 개념 심화","description":"수와 도형, 확률의 핵심 개념. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.general-knowledge.math-concepts/","inLanguage":"ko","about":{"@type":"Thing","name":"일반 상식"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"소수(prime number)는 1과 자기 자신만을 약수로 가지는 1보다 큰 자연수다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 소수는 1과 자기 자신 외에 약수가 없는 1보다 큰 자연수입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원주율 π는 순환하지 않는 무리수로, 소수점 아래가 무한히 이어진다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: π는 무리수이자 초월수로, 소수 표현이 순환하지 않고 무한히 계속됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"직각삼각형에서 빗변의 제곱은 나머지 두 변의 제곱의 합과 같다(피타고라스 정리).","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 피타고라스 정리는 직각삼각형에서 a²+b²=c²(c는 빗변)이 성립함을 말합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"0은 짝수다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 0은 2로 나누어떨어지므로 짝수로 분류됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"확률은 0 이상 1 이하의 값을 가지며, 반드시 일어나는 사건의 확률은 1이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 확률은 0과 1 사이의 값이며, 확실히 일어나는 사건의 확률은 1입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"두 홀수를 더하면 항상 홀수가 된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 홀수+홀수는 항상 짝수입니다(예: 3+5=8). 결과는 홀수가 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"모든 소수는 홀수이며, 짝수인 소수는 존재하지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 2는 유일한 짝수 소수입니다. 따라서 '모든 소수가 홀수'라는 진술은 거짓입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정n각형의 내각의 합은 (n-2)×180도이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 볼록 다각형의 내각의 합은 (n-2)×180도로 계산됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다음 중 소수가 아닌 것은? (1) 11 (2) 13 (3) 9 (4) 7","acceptedAnswer":{"@type":"Answer","text":"3. 9 — 해설: 9는 3×3이므로 소수가 아닙니다. 7, 11, 13은 소수입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"직각삼각형에서 직각을 이루는 두 변의 길이가 각각 3과 4일 때 빗변의 길이는? (1) 6 (2) 7 (3) 12 (4) 5","acceptedAnswer":{"@type":"Answer","text":"4. 5 — 해설: 3²+4²=25이므로 빗변은 √25=5입니다(피타고라스 정리)."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1, 1, 2, 3, 5, 8, 13처럼 처음 두 항이 1이고, 그 뒤에는 앞의 두 항을 더해 다음 항을 만드는 수열의 이름은?","acceptedAnswer":{"@type":"Answer","text":"피보나치 수열 / 피보나치수열 / fibonacci / 피보나치 — 해설: 피보나치 수열은 보통 0, 1 또는 1, 1에서 시작해 앞의 두 항을 더해 다음 항을 만듭니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원의 둘레와 지름의 비를 나타내는 상수의 이름은? (기호 말고 이름으로)","acceptedAnswer":{"@type":"Answer","text":"원주율 / 파이 / pi / 원 주율 — 해설: 원주율(파이, π)은 원의 둘레를 지름으로 나눈 값으로 약 3.14159입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"두 유리수를 더한 결과는 항상 유리수다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 유리수는 덧셈에 대해 닫혀 있어, 두 유리수의 합은 항상 유리수입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정사각형은 직사각형에 포함되지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 정사각형은 네 각이 모두 직각이므로 직사각형의 특수한 경우입니다. 동시에 네 변이 같아 마름모이기도 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1부터 10까지의 자연수를 모두 더하면 얼마일까요? (1) 55 (2) 45 (3) 50 (4) 60","acceptedAnswer":{"@type":"Answer","text":"1. 55 — 해설: 1부터 10까지의 합은 (1+10)×10÷2=55입니다. 가우스의 방법으로 쉽게 구할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정삼각형의 한 내각의 크기는 60도다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 정삼각형은 세 내각이 모두 같으므로 한 내각은 180도를 3으로 나눈 60도입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"무리수와 무리수를 더하면 그 결과는 항상 무리수다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: √2와 -√2를 더하면 0(유리수)이 되듯, 무리수끼리의 합이 유리수가 될 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"분수의 분모와 분자를 공약수로 나누어 간단하게 만드는 것을 무엇이라고 하나요?","acceptedAnswer":{"@type":"Answer","text":"약분 — 해설: 약분은 분모와 분자를 공약수로 나누어 분수를 간단히 하는 것으로, 최대공약수로 나누면 기약분수가 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세 변의 길이가 각각 2, 3, 7인 삼각형을 만들 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 삼각형은 두 변의 길이의 합이 나머지 한 변보다 커야 합니다. 2+3=5로 7보다 작으므로 삼각형이 되지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원의 넓이는 반지름의 제곱에 원주율을 곱하여 구한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 원의 넓이는 πr²로, 반지름의 제곱에 원주율을 곱해 구합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"2의 10제곱(2^10)은 얼마일까요? (1) 2048 (2) 1024 (3) 512 (4) 1000","acceptedAnswer":{"@type":"Answer","text":"2. 1024 — 해설: 2를 열 번 곱하면 1024입니다. 컴퓨터에서 1KiB를 1024바이트로 잡는 것도 여기서 나옵니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1부터 6까지의 눈이 하나씩 있는 주사위 두 개를 구별하여 던질 때, 나올 수 있는 눈의 순서쌍은 모두 36가지다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 각 주사위는 6가지 눈이 나올 수 있으므로 순서를 고려하면 6×6=36가지 경우가 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"공정한 동전을 각 시행이 독립이 되도록 던질 때, 앞면이 세 번 연속 나왔다면 다음번에 뒷면이 나올 확률은 2분의 1보다 커진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 공정한 동전의 각 시행이 독립이면 이전 결과와 관계없이 다음에 뒷면이 나올 확률은 2분의 1입니다. 앞면이 이어졌다는 이유로 뒷면이 더 잘 나올 것이라고 생각하면 안 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"자료에서 가장 자주 나타나는 값을 뜻하는 통계 용어는 무엇일까요?","acceptedAnswer":{"@type":"Answer","text":"최빈값 / 최빈치 / mode — 해설: 최빈값은 자료 중 가장 여러 번 나타나는 값으로, 평균·중앙값과 함께 대푯값으로 쓰입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"서로소인 두 자연수는 1 이외의 공약수를 가지지 않는다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 서로소는 최대공약수가 1인 두 수의 관계로, 1 외의 공약수가 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"이차방정식은 실수 범위에서 언제나 서로 다른 두 개의 해를 가진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 판별식이 0이면 중근 하나만 가지고, 0보다 작으면 실수 해가 없습니다. 항상 두 해를 갖는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소수 0.25를 분수로 나타내면 무엇일까요? (1) 2분의 1 (2) 3분의 1 (3) 4분의 1 (4) 5분의 2","acceptedAnswer":{"@type":"Answer","text":"3. 4분의 1 — 해설: 0.25는 100분의 25이므로 약분하면 4분의 1입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"이등변삼각형에서 두 밑각의 크기는 서로 같다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 이등변삼각형은 길이가 같은 두 변의 맞은편에 있는 두 밑각의 크기가 같습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정육면체의 면의 개수는 8개다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 정육면체의 면은 6개입니다. 8은 꼭짓점의 수이고, 모서리는 12개입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"둘 이상의 양의 자연수의 공통인 양의 배수 가운데 가장 작은 수를 무엇이라고 하나요?","acceptedAnswer":{"@type":"Answer","text":"최소공배수 / 최소 공배수 / lcm — 해설: 최소공배수는 공통인 양의 배수 중 가장 작은 수로, 분모가 다른 분수의 통분 등에 쓰입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"음수에 음수를 곱하면 결과는 양수다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 부호가 같은 두 수의 곱은 양수이므로, 음수 곱하기 음수는 양수가 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"평균은 언제나 자료에 실제로 있는 값 중 하나와 일치한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 평균은 자료의 합을 개수로 나눈 값이라 실제 자료에 없는 값이 될 수 있습니다. 예를 들어 1과 2의 평균은 1.5입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"연속하는 두 자연수의 합은 항상 어떤 수가 될까요? (1) 소수 (2) 제곱수 (3) 짝수 (4) 홀수","acceptedAnswer":{"@type":"Answer","text":"4. 홀수 — 해설: 연속한 두 자연수의 합은 n+(n+1)=2n+1 꼴이므로 항상 홀수입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"수치 자료의 중앙값은 크기 순으로 나열했을 때, 자료가 홀수 개면 가운데 값이고 짝수 개면 가운데 두 값의 평균이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 중앙값은 정렬한 자료에서 홀수 개일 때 가운데 값, 짝수 개일 때 가운데 두 값의 산술평균으로 구합니다. 일반적으로 극단값의 영향을 산술평균보다 덜 받습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"√2는 두 정수의 비(분수)로 나타낼 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: √2는 무리수이므로 두 정수의 비로 나타낼 수 없습니다. 귀류법으로 증명되는 대표적인 사실입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원의 중심각에 대응하는 호의 길이를 반지름으로 나눈 수로 각의 크기를 나타낼 때 사용하는 단위는 무엇일까요?","acceptedAnswer":{"@type":"Answer","text":"라디안 / radian / rad — 해설: 라디안(rad)은 각의 단위입니다. 호의 길이가 반지름과 같을 때 중심각은 1라디안이고, 180도는 π라디안입니다. 라디안을 단위로 각을 나타내는 방법을 호도법이라고 합니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">일반 상식</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.general-knowledge.math-concepts">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.general-knowledge.math-concepts">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.general-knowledge.math-concepts">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.general-knowledge.math-concepts.swiq" download="seed.ko.general-knowledge.math-concepts.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.general-knowledge.math-concepts.json" download="seed.ko.general-knowledge.math-concepts.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 소수(prime number)는 1과 자기 자신만을 약수로 가지는 1보다 큰 자연수다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 소수는 1과 자기 자신 외에 약수가 없는 1보다 큰 자연수입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 원주율 π는 순환하지 않는 무리수로, 소수점 아래가 무한히 이어진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> π는 무리수이자 초월수로, 소수 표현이 순환하지 않고 무한히 계속됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 직각삼각형에서 빗변의 제곱은 나머지 두 변의 제곱의 합과 같다(피타고라스 정리).</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 피타고라스 정리는 직각삼각형에서 a²+b²=c²(c는 빗변)이 성립함을 말합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 0은 짝수다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 0은 2로 나누어떨어지므로 짝수로 분류됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 확률은 0 이상 1 이하의 값을 가지며, 반드시 일어나는 사건의 확률은 1이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 확률은 0과 1 사이의 값이며, 확실히 일어나는 사건의 확률은 1입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 두 홀수를 더하면 항상 홀수가 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 홀수+홀수는 항상 짝수입니다(예: 3+5=8). 결과는 홀수가 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 모든 소수는 홀수이며, 짝수인 소수는 존재하지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 2는 유일한 짝수 소수입니다. 따라서 &#x27;모든 소수가 홀수&#x27;라는 진술은 거짓입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정n각형의 내각의 합은 (n-2)×180도이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 볼록 다각형의 내각의 합은 (n-2)×180도로 계산됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 다음 중 소수가 아닌 것은?</p><ol class="clist-choices"><li>11</li><li>13</li><li>9</li><li>7</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 9</p><p class="clist-expl"><b>해설</b> 9는 3×3이므로 소수가 아닙니다. 7, 11, 13은 소수입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 직각삼각형에서 직각을 이루는 두 변의 길이가 각각 3과 4일 때 빗변의 길이는?</p><ol class="clist-choices"><li>6</li><li>7</li><li>12</li><li>5</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 5</p><p class="clist-expl"><b>해설</b> 3²+4²=25이므로 빗변은 √25=5입니다(피타고라스 정리).</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">주관식</span> 1, 1, 2, 3, 5, 8, 13처럼 처음 두 항이 1이고, 그 뒤에는 앞의 두 항을 더해 다음 항을 만드는 수열의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 피보나치 수열 <span class="also">(함께 인정: 피보나치수열, fibonacci, 피보나치)</span></p><p class="clist-expl"><b>해설</b> 피보나치 수열은 보통 0, 1 또는 1, 1에서 시작해 앞의 두 항을 더해 다음 항을 만듭니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">주관식</span> 원의 둘레와 지름의 비를 나타내는 상수의 이름은? (기호 말고 이름으로)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 원주율 <span class="also">(함께 인정: 파이, pi, 원 주율)</span></p><p class="clist-expl"><b>해설</b> 원주율(파이, π)은 원의 둘레를 지름으로 나눈 값으로 약 3.14159입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 두 유리수를 더한 결과는 항상 유리수다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 유리수는 덧셈에 대해 닫혀 있어, 두 유리수의 합은 항상 유리수입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정사각형은 직사각형에 포함되지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 정사각형은 네 각이 모두 직각이므로 직사각형의 특수한 경우입니다. 동시에 네 변이 같아 마름모이기도 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 1부터 10까지의 자연수를 모두 더하면 얼마일까요?</p><ol class="clist-choices"><li>55</li><li>45</li><li>50</li><li>60</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 55</p><p class="clist-expl"><b>해설</b> 1부터 10까지의 합은 (1+10)×10÷2=55입니다. 가우스의 방법으로 쉽게 구할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정삼각형의 한 내각의 크기는 60도다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 정삼각형은 세 내각이 모두 같으므로 한 내각은 180도를 3으로 나눈 60도입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 무리수와 무리수를 더하면 그 결과는 항상 무리수다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> √2와 -√2를 더하면 0(유리수)이 되듯, 무리수끼리의 합이 유리수가 될 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">주관식</span> 분수의 분모와 분자를 공약수로 나누어 간단하게 만드는 것을 무엇이라고 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 약분</p><p class="clist-expl"><b>해설</b> 약분은 분모와 분자를 공약수로 나누어 분수를 간단히 하는 것으로, 최대공약수로 나누면 기약분수가 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 세 변의 길이가 각각 2, 3, 7인 삼각형을 만들 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 삼각형은 두 변의 길이의 합이 나머지 한 변보다 커야 합니다. 2+3=5로 7보다 작으므로 삼각형이 되지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 원의 넓이는 반지름의 제곱에 원주율을 곱하여 구한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 원의 넓이는 πr²로, 반지름의 제곱에 원주율을 곱해 구합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 2의 10제곱(2^10)은 얼마일까요?</p><ol class="clist-choices"><li>2048</li><li>1024</li><li>512</li><li>1000</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 1024</p><p class="clist-expl"><b>해설</b> 2를 열 번 곱하면 1024입니다. 컴퓨터에서 1KiB를 1024바이트로 잡는 것도 여기서 나옵니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 1부터 6까지의 눈이 하나씩 있는 주사위 두 개를 구별하여 던질 때, 나올 수 있는 눈의 순서쌍은 모두 36가지다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 각 주사위는 6가지 눈이 나올 수 있으므로 순서를 고려하면 6×6=36가지 경우가 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 공정한 동전을 각 시행이 독립이 되도록 던질 때, 앞면이 세 번 연속 나왔다면 다음번에 뒷면이 나올 확률은 2분의 1보다 커진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 공정한 동전의 각 시행이 독립이면 이전 결과와 관계없이 다음에 뒷면이 나올 확률은 2분의 1입니다. 앞면이 이어졌다는 이유로 뒷면이 더 잘 나올 것이라고 생각하면 안 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">주관식</span> 자료에서 가장 자주 나타나는 값을 뜻하는 통계 용어는 무엇일까요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 최빈값 <span class="also">(함께 인정: 최빈치, mode)</span></p><p class="clist-expl"><b>해설</b> 최빈값은 자료 중 가장 여러 번 나타나는 값으로, 평균·중앙값과 함께 대푯값으로 쓰입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 서로소인 두 자연수는 1 이외의 공약수를 가지지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 서로소는 최대공약수가 1인 두 수의 관계로, 1 외의 공약수가 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 이차방정식은 실수 범위에서 언제나 서로 다른 두 개의 해를 가진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 판별식이 0이면 중근 하나만 가지고, 0보다 작으면 실수 해가 없습니다. 항상 두 해를 갖는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 소수 0.25를 분수로 나타내면 무엇일까요?</p><ol class="clist-choices"><li>2분의 1</li><li>3분의 1</li><li>4분의 1</li><li>5분의 2</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 4분의 1</p><p class="clist-expl"><b>해설</b> 0.25는 100분의 25이므로 약분하면 4분의 1입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 이등변삼각형에서 두 밑각의 크기는 서로 같다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 이등변삼각형은 길이가 같은 두 변의 맞은편에 있는 두 밑각의 크기가 같습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정육면체의 면의 개수는 8개다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 정육면체의 면은 6개입니다. 8은 꼭짓점의 수이고, 모서리는 12개입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">주관식</span> 둘 이상의 양의 자연수의 공통인 양의 배수 가운데 가장 작은 수를 무엇이라고 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 최소공배수 <span class="also">(함께 인정: 최소 공배수, lcm)</span></p><p class="clist-expl"><b>해설</b> 최소공배수는 공통인 양의 배수 중 가장 작은 수로, 분모가 다른 분수의 통분 등에 쓰입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 음수에 음수를 곱하면 결과는 양수다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 부호가 같은 두 수의 곱은 양수이므로, 음수 곱하기 음수는 양수가 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 평균은 언제나 자료에 실제로 있는 값 중 하나와 일치한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 평균은 자료의 합을 개수로 나눈 값이라 실제 자료에 없는 값이 될 수 있습니다. 예를 들어 1과 2의 평균은 1.5입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 연속하는 두 자연수의 합은 항상 어떤 수가 될까요?</p><ol class="clist-choices"><li>소수</li><li>제곱수</li><li>짝수</li><li>홀수</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 홀수</p><p class="clist-expl"><b>해설</b> 연속한 두 자연수의 합은 n+(n+1)=2n+1 꼴이므로 항상 홀수입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 수치 자료의 중앙값은 크기 순으로 나열했을 때, 자료가 홀수 개면 가운데 값이고 짝수 개면 가운데 두 값의 평균이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 중앙값은 정렬한 자료에서 홀수 개일 때 가운데 값, 짝수 개일 때 가운데 두 값의 산술평균으로 구합니다. 일반적으로 극단값의 영향을 산술평균보다 덜 받습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> √2는 두 정수의 비(분수)로 나타낼 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> √2는 무리수이므로 두 정수의 비로 나타낼 수 없습니다. 귀류법으로 증명되는 대표적인 사실입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">주관식</span> 원의 중심각에 대응하는 호의 길이를 반지름으로 나눈 수로 각의 크기를 나타낼 때 사용하는 단위는 무엇일까요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 라디안 <span class="also">(함께 인정: radian, rad)</span></p><p class="clist-expl"><b>해설</b> 라디안(rad)은 각의 단위입니다. 호의 길이가 반지름과 같을 때 중심각은 1라디안이고, 180도는 π라디안입니다. 라디안을 단위로 각을 나타내는 방법을 호도법이라고 합니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

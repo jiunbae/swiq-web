@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sports — quiz | Swiq</title>
-<meta name="description" content="Rules and facts about popular sports. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="description" content="Rules and facts about popular sports. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="Sports — quiz | Swiq">
-<meta property="og:description" content="Rules and facts about popular sports. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta property="og:description" content="Rules and facts about popular sports. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.en.sports.sports/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.sports.sports.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sports — quiz | Swiq">
-<meta name="twitter:description" content="Rules and facts about popular sports. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="twitter:description" content="Rules and facts about popular sports. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.sports.sports.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"Sports","description":"Rules and facts about popular sports. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.","url":"https://swiq.jiun.dev/set/seed.en.sports.sports/","inLanguage":"en","about":{"@type":"Thing","name":"Sports"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"A soccer (football) team has 11 players on the field.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Each soccer team fields 11 players, including the goalkeeper."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In basketball, players score by putting the ball through a hoop.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Points are scored by shooting the ball through the opponent's hoop."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Olympic Games are usually held every four years.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The Summer and Winter Olympics are each held every four years."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A marathon is about 42 kilometres long.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The official marathon distance is 42.195 kilometres."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In baseball, three strikes make an out.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A batter is out after three strikes."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Tennis is played with a racket.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Players hit the ball over a net using a racket."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A soccer team has 20 players on the field at once.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A soccer team has 11 players on the field, not 20."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In golf, the player with the highest score wins.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: In golf, the lowest score (fewest strokes) wins."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A basketball is smaller than a golf ball.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A basketball is much larger than a golf ball."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Olympic Games are held every year.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The Olympic Games are held every four years."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In swimming races, athletes ride bicycles.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Swimmers race by swimming; cycling is a separate sport."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A volleyball team has 15 players on the court.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A volleyball team has 6 players on the court."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A basketball team has five players on the court at once.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Each basketball team fields five players on the court at any one time."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Rugby is played with a round ball.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Rugby is played with an oval ball, which makes its bounce hard to predict."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In tennis, a score of zero is called 'love'.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Tennis uses the word 'love' to mean a score of zero, as in '15-love'."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In soccer, a hat-trick means scoring five goals in one game.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A hat-trick means one player scores three goals in a single game."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The FIFA World Cup is held every four years.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The FIFA World Cup, soccer's biggest tournament, takes place every four years."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Tour de France is a famous running race.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The Tour de France is a multi-week cycling race held mainly in France."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In ice hockey, players use sticks to hit a puck.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Ice hockey players use sticks to shoot a flat rubber puck into the opponent's goal."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In basketball, a successful shot from beyond the three-point line is worth two points.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A shot made from beyond the three-point line is worth three points; shots inside the line are worth two."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A boxing match takes place in a ring.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Boxing matches are held in a square platform with ropes called a ring."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Beach volleyball is an event at the Winter Olympics.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Beach volleyball is a Summer Olympic sport; the Winter Olympics feature snow and ice sports."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A standard round of golf has 18 holes.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A full round of golf is played over 18 holes on the course."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In bowling, knocking down all ten pins with one roll is called a spare.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Knocking down all ten pins with the first roll is a strike; a spare uses two rolls."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The butterfly is one of the four main swimming strokes.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Competitive swimming has four main strokes: freestyle, backstroke, breaststroke, and butterfly."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Cricket is played with a puck.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Cricket is played with a hard ball and a bat; a puck is used in ice hockey."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In baseball, a home run allows the batter to run all the bases and score.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A home run, usually hit over the outfield fence, lets the batter and any runners on base score."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Sumo wrestling is a traditional sport of Brazil.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Sumo is the traditional national sport of Japan; Brazil is known for football and capoeira."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Table tennis is also known as ping-pong.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Table tennis is commonly called ping-pong, after the sound of the ball on the table and paddles."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In American football, a touchdown is worth one point.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A touchdown is worth six points, with the chance to add extra points afterward."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"A triathlon combines swimming, cycling, and running.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: A triathlon is a single race made up of three stages: swimming, cycling, and running."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Badminton is played with a heavy metal ball.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Badminton is played with a light feathered (or plastic) shuttlecock, not a ball."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In soccer, the goalkeeper is the only player allowed to handle the ball during open play.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Only the goalkeeper may use their hands, and only inside their own penalty area."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In tennis, the ball may bounce twice before a player returns it.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: A player loses the point if the ball bounces twice on their side; it must be returned after at most one bounce."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Fencing is a sport of sword fighting.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Fencing is an Olympic combat sport in which athletes duel with blunted swords such as the foil, épée, and sabre."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The 100-metre sprint is a long-distance running event.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The 100-metre race is the shortest outdoor sprint; long-distance events include the 5,000 metres and beyond."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"How often are the Summer Olympic Games held? (1) Every three years (2) Every five years (3) Every four years (4) Every two years","acceptedAnswer":{"@type":"Answer","text":"3. Every four years — Explanation: The Summer Games follow a four-year Olympiad."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In which sport would you perform a slam dunk? (1) Volleyball (2) Handball (3) Tennis (4) Basketball","acceptedAnswer":{"@type":"Answer","text":"4. Basketball — Explanation: A dunk is scored by pushing the ball down through the basketball hoop."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"How many players are on a volleyball team on court? (1) Six (2) Five (3) Seven (4) Nine","acceptedAnswer":{"@type":"Answer","text":"1. Six — Explanation: Each side fields six players."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which country has won the most FIFA World Cups? (1) Argentina (2) Brazil (3) Germany (4) Italy","acceptedAnswer":{"@type":"Answer","text":"2. Brazil — Explanation: Brazil has won five times: 1958, 1962, 1970, 1994 and 2002."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In tennis, what is a score of zero called? (1) Duck (2) Blank (3) Love (4) Nil","acceptedAnswer":{"@type":"Answer","text":"3. Love — Explanation: Zero is called love in tennis scoring."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which sport is played at Wimbledon? (1) Golf (2) Cricket (3) Rugby (4) Tennis","acceptedAnswer":{"@type":"Answer","text":"4. Tennis — Explanation: Wimbledon is the oldest tennis tournament in the world."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"How many players are on a basketball team on court?","acceptedAnswer":{"@type":"Answer","text":"5 / five — Explanation: Each side fields five players."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In which sport is the Tour de France contested?","acceptedAnswer":{"@type":"Answer","text":"cycling / road cycling / bicycle racing — Explanation: The Tour de France is a three-week road cycling race."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"How many rings are on the Olympic flag?","acceptedAnswer":{"@type":"Answer","text":"5 / five — Explanation: Five interlocking rings represent the five inhabited continents."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the maximum break in snooker?","acceptedAnswer":{"@type":"Answer","text":"147 — Explanation: A 147 comes from fifteen reds each followed by a black, then all the colours."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"In which country did judo originate?","acceptedAnswer":{"@type":"Answer","text":"Japan — Explanation: Jigoro Kano founded judo in Japan in 1882."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"How many holes are played in a standard round of golf?","acceptedAnswer":{"@type":"Answer","text":"18 / eighteen — Explanation: A full round is 18 holes."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/?lang=en">← All sets</a>
   <span class="cat-badge">Sports</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">If the app is installed, ‘Open in the app’ opens this set directly.</p>
     <div class="tf-line">
       <span>Don’t have the app yet?</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">Get it on App Store</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.en.sports.sports">Get it on App Store</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>43 more cards are in the app. If you have it, the button below opens this set; after installing, come back to this page and tap it again.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.en.sports.sports">Open this set in the app</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">Get it on App Store</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.en.sports.sports">Get it on App Store</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">Looks like the app isn&#x27;t installed. Get it on App Store, then come back and tap again.</p>
     </div>
-    <p class="lock">Answers &amp; explanations are not in this page; they load only when you answer. View the full content in the app or download files.</p>
+    <p class="lock">Every card&#x27;s answer and explanation is under &#x27;All cards&#x27; below. The same content is in the download files, which open in the app.</p>
     <p class="dl-line">Files:
       <a href="seed.en.sports.sports.swiq" download="seed.en.sports.sports.swiq">Download .swiq</a> ·
       <a href="seed.en.sports.sports.json" download="seed.en.sports.sports.json">Download .json</a> ·
       <a href="/format/">Format</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">All 48 cards</h2>
+    <p class="sub">Tap a card to show its answer.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> A soccer (football) team has 11 players on the field.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Each soccer team fields 11 players, including the goalkeeper.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> In basketball, players score by putting the ball through a hoop.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Points are scored by shooting the ball through the opponent&#x27;s hoop.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Olympic Games are usually held every four years.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The Summer and Winter Olympics are each held every four years.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> A marathon is about 42 kilometres long.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The official marathon distance is 42.195 kilometres.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> In baseball, three strikes make an out.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A batter is out after three strikes.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> Tennis is played with a racket.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Players hit the ball over a net using a racket.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> A soccer team has 20 players on the field at once.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A soccer team has 11 players on the field, not 20.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> In golf, the player with the highest score wins.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> In golf, the lowest score (fewest strokes) wins.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> A basketball is smaller than a golf ball.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A basketball is much larger than a golf ball.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Olympic Games are held every year.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The Olympic Games are held every four years.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> In swimming races, athletes ride bicycles.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Swimmers race by swimming; cycling is a separate sport.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> A volleyball team has 15 players on the court.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A volleyball team has 6 players on the court.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> A basketball team has five players on the court at once.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Each basketball team fields five players on the court at any one time.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> Rugby is played with a round ball.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Rugby is played with an oval ball, which makes its bounce hard to predict.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> In tennis, a score of zero is called &#x27;love&#x27;.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Tennis uses the word &#x27;love&#x27; to mean a score of zero, as in &#x27;15-love&#x27;.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> In soccer, a hat-trick means scoring five goals in one game.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A hat-trick means one player scores three goals in a single game.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> The FIFA World Cup is held every four years.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The FIFA World Cup, soccer&#x27;s biggest tournament, takes place every four years.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Tour de France is a famous running race.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The Tour de France is a multi-week cycling race held mainly in France.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> In ice hockey, players use sticks to hit a puck.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Ice hockey players use sticks to shoot a flat rubber puck into the opponent&#x27;s goal.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> In basketball, a successful shot from beyond the three-point line is worth two points.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A shot made from beyond the three-point line is worth three points; shots inside the line are worth two.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> A boxing match takes place in a ring.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Boxing matches are held in a square platform with ropes called a ring.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> Beach volleyball is an event at the Winter Olympics.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Beach volleyball is a Summer Olympic sport; the Winter Olympics feature snow and ice sports.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> A standard round of golf has 18 holes.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A full round of golf is played over 18 holes on the course.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> In bowling, knocking down all ten pins with one roll is called a spare.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Knocking down all ten pins with the first roll is a strike; a spare uses two rolls.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> The butterfly is one of the four main swimming strokes.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Competitive swimming has four main strokes: freestyle, backstroke, breaststroke, and butterfly.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> Cricket is played with a puck.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Cricket is played with a hard ball and a bat; a puck is used in ice hockey.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> In baseball, a home run allows the batter to run all the bases and score.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A home run, usually hit over the outfield fence, lets the batter and any runners on base score.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> Sumo wrestling is a traditional sport of Brazil.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Sumo is the traditional national sport of Japan; Brazil is known for football and capoeira.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> Table tennis is also known as ping-pong.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Table tennis is commonly called ping-pong, after the sound of the ball on the table and paddles.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> In American football, a touchdown is worth one point.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A touchdown is worth six points, with the chance to add extra points afterward.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> A triathlon combines swimming, cycling, and running.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> A triathlon is a single race made up of three stages: swimming, cycling, and running.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> Badminton is played with a heavy metal ball.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Badminton is played with a light feathered (or plastic) shuttlecock, not a ball.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> In soccer, the goalkeeper is the only player allowed to handle the ball during open play.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Only the goalkeeper may use their hands, and only inside their own penalty area.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> In tennis, the ball may bounce twice before a player returns it.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> A player loses the point if the ball bounces twice on their side; it must be returned after at most one bounce.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> Fencing is a sport of sword fighting.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Fencing is an Olympic combat sport in which athletes duel with blunted swords such as the foil, épée, and sabre.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> The 100-metre sprint is a long-distance running event.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The 100-metre race is the shortest outdoor sprint; long-distance events include the 5,000 metres and beyond.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> How often are the Summer Olympic Games held?</p><ol class="clist-choices"><li>Every three years</li><li>Every five years</li><li>Every four years</li><li>Every two years</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 3. Every four years</p><p class="clist-expl"><b>Explanation</b> The Summer Games follow a four-year Olympiad.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> In which sport would you perform a slam dunk?</p><ol class="clist-choices"><li>Volleyball</li><li>Handball</li><li>Tennis</li><li>Basketball</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4. Basketball</p><p class="clist-expl"><b>Explanation</b> A dunk is scored by pushing the ball down through the basketball hoop.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> How many players are on a volleyball team on court?</p><ol class="clist-choices"><li>Six</li><li>Five</li><li>Seven</li><li>Nine</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 1. Six</p><p class="clist-expl"><b>Explanation</b> Each side fields six players.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which country has won the most FIFA World Cups?</p><ol class="clist-choices"><li>Argentina</li><li>Brazil</li><li>Germany</li><li>Italy</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 2. Brazil</p><p class="clist-expl"><b>Explanation</b> Brazil has won five times: 1958, 1962, 1970, 1994 and 2002.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> In tennis, what is a score of zero called?</p><ol class="clist-choices"><li>Duck</li><li>Blank</li><li>Love</li><li>Nil</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 3. Love</p><p class="clist-expl"><b>Explanation</b> Zero is called love in tennis scoring.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which sport is played at Wimbledon?</p><ol class="clist-choices"><li>Golf</li><li>Cricket</li><li>Rugby</li><li>Tennis</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4. Tennis</p><p class="clist-expl"><b>Explanation</b> Wimbledon is the oldest tennis tournament in the world.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">Short answer</span> How many players are on a basketball team on court?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 5 <span class="also">(also accepted: five)</span></p><p class="clist-expl"><b>Explanation</b> Each side fields five players.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">Short answer</span> In which sport is the Tour de France contested?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> cycling <span class="also">(also accepted: road cycling, bicycle racing)</span></p><p class="clist-expl"><b>Explanation</b> The Tour de France is a three-week road cycling race.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">Short answer</span> How many rings are on the Olympic flag?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 5 <span class="also">(also accepted: five)</span></p><p class="clist-expl"><b>Explanation</b> Five interlocking rings represent the five inhabited continents.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the maximum break in snooker?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 147</p><p class="clist-expl"><b>Explanation</b> A 147 comes from fifteen reds each followed by a black, then all the colours.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">Short answer</span> In which country did judo originate?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Japan</p><p class="clist-expl"><b>Explanation</b> Jigoro Kano founded judo in Japan in 1882.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">Short answer</span> How many holes are played in a standard round of golf?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 18 <span class="also">(also accepted: eighteen)</span></p><p class="clist-expl"><b>Explanation</b> A full round is 18 holes.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="Content review">
     <h2>Content review</h2>

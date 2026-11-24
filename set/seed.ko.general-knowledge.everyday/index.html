@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>생활 안전 상식 퀴즈 | Swiq</title>
-<meta name="description" content="일상과 안전에 필요한 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="일상과 안전에 필요한 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="생활 안전 상식 퀴즈 | Swiq">
-<meta property="og:description" content="일상과 안전에 필요한 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="일상과 안전에 필요한 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.general-knowledge.everyday/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.general-knowledge.everyday.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="생활 안전 상식 퀴즈 | Swiq">
-<meta name="twitter:description" content="일상과 안전에 필요한 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="일상과 안전에 필요한 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.general-knowledge.everyday.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"생활 안전 상식","description":"일상과 안전에 필요한 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.general-knowledge.everyday/","inLanguage":"ko","about":{"@type":"Thing","name":"일반 상식"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"신호등의 빨간불은 멈추라는 신호다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 빨간불은 정지 신호로, 차와 사람 모두 멈춰야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"119는 화재 신고와 구조·구급 요청을 받는 번호다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 119는 소방·구조·구급 관련 긴급 신고 전화번호입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"비상구를 나타내는 표지는 보통 초록색으로 되어 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 비상구 유도 표지는 국제적으로 초록색 바탕에 흰 그림으로 표시합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"냉장고의 냉동실은 냉장실보다 온도가 낮다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 냉동실은 음식을 얼려 보관하기 위해 냉장실보다 훨씬 낮은 온도로 유지됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"우리나라에서 선거권은 만 18세부터 주어진다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 공직선거법 개정에 따라 2020년부터 만 18세 이상에게 선거권이 주어집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"가스 냄새가 나면 불을 켜지 말고 창문을 열어 환기해야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 가스가 새는 상황에서 불이나 스파크는 폭발 위험이 있으므로, 밸브를 잠그고 환기해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"긴급한 범죄 신고 전화번호는 114다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 범죄 신고는 112입니다. 114는 전화번호 안내 서비스입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소화기는 불이 난 곳에서 멀리 떨어져 허공 위쪽으로 뿌려야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 소화기는 불길의 아랫부분(불의 밑)을 향해 가까이서 뿌려야 효과가 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"젖은 손으로 전기 플러그를 꽂아도 안전하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 젖은 손은 전기가 잘 통해 감전 위험이 크므로, 반드시 물기를 닦고 다뤄야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"지진이 나면 엘리베이터를 타고 빠르게 대피하는 것이 가장 안전하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 지진 시에는 엘리베이터가 멈춰 갇힐 수 있으므로 계단을 이용해 대피해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세제는 많이 넣을수록 세탁이 항상 더 잘 된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 세제를 지나치게 많이 넣으면 잔여물이 남아 오히려 헹굼이 어려워집니다. 정량을 지켜야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"유통기한과 소비기한은 완전히 같은 말이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 유통기한은 판매가 허용되는 기한, 소비기한은 먹어도 되는 기한으로, 소비기한이 대체로 더 깁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"심폐소생술을 할 때 가슴압박은 분당 100~120회 속도로 하는 것이 권장된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 성인 심폐소생술의 가슴압박은 분당 100~120회 속도, 약 5cm 깊이로 하는 것이 권장됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"화상을 입으면 얼음을 환부에 직접 대어 빠르게 식히는 것이 가장 좋다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 얼음을 직접 대면 피부 조직이 손상될 수 있습니다. 흐르는 시원한 물로 10분 이상 식히는 것이 올바른 처치입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"콘센트 하나에 전열 기구 여러 개를 문어발식으로 연결하면 화재 위험이 커진다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 허용 전력을 초과하면 과열로 불이 날 수 있으므로 전열 기구는 한 콘센트에 몰아 꽂지 말아야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"감기는 항생제를 먹어야 빨리 낫는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 감기는 대부분 바이러스가 원인이라 세균을 잡는 항생제는 효과가 없습니다. 휴식과 수분 섭취가 기본입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"자동차 뒷좌석에 탄 사람도 안전띠를 매야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 우리나라는 전 좌석 안전띠 착용이 의무이며, 뒷좌석 안전띠도 사고 시 큰 부상을 막아 줍니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"코피가 나면 고개를 뒤로 젖히고 기다리는 것이 올바른 처치다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 고개를 뒤로 젖히면 피가 목으로 넘어갈 수 있습니다. 고개를 약간 숙이고 콧방울 부위를 눌러 지혈해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"야외에서 번개가 칠 때는 키 큰 나무 아래로 피하는 것이 안전하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 키 큰 나무는 벼락이 떨어지기 쉬운 곳입니다. 건물이나 자동차 안으로 대피하는 것이 안전합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"겨울철 빙판길에서는 자동차의 제동 거리가 평소보다 길어진다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 얼어붙은 노면은 타이어와의 마찰이 줄어 제동 거리가 크게 늘어나므로 감속 운전이 필요합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"호우 특보가 내려지면 하천 둔치나 지하차도 통행을 피해야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 폭우 시 하천 둔치와 지하차도는 짧은 시간에 물이 차올라 고립될 수 있는 위험 지역입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"뱀에 물렸을 때는 입으로 독을 빨아내는 것이 가장 좋은 응급처치다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 입으로 독을 빨아내는 것은 효과가 없고 오히려 위험합니다. 물린 부위를 심장보다 낮게 두고 빨리 병원으로 가야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"자동심장충격기(AED)는 의료인이 아닌 일반인도 사용할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: AED는 음성 안내에 따라 일반인도 사용할 수 있도록 만들어졌으며, 심정지 환자의 생존율을 크게 높입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"전자레인지에 금속 그릇을 넣고 작동시켜도 안전하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 금속은 마이크로파를 반사해 불꽃이 튀고 화재로 이어질 수 있으므로 전자레인지에 넣으면 안 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"물에 빠진 사람을 발견하면 곧바로 물에 뛰어들어 구하는 것이 최선이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 함께 위험해질 수 있으므로 먼저 119에 신고하고 튜브나 긴 막대 등 주변 물건을 활용해 구조를 시도해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"먹지 않게 된 약은 약국 등의 폐의약품 수거함에 버리는 것이 원칙이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 약을 변기나 쓰레기통에 버리면 환경을 오염시킬 수 있어, 약국이나 보건소의 폐의약품 수거함에 배출해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"전기로 인한 화재에 물을 뿌리면 감전될 위험이 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 전기 화재에 물을 뿌리면 감전 위험이 있으므로, 먼저 전원을 차단하고 소화기를 사용해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"어린이 보호구역(스쿨존)의 자동차 제한속도는 원칙적으로 시속 50km이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 어린이 보호구역의 제한속도는 원칙적으로 시속 30km입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"일산화탄소는 색과 냄새가 없어 새어 나와도 알아차리기 어렵다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 일산화탄소는 무색무취의 유독 가스이므로, 경보기를 설치하고 난방 기구를 쓸 때 자주 환기하는 것이 중요합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"횡단보도의 초록불이 깜빡이기 시작했다면 뛰어서 건너기 시작해도 안전하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 초록불이 깜빡일 때 건너기 시작하면 도중에 신호가 바뀔 수 있어 위험합니다. 다음 신호를 기다리는 것이 안전합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"불이 나 연기가 차오르면 젖은 수건으로 코와 입을 가리고 몸을 낮춰 대피하는 것이 좋다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 연기는 위쪽부터 차오르고 유독 가스를 포함하므로, 젖은 수건으로 호흡기를 보호하며 낮은 자세로 대피해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"멀미약은 멀미가 시작된 뒤에 먹는 것이 가장 효과적이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 멀미약은 예방 효과가 중심이므로 출발 30분~1시간 전에 미리 복용하는 것이 효과적입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"선풍기를 켜 두고 자면 질식으로 사망한다는 것은 과학적으로 입증된 사실이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 이른바 '선풍기 사망설'은 과학적 근거가 없는 속설입니다. 다만 밀폐된 곳에서 장시간 사용은 피하는 것이 좋습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"상한 음식은 푹 끓여 먹으면 식중독 걱정이 전혀 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 일부 세균이 만든 독소는 열에 강해 끓여도 파괴되지 않으므로, 상한 음식은 먹지 말고 버려야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"저체온증이 의심되는 사람은 젖은 옷을 벗기고 담요 등으로 몸을 따뜻하게 감싸 주는 것이 좋다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 젖은 옷은 체온을 계속 빼앗으므로 벗긴 뒤 마른 담요 등으로 감싸 서서히 체온을 올려야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"약은 종류와 관계없이 우유나 과일 주스와 함께 먹어도 효과에 전혀 영향이 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 일부 약은 우유나 자몽 주스 등과 상호작용해 흡수나 효과가 달라질 수 있으므로, 물과 함께 먹는 것이 원칙입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"화재 시 대피할 때 가장 알맞은 자세는? (1) 엘리베이터를 탄다 (2) 창문을 모두 연다 (3) 몸을 낮추고 이동한다 (4) 똑바로 서서 뛴다","acceptedAnswer":{"@type":"Answer","text":"3. 몸을 낮추고 이동한다 — 해설: 연기는 위로 차오르므로 몸을 낮춰 이동해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"지진이 났을 때 실내에서 먼저 해야 할 일은? (1) 창문 쪽으로 간다 (2) 엘리베이터로 내려간다 (3) 즉시 밖으로 뛰어나간다 (4) 튼튼한 탁자 아래로 몸을 피한다","acceptedAnswer":{"@type":"Answer","text":"4. 튼튼한 탁자 아래로 몸을 피한다 — 해설: 낙하물로부터 몸을 보호한 뒤 흔들림이 멈추면 대피합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"기름으로 난 불에 절대 하면 안 되는 행동은? (1) 물을 붓는다 (2) 뚜껑을 덮는다 (3) 소화기를 쓴다 (4) 가스를 잠근다","acceptedAnswer":{"@type":"Answer","text":"1. 물을 붓는다 — 해설: 물은 기름을 튀게 해 불을 키웁니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"우리나라의 화재·구조·구급 신고 번호는? (1) 111 (2) 119 (3) 112 (4) 110","acceptedAnswer":{"@type":"Answer","text":"2. 119 — 해설: 범죄 신고는 112, 화재·구급은 119입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"냉장고 냉장실의 적정 온도는? (1) 영하 18도 (2) 20도 (3) 0~5도 (4) 10~15도","acceptedAnswer":{"@type":"Answer","text":"3. 0~5도 — 해설: 냉장은 0~5도, 냉동은 영하 18도 이하가 권장됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"감전 사고를 당한 사람을 발견했을 때 먼저 할 일은? (1) 손으로 잡아당긴다 (2) 물을 뿌린다 (3) 흔들어 깨운다 (4) 전원을 차단한다","acceptedAnswer":{"@type":"Answer","text":"4. 전원을 차단한다 — 해설: 전원을 끊지 않고 접촉하면 구조자도 감전됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"우리나라 범죄 신고 전화번호는? (숫자만)","acceptedAnswer":{"@type":"Answer","text":"112 — 해설: 화재·구급은 119입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"소화기 사용 순서에서 가장 먼저 뽑아야 하는 것은?","acceptedAnswer":{"@type":"Answer","text":"안전핀 / 핀 / 안전 핀 — 해설: 안전핀을 뽑고, 노즐을 불 쪽으로 향한 뒤 손잡이를 움켜쥡니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"물이 끓는 온도는 섭씨 몇 도일까요? (숫자만)","acceptedAnswer":{"@type":"Answer","text":"100 / 100도 — 해설: 표준 대기압 기준입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"우리나라 가정용 전기의 표준 전압은 몇 볼트일까요? (숫자만)","acceptedAnswer":{"@type":"Answer","text":"220 / 220V / 220볼트 — 해설: 우리나라 가정용 표준 전압은 220V입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"재활용을 위해 페트병을 버릴 때 반드시 제거해야 하는 것은?","acceptedAnswer":{"@type":"Answer","text":"라벨 / 비닐 라벨 / 상표 — 해설: 라벨과 뚜껑을 분리해야 재활용률이 올라갑니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"심폐소생술에서 가슴 압박을 1분에 몇 회 하는 것이 권장될까요?","acceptedAnswer":{"@type":"Answer","text":"100~120 / 100-120 / 100~120회 / 분당 100~120회 — 해설: 분당 100~120회, 깊이 약 5cm가 권장됩니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">일반 상식</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.general-knowledge.everyday">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.general-knowledge.everyday">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.general-knowledge.everyday">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.general-knowledge.everyday.swiq" download="seed.ko.general-knowledge.everyday.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.general-knowledge.everyday.json" download="seed.ko.general-knowledge.everyday.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 신호등의 빨간불은 멈추라는 신호다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 빨간불은 정지 신호로, 차와 사람 모두 멈춰야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 119는 화재 신고와 구조·구급 요청을 받는 번호다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 119는 소방·구조·구급 관련 긴급 신고 전화번호입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 비상구를 나타내는 표지는 보통 초록색으로 되어 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 비상구 유도 표지는 국제적으로 초록색 바탕에 흰 그림으로 표시합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 냉장고의 냉동실은 냉장실보다 온도가 낮다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 냉동실은 음식을 얼려 보관하기 위해 냉장실보다 훨씬 낮은 온도로 유지됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 우리나라에서 선거권은 만 18세부터 주어진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 공직선거법 개정에 따라 2020년부터 만 18세 이상에게 선거권이 주어집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 가스 냄새가 나면 불을 켜지 말고 창문을 열어 환기해야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 가스가 새는 상황에서 불이나 스파크는 폭발 위험이 있으므로, 밸브를 잠그고 환기해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 긴급한 범죄 신고 전화번호는 114다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 범죄 신고는 112입니다. 114는 전화번호 안내 서비스입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 소화기는 불이 난 곳에서 멀리 떨어져 허공 위쪽으로 뿌려야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 소화기는 불길의 아랫부분(불의 밑)을 향해 가까이서 뿌려야 효과가 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 젖은 손으로 전기 플러그를 꽂아도 안전하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 젖은 손은 전기가 잘 통해 감전 위험이 크므로, 반드시 물기를 닦고 다뤄야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 지진이 나면 엘리베이터를 타고 빠르게 대피하는 것이 가장 안전하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 지진 시에는 엘리베이터가 멈춰 갇힐 수 있으므로 계단을 이용해 대피해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 세제는 많이 넣을수록 세탁이 항상 더 잘 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 세제를 지나치게 많이 넣으면 잔여물이 남아 오히려 헹굼이 어려워집니다. 정량을 지켜야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 유통기한과 소비기한은 완전히 같은 말이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 유통기한은 판매가 허용되는 기한, 소비기한은 먹어도 되는 기한으로, 소비기한이 대체로 더 깁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 심폐소생술을 할 때 가슴압박은 분당 100~120회 속도로 하는 것이 권장된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 성인 심폐소생술의 가슴압박은 분당 100~120회 속도, 약 5cm 깊이로 하는 것이 권장됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 화상을 입으면 얼음을 환부에 직접 대어 빠르게 식히는 것이 가장 좋다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 얼음을 직접 대면 피부 조직이 손상될 수 있습니다. 흐르는 시원한 물로 10분 이상 식히는 것이 올바른 처치입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 콘센트 하나에 전열 기구 여러 개를 문어발식으로 연결하면 화재 위험이 커진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 허용 전력을 초과하면 과열로 불이 날 수 있으므로 전열 기구는 한 콘센트에 몰아 꽂지 말아야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 감기는 항생제를 먹어야 빨리 낫는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 감기는 대부분 바이러스가 원인이라 세균을 잡는 항생제는 효과가 없습니다. 휴식과 수분 섭취가 기본입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 자동차 뒷좌석에 탄 사람도 안전띠를 매야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 우리나라는 전 좌석 안전띠 착용이 의무이며, 뒷좌석 안전띠도 사고 시 큰 부상을 막아 줍니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 코피가 나면 고개를 뒤로 젖히고 기다리는 것이 올바른 처치다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 고개를 뒤로 젖히면 피가 목으로 넘어갈 수 있습니다. 고개를 약간 숙이고 콧방울 부위를 눌러 지혈해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 야외에서 번개가 칠 때는 키 큰 나무 아래로 피하는 것이 안전하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 키 큰 나무는 벼락이 떨어지기 쉬운 곳입니다. 건물이나 자동차 안으로 대피하는 것이 안전합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 겨울철 빙판길에서는 자동차의 제동 거리가 평소보다 길어진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 얼어붙은 노면은 타이어와의 마찰이 줄어 제동 거리가 크게 늘어나므로 감속 운전이 필요합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 호우 특보가 내려지면 하천 둔치나 지하차도 통행을 피해야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 폭우 시 하천 둔치와 지하차도는 짧은 시간에 물이 차올라 고립될 수 있는 위험 지역입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 뱀에 물렸을 때는 입으로 독을 빨아내는 것이 가장 좋은 응급처치다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 입으로 독을 빨아내는 것은 효과가 없고 오히려 위험합니다. 물린 부위를 심장보다 낮게 두고 빨리 병원으로 가야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 자동심장충격기(AED)는 의료인이 아닌 일반인도 사용할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> AED는 음성 안내에 따라 일반인도 사용할 수 있도록 만들어졌으며, 심정지 환자의 생존율을 크게 높입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 전자레인지에 금속 그릇을 넣고 작동시켜도 안전하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 금속은 마이크로파를 반사해 불꽃이 튀고 화재로 이어질 수 있으므로 전자레인지에 넣으면 안 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 물에 빠진 사람을 발견하면 곧바로 물에 뛰어들어 구하는 것이 최선이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 함께 위험해질 수 있으므로 먼저 119에 신고하고 튜브나 긴 막대 등 주변 물건을 활용해 구조를 시도해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 먹지 않게 된 약은 약국 등의 폐의약품 수거함에 버리는 것이 원칙이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 약을 변기나 쓰레기통에 버리면 환경을 오염시킬 수 있어, 약국이나 보건소의 폐의약품 수거함에 배출해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 전기로 인한 화재에 물을 뿌리면 감전될 위험이 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 전기 화재에 물을 뿌리면 감전 위험이 있으므로, 먼저 전원을 차단하고 소화기를 사용해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 어린이 보호구역(스쿨존)의 자동차 제한속도는 원칙적으로 시속 50km이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 어린이 보호구역의 제한속도는 원칙적으로 시속 30km입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 일산화탄소는 색과 냄새가 없어 새어 나와도 알아차리기 어렵다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 일산화탄소는 무색무취의 유독 가스이므로, 경보기를 설치하고 난방 기구를 쓸 때 자주 환기하는 것이 중요합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 횡단보도의 초록불이 깜빡이기 시작했다면 뛰어서 건너기 시작해도 안전하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 초록불이 깜빡일 때 건너기 시작하면 도중에 신호가 바뀔 수 있어 위험합니다. 다음 신호를 기다리는 것이 안전합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 불이 나 연기가 차오르면 젖은 수건으로 코와 입을 가리고 몸을 낮춰 대피하는 것이 좋다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 연기는 위쪽부터 차오르고 유독 가스를 포함하므로, 젖은 수건으로 호흡기를 보호하며 낮은 자세로 대피해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 멀미약은 멀미가 시작된 뒤에 먹는 것이 가장 효과적이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 멀미약은 예방 효과가 중심이므로 출발 30분~1시간 전에 미리 복용하는 것이 효과적입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 선풍기를 켜 두고 자면 질식으로 사망한다는 것은 과학적으로 입증된 사실이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 이른바 &#x27;선풍기 사망설&#x27;은 과학적 근거가 없는 속설입니다. 다만 밀폐된 곳에서 장시간 사용은 피하는 것이 좋습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 상한 음식은 푹 끓여 먹으면 식중독 걱정이 전혀 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 일부 세균이 만든 독소는 열에 강해 끓여도 파괴되지 않으므로, 상한 음식은 먹지 말고 버려야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 저체온증이 의심되는 사람은 젖은 옷을 벗기고 담요 등으로 몸을 따뜻하게 감싸 주는 것이 좋다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 젖은 옷은 체온을 계속 빼앗으므로 벗긴 뒤 마른 담요 등으로 감싸 서서히 체온을 올려야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 약은 종류와 관계없이 우유나 과일 주스와 함께 먹어도 효과에 전혀 영향이 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 일부 약은 우유나 자몽 주스 등과 상호작용해 흡수나 효과가 달라질 수 있으므로, 물과 함께 먹는 것이 원칙입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 화재 시 대피할 때 가장 알맞은 자세는?</p><ol class="clist-choices"><li>엘리베이터를 탄다</li><li>창문을 모두 연다</li><li>몸을 낮추고 이동한다</li><li>똑바로 서서 뛴다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 몸을 낮추고 이동한다</p><p class="clist-expl"><b>해설</b> 연기는 위로 차오르므로 몸을 낮춰 이동해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 지진이 났을 때 실내에서 먼저 해야 할 일은?</p><ol class="clist-choices"><li>창문 쪽으로 간다</li><li>엘리베이터로 내려간다</li><li>즉시 밖으로 뛰어나간다</li><li>튼튼한 탁자 아래로 몸을 피한다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 튼튼한 탁자 아래로 몸을 피한다</p><p class="clist-expl"><b>해설</b> 낙하물로부터 몸을 보호한 뒤 흔들림이 멈추면 대피합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 기름으로 난 불에 절대 하면 안 되는 행동은?</p><ol class="clist-choices"><li>물을 붓는다</li><li>뚜껑을 덮는다</li><li>소화기를 쓴다</li><li>가스를 잠근다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 물을 붓는다</p><p class="clist-expl"><b>해설</b> 물은 기름을 튀게 해 불을 키웁니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 우리나라의 화재·구조·구급 신고 번호는?</p><ol class="clist-choices"><li>111</li><li>119</li><li>112</li><li>110</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 119</p><p class="clist-expl"><b>해설</b> 범죄 신고는 112, 화재·구급은 119입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 냉장고 냉장실의 적정 온도는?</p><ol class="clist-choices"><li>영하 18도</li><li>20도</li><li>0~5도</li><li>10~15도</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 0~5도</p><p class="clist-expl"><b>해설</b> 냉장은 0~5도, 냉동은 영하 18도 이하가 권장됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 감전 사고를 당한 사람을 발견했을 때 먼저 할 일은?</p><ol class="clist-choices"><li>손으로 잡아당긴다</li><li>물을 뿌린다</li><li>흔들어 깨운다</li><li>전원을 차단한다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 전원을 차단한다</p><p class="clist-expl"><b>해설</b> 전원을 끊지 않고 접촉하면 구조자도 감전됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> 우리나라 범죄 신고 전화번호는? (숫자만)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 112</p><p class="clist-expl"><b>해설</b> 화재·구급은 119입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> 소화기 사용 순서에서 가장 먼저 뽑아야 하는 것은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 안전핀 <span class="also">(함께 인정: 핀, 안전 핀)</span></p><p class="clist-expl"><b>해설</b> 안전핀을 뽑고, 노즐을 불 쪽으로 향한 뒤 손잡이를 움켜쥡니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> 물이 끓는 온도는 섭씨 몇 도일까요? (숫자만)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 100 <span class="also">(함께 인정: 100도)</span></p><p class="clist-expl"><b>해설</b> 표준 대기압 기준입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> 우리나라 가정용 전기의 표준 전압은 몇 볼트일까요? (숫자만)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 220 <span class="also">(함께 인정: 220V, 220볼트)</span></p><p class="clist-expl"><b>해설</b> 우리나라 가정용 표준 전압은 220V입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> 재활용을 위해 페트병을 버릴 때 반드시 제거해야 하는 것은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 라벨 <span class="also">(함께 인정: 비닐 라벨, 상표)</span></p><p class="clist-expl"><b>해설</b> 라벨과 뚜껑을 분리해야 재활용률이 올라갑니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> 심폐소생술에서 가슴 압박을 1분에 몇 회 하는 것이 권장될까요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 100~120 <span class="also">(함께 인정: 100-120, 100~120회, 분당 100~120회)</span></p><p class="clist-expl"><b>해설</b> 분당 100~120회, 깊이 약 5cm가 권장됩니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

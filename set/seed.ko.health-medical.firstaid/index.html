@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>응급처치 상식 O/X 퀴즈 | Swiq</title>
-<meta name="description" content="위급 상황에서 알아 두면 좋은 응급처치. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="위급 상황에서 알아 두면 좋은 응급처치. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="응급처치 상식 O/X 퀴즈 | Swiq">
-<meta property="og:description" content="위급 상황에서 알아 두면 좋은 응급처치. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="위급 상황에서 알아 두면 좋은 응급처치. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.health-medical.firstaid/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.health-medical.firstaid.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="응급처치 상식 O/X 퀴즈 | Swiq">
-<meta name="twitter:description" content="위급 상황에서 알아 두면 좋은 응급처치. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="위급 상황에서 알아 두면 좋은 응급처치. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.health-medical.firstaid.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"응급처치 상식 O/X","description":"위급 상황에서 알아 두면 좋은 응급처치. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.health-medical.firstaid/","inLanguage":"ko","about":{"@type":"Thing","name":"건강·의학"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"심폐소생술(CPR)에서 가슴 압박은 가슴 중앙을 강하고 빠르게 누른다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: CPR은 가슴 중앙을 강하고 빠르게 압박해 혈액을 돌게 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"화상을 입으면 곧바로 얼음을 직접 대고 오래 문지르는 것이 가장 좋은 처치다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 화상은 흐르는 시원한 물로 식히는 것이 좋고, 얼음 직접 접촉은 조직 손상 위험이 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"코피가 날 때는 고개를 앞으로 숙이고 콧방울을 눌러 지혈한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 고개를 앞으로 숙이고 콧방울을 눌러야 피가 목으로 넘어가지 않고 지혈됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"골절이 의심될 때는 부러진 부위를 여러 번 움직여 맞춰야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 골절이 의심되면 부위를 움직이지 말고 고정한 뒤 병원으로 옮겨야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"119는 한국의 화재·구급 신고 전화번호다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 한국에서 화재와 응급 상황 신고는 119로 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"목에 이물질이 걸려 숨을 못 쉴 때는 물을 많이 마시게 하는 것이 우선이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 물을 먹이지 말고 119에 신고해 연령과 의식 상태에 맞는 처치를 해야 합니다. 의식을 잃으면 가슴 압박부터 심폐소생술을 시작하며, 입안에 보이지 않는 이물질을 손가락으로 휘젓지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"자동심장충격기(AED)는 심정지 환자에게 사용할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: AED는 심정지 환자의 심장 리듬을 되돌리는 데 쓰는 기기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"벌에 쏘였을 때 남은 벌침은 손톱으로 세게 짜내듯 눌러 빼는 것이 좋다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 남은 벌침은 가능한 한 빨리 제거합니다. 카드로 긁거나 깨끗한 손톱·핀셋으로 빼는 방법을 쓸 수 있으며, 카드가 없다고 제거를 늦추지 않습니다. 호흡곤란 등 심한 알레르기 반응이 나타나면 즉시 119에 신고합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"열사병이 의심되면 즉시 119에 신고하고 시원한 곳에서 몸을 식혀야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 열사병은 응급 상황입니다. 즉시 119에 신고하고, 안전하게 시원한 곳으로 옮겨 피부를 물로 적시는 등 몸을 빠르게 식히며 구조를 기다립니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성인 대상 심폐소생술은 가슴 압박 없이 인공호흡만으로 충분하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 성인 심폐소생술의 핵심은 가슴 압박이며, 압박이 반드시 필요합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"상처에서 피가 날 때는 깨끗한 천으로 눌러 지혈한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 출혈 시 깨끗한 천으로 상처를 눌러 압박하면 지혈에 도움이 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"의식이 없는 사람에게는 무엇이든 억지로 먹이거나 마시게 해야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 의식이 없는 사람에게 억지로 먹이면 기도가 막힐 수 있어 위험합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성인 심폐소생술에서 가슴 압박 속도는 분당 100~120회가 권장된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 현행 심폐소생술 지침에서 성인 가슴 압박은 분당 100~120회 속도로 권장됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성인 심폐소생술의 가슴 압박 깊이는 약 1cm면 충분하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 성인 가슴 압박은 약 5cm(5~6cm) 깊이로 충분히 깊게 눌러야 효과가 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"심정지가 의심되면 즉시 119에 신고하고 자동심장충격기(AED)를 요청해야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 심정지 시 신속한 신고와 AED 확보, 가슴 압박이 생존율을 높이는 핵심입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"쓰러진 사람을 발견하면 반응과 호흡을 확인하기 전에 무조건 물부터 먹여야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 의식이 없는 사람에게 물을 먹이면 기도가 막힐 수 있어, 먼저 반응과 호흡을 확인해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"가슴 압박을 할 때는 압박 후 가슴이 완전히 올라오도록(이완) 해 주어야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 압박 사이에 가슴이 완전히 이완되어야 심장이 다시 채워져 효과적인 순환이 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"AED로 전기 충격을 주는 순간에도 환자의 몸에 손을 대고 있어야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 전기 충격 순간에는 감전 위험이 있어 환자 몸에서 손을 떼고 물러나야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"저체온증 환자는 젖은 옷을 벗기고 따뜻하게 보온해 주어야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 젖은 옷은 체온을 더 빼앗으므로 벗기고, 마른 담요 등으로 보온해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"뱀에 물렸을 때는 상처를 입으로 세게 빨아 독을 빼내는 것이 표준 처치다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 입으로 독을 빨아내는 방법은 권장되지 않으며, 물린 부위를 심장보다 낮게 두고 안정한 뒤 병원으로 가야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"화학물질이 눈에 들어가면 즉시 흐르는 물로 충분히 씻어내야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 화학물질이 눈에 들어가면 즉시 흐르는 물로 오래 헹궈 물질을 희석·제거해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"발목을 삐었을 때는 곧바로 뜨거운 찜질을 오래 하는 것이 가장 좋다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 삔 직후에는 붓기와 통증을 줄이기 위해 냉찜질이 권장되며, 뜨거운 찜질은 초기엔 적절하지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"삐거나 부었을 때 초기에는 안정·냉찜질·압박·거상이 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 안정, 냉찜질, 압박, 다친 부위를 높이는 거상은 초기 부상 관리에 도움이 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"감전 사고가 나면 맨손으로 감전자를 곧바로 잡아당겨 떼어내야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 맨손으로 잡으면 구조자도 감전될 수 있으므로 먼저 전원을 차단해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"이물질로 숨을 쉬거나 효과적으로 기침할 수 없는 의식 있는 성인에게는 복부 밀어내기를 사용할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 2025 AHA 지침은 중증 기도폐쇄 성인에게 등 두드리기 5회와 복부 밀어내기 5회를 반복하도록 합니다. 임신 후기이거나 배를 감쌀 수 없으면 가슴 밀어내기를 사용합니다. 기침이 효과적이면 기침을 유도하고 관찰하며, 119에 도움을 요청합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"코피가 날 때는 고개를 뒤로 젖혀 피를 삼키게 하는 것이 좋다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 고개를 뒤로 젖히면 피가 목으로 넘어갈 수 있어, 고개를 앞으로 숙이고 콧방울을 눌러야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"의식이 없고 정상적으로 호흡하며 척추손상이 의심되지 않는 환자에게는 회복 자세가 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 119에 신고하고 옆으로 눕혀 기도를 유지하며 호흡을 계속 관찰합니다. 척추손상이 의심되면 불필요한 움직임을 피하되 기도 확보가 우선입니다. 정상 호흡이 없어지면 심폐소생술이 필요합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성인 심폐소생술에서는 갈비뼈가 부러질까 봐 가슴을 아주 약하게만 눌러야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 약하게 누르면 효과가 없으므로, 충분히 깊고 강하게 압박해야 혈액이 돕니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"화상으로 생긴 물집은 함부로 터뜨리지 않는 것이 감염 예방에 좋다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 물집을 터뜨리면 감염 위험이 커지므로 그대로 두고 깨끗하게 보호하는 것이 좋습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"절단된 손가락은 얼음물에 직접 담가 완전히 얼려서 병원으로 가져가야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 절단된 손가락은 깨끗한 젖은 천으로 감싸 밀봉한 비닐봉지에 넣고, 그 봉지를 얼음물이 든 용기에 담아 환자와 함께 병원으로 옮깁니다. 손가락이 얼음이나 물에 직접 닿거나 얼지 않도록 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"약물이나 화학물질을 삼킨 것이 의심되면 함부로 토하게 하지 말고 응급기관 지시를 따라야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 물질에 따라 토하게 하면 더 위험할 수 있어, 임의로 유도하지 말고 119 등 지시를 따라야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"경련(발작) 중인 사람의 입에 물건을 억지로 물려 주어야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 입에 물건을 넣으면 치아 손상·질식 위험이 있어, 주변의 위험한 물건을 치우고 안전을 지켜야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"생명을 위협할 정도의 심한 출혈이 있으면 즉시 119에 신고하고 상처를 직접 압박해야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 깨끗한 천이나 거즈로 출혈 부위를 지속적으로 강하게 누르며 도움을 요청합니다. 박힌 물체가 있으면 빼지 말고 주변을 압박합니다. 팔·다리의 심한 출혈에는 교육받은 방법으로 지혈대를 사용할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"훈련받지 않은 일반인은 심정지 환자에게 가슴 압박을 절대 하면 안 된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 일반인도 가슴 압박 위주의 심폐소생술을 하는 것이 아무것도 하지 않는 것보다 생존율을 높입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"아이가 이물질을 삼켜 숨을 쉬지 못하면 즉시 응급처치와 함께 119에 신고해야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 기도 폐쇄는 촌각을 다투므로 즉시 응급처치를 하면서 119에 신고해 도움을 받아야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"화상 부위에 된장이나 간장을 바르면 상처가 빨리 낫는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 된장·간장 등을 바르면 감염 위험이 커지고 치료를 방해합니다. 흐르는 시원한 물로 식혀야 합니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">건강·의학</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.health-medical.firstaid">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.health-medical.firstaid">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.health-medical.firstaid">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.health-medical.firstaid.swiq" download="seed.ko.health-medical.firstaid.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.health-medical.firstaid.json" download="seed.ko.health-medical.firstaid.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 심폐소생술(CPR)에서 가슴 압박은 가슴 중앙을 강하고 빠르게 누른다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> CPR은 가슴 중앙을 강하고 빠르게 압박해 혈액을 돌게 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 화상을 입으면 곧바로 얼음을 직접 대고 오래 문지르는 것이 가장 좋은 처치다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 화상은 흐르는 시원한 물로 식히는 것이 좋고, 얼음 직접 접촉은 조직 손상 위험이 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 코피가 날 때는 고개를 앞으로 숙이고 콧방울을 눌러 지혈한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 고개를 앞으로 숙이고 콧방울을 눌러야 피가 목으로 넘어가지 않고 지혈됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 골절이 의심될 때는 부러진 부위를 여러 번 움직여 맞춰야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 골절이 의심되면 부위를 움직이지 말고 고정한 뒤 병원으로 옮겨야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 119는 한국의 화재·구급 신고 전화번호다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 한국에서 화재와 응급 상황 신고는 119로 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 목에 이물질이 걸려 숨을 못 쉴 때는 물을 많이 마시게 하는 것이 우선이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 물을 먹이지 말고 119에 신고해 연령과 의식 상태에 맞는 처치를 해야 합니다. 의식을 잃으면 가슴 압박부터 심폐소생술을 시작하며, 입안에 보이지 않는 이물질을 손가락으로 휘젓지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 자동심장충격기(AED)는 심정지 환자에게 사용할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> AED는 심정지 환자의 심장 리듬을 되돌리는 데 쓰는 기기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 벌에 쏘였을 때 남은 벌침은 손톱으로 세게 짜내듯 눌러 빼는 것이 좋다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 남은 벌침은 가능한 한 빨리 제거합니다. 카드로 긁거나 깨끗한 손톱·핀셋으로 빼는 방법을 쓸 수 있으며, 카드가 없다고 제거를 늦추지 않습니다. 호흡곤란 등 심한 알레르기 반응이 나타나면 즉시 119에 신고합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 열사병이 의심되면 즉시 119에 신고하고 시원한 곳에서 몸을 식혀야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 열사병은 응급 상황입니다. 즉시 119에 신고하고, 안전하게 시원한 곳으로 옮겨 피부를 물로 적시는 등 몸을 빠르게 식히며 구조를 기다립니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성인 대상 심폐소생술은 가슴 압박 없이 인공호흡만으로 충분하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 성인 심폐소생술의 핵심은 가슴 압박이며, 압박이 반드시 필요합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 상처에서 피가 날 때는 깨끗한 천으로 눌러 지혈한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 출혈 시 깨끗한 천으로 상처를 눌러 압박하면 지혈에 도움이 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 의식이 없는 사람에게는 무엇이든 억지로 먹이거나 마시게 해야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 의식이 없는 사람에게 억지로 먹이면 기도가 막힐 수 있어 위험합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성인 심폐소생술에서 가슴 압박 속도는 분당 100~120회가 권장된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 현행 심폐소생술 지침에서 성인 가슴 압박은 분당 100~120회 속도로 권장됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성인 심폐소생술의 가슴 압박 깊이는 약 1cm면 충분하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 성인 가슴 압박은 약 5cm(5~6cm) 깊이로 충분히 깊게 눌러야 효과가 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 심정지가 의심되면 즉시 119에 신고하고 자동심장충격기(AED)를 요청해야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 심정지 시 신속한 신고와 AED 확보, 가슴 압박이 생존율을 높이는 핵심입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 쓰러진 사람을 발견하면 반응과 호흡을 확인하기 전에 무조건 물부터 먹여야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 의식이 없는 사람에게 물을 먹이면 기도가 막힐 수 있어, 먼저 반응과 호흡을 확인해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 가슴 압박을 할 때는 압박 후 가슴이 완전히 올라오도록(이완) 해 주어야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 압박 사이에 가슴이 완전히 이완되어야 심장이 다시 채워져 효과적인 순환이 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> AED로 전기 충격을 주는 순간에도 환자의 몸에 손을 대고 있어야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 전기 충격 순간에는 감전 위험이 있어 환자 몸에서 손을 떼고 물러나야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 저체온증 환자는 젖은 옷을 벗기고 따뜻하게 보온해 주어야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 젖은 옷은 체온을 더 빼앗으므로 벗기고, 마른 담요 등으로 보온해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 뱀에 물렸을 때는 상처를 입으로 세게 빨아 독을 빼내는 것이 표준 처치다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 입으로 독을 빨아내는 방법은 권장되지 않으며, 물린 부위를 심장보다 낮게 두고 안정한 뒤 병원으로 가야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 화학물질이 눈에 들어가면 즉시 흐르는 물로 충분히 씻어내야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 화학물질이 눈에 들어가면 즉시 흐르는 물로 오래 헹궈 물질을 희석·제거해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 발목을 삐었을 때는 곧바로 뜨거운 찜질을 오래 하는 것이 가장 좋다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 삔 직후에는 붓기와 통증을 줄이기 위해 냉찜질이 권장되며, 뜨거운 찜질은 초기엔 적절하지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 삐거나 부었을 때 초기에는 안정·냉찜질·압박·거상이 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 안정, 냉찜질, 압박, 다친 부위를 높이는 거상은 초기 부상 관리에 도움이 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 감전 사고가 나면 맨손으로 감전자를 곧바로 잡아당겨 떼어내야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 맨손으로 잡으면 구조자도 감전될 수 있으므로 먼저 전원을 차단해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 이물질로 숨을 쉬거나 효과적으로 기침할 수 없는 의식 있는 성인에게는 복부 밀어내기를 사용할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 2025 AHA 지침은 중증 기도폐쇄 성인에게 등 두드리기 5회와 복부 밀어내기 5회를 반복하도록 합니다. 임신 후기이거나 배를 감쌀 수 없으면 가슴 밀어내기를 사용합니다. 기침이 효과적이면 기침을 유도하고 관찰하며, 119에 도움을 요청합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 코피가 날 때는 고개를 뒤로 젖혀 피를 삼키게 하는 것이 좋다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 고개를 뒤로 젖히면 피가 목으로 넘어갈 수 있어, 고개를 앞으로 숙이고 콧방울을 눌러야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 의식이 없고 정상적으로 호흡하며 척추손상이 의심되지 않는 환자에게는 회복 자세가 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 119에 신고하고 옆으로 눕혀 기도를 유지하며 호흡을 계속 관찰합니다. 척추손상이 의심되면 불필요한 움직임을 피하되 기도 확보가 우선입니다. 정상 호흡이 없어지면 심폐소생술이 필요합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성인 심폐소생술에서는 갈비뼈가 부러질까 봐 가슴을 아주 약하게만 눌러야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 약하게 누르면 효과가 없으므로, 충분히 깊고 강하게 압박해야 혈액이 돕니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 화상으로 생긴 물집은 함부로 터뜨리지 않는 것이 감염 예방에 좋다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 물집을 터뜨리면 감염 위험이 커지므로 그대로 두고 깨끗하게 보호하는 것이 좋습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 절단된 손가락은 얼음물에 직접 담가 완전히 얼려서 병원으로 가져가야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 절단된 손가락은 깨끗한 젖은 천으로 감싸 밀봉한 비닐봉지에 넣고, 그 봉지를 얼음물이 든 용기에 담아 환자와 함께 병원으로 옮깁니다. 손가락이 얼음이나 물에 직접 닿거나 얼지 않도록 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 약물이나 화학물질을 삼킨 것이 의심되면 함부로 토하게 하지 말고 응급기관 지시를 따라야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 물질에 따라 토하게 하면 더 위험할 수 있어, 임의로 유도하지 말고 119 등 지시를 따라야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 경련(발작) 중인 사람의 입에 물건을 억지로 물려 주어야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 입에 물건을 넣으면 치아 손상·질식 위험이 있어, 주변의 위험한 물건을 치우고 안전을 지켜야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 생명을 위협할 정도의 심한 출혈이 있으면 즉시 119에 신고하고 상처를 직접 압박해야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 깨끗한 천이나 거즈로 출혈 부위를 지속적으로 강하게 누르며 도움을 요청합니다. 박힌 물체가 있으면 빼지 말고 주변을 압박합니다. 팔·다리의 심한 출혈에는 교육받은 방법으로 지혈대를 사용할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 훈련받지 않은 일반인은 심정지 환자에게 가슴 압박을 절대 하면 안 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 일반인도 가슴 압박 위주의 심폐소생술을 하는 것이 아무것도 하지 않는 것보다 생존율을 높입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 아이가 이물질을 삼켜 숨을 쉬지 못하면 즉시 응급처치와 함께 119에 신고해야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 기도 폐쇄는 촌각을 다투므로 즉시 응급처치를 하면서 119에 신고해 도움을 받아야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 화상 부위에 된장이나 간장을 바르면 상처가 빨리 낫는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 된장·간장 등을 바르면 감염 위험이 커지고 치료를 방해합니다. 흐르는 시원한 물로 식혀야 합니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>세계사 고급 퀴즈 | Swiq</title>
-<meta name="description" content="근대 이후 세계사의 핵심 사건. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="근대 이후 세계사의 핵심 사건. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="세계사 고급 퀴즈 | Swiq">
-<meta property="og:description" content="근대 이후 세계사의 핵심 사건. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="근대 이후 세계사의 핵심 사건. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.history.world-advanced/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.history.world-advanced.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="세계사 고급 퀴즈 | Swiq">
-<meta name="twitter:description" content="근대 이후 세계사의 핵심 사건. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="근대 이후 세계사의 핵심 사건. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.history.world-advanced.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"세계사 고급","description":"근대 이후 세계사의 핵심 사건. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.history.world-advanced/","inLanguage":"ko","about":{"@type":"Thing","name":"역사"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"프랑스 혁명은 1789년 바스티유 감옥 습격을 계기로 본격화되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1789년 7월 14일 바스티유 습격은 프랑스 혁명의 상징적 시작으로 꼽힙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"제1차 세계대전은 1914년 사라예보 사건을 발단으로 발발했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 오스트리아 황태자 부부가 사라예보에서 암살된 사건이 1차 대전의 직접적 발단이 되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"산업혁명은 18세기 후반 영국에서 시작되어 증기기관 등 기계화가 확산되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 산업혁명은 18세기 후반 영국에서 시작해 방적기·증기기관 등으로 생산 방식이 크게 바뀌었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미국 독립선언은 1876년에 발표되었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 미국 독립선언은 1776년 7월 4일에 채택되었습니다. 1876년이 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"종교개혁은 1517년 마르틴 루터가 95개조 반박문을 게시하면서 촉발되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 루터의 95개조 반박문(1517)은 종교개혁의 도화선이 되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"러시아 혁명으로 1917년 로마노프 왕조가 무너지고 이후 소비에트 정권이 수립되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1917년 2월·10월 혁명을 거쳐 로마노프 왕조가 붕괴하고 볼셰비키가 권력을 잡았습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"콜럼버스의 첫 항해는 1492년에 이루어졌다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 콜럼버스는 1492년 대서양을 건너 아메리카 대륙 부근에 도달했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"제2차 세계대전은 1945년에 시작되어 1939년에 끝났다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 제2차 세계대전은 1939년 발발해 1945년에 종전했습니다. 연도 순서가 뒤바뀌었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1789년 프랑스 혁명 당시 시민들이 습격한 상징적 감옥은? (1) 루브르 (2) 튈르리 (3) 바스티유 (4) 베르사유","acceptedAnswer":{"@type":"Answer","text":"3. 바스티유 — 해설: 바스티유 감옥 습격은 프랑스 혁명의 상징적 사건입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"제2차 세계대전의 종전 연도는? (1) 1939년 (2) 1918년 (3) 1950년 (4) 1945년","acceptedAnswer":{"@type":"Answer","text":"4. 1945년 — 해설: 제2차 세계대전은 1945년 종전했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"15세기 중반 금속활자 인쇄술을 개량해 유럽에 보급하고 성경을 인쇄한 독일의 인물은?","acceptedAnswer":{"@type":"Answer","text":"구텐베르크 / gutenberg / 요하네스 구텐베르크 / 요한 구텐베르크 — 해설: 구텐베르크는 15세기 중반 활판 인쇄술을 실용화해 지식 보급에 큰 영향을 주었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"냉전 시기 동독과 서독을 갈랐다가 1989년에 무너진 장벽의 이름은?","acceptedAnswer":{"@type":"Answer","text":"베를린 장벽 / 베를린장벽 / berlin wall / 베를린 벽 — 해설: 베를린 장벽은 1961년 세워져 냉전을 상징했고 1989년 붕괴했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"나폴레옹은 1815년 워털루 전투에서 패배하며 최종적으로 몰락했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 엘바섬에서 돌아온 나폴레옹은 1815년 워털루 전투에서 패배한 뒤 세인트헬레나섬으로 유배되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"빈 회의는 프랑스 혁명이 일어나기 직전에 열렸다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 빈 회의(1814~1815)는 나폴레옹 전쟁이 끝난 뒤 유럽의 질서를 재편하기 위해 열린 회의입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"제1차 세계대전 패전 후 1919년 독일에 수립된 공화국은? (1) 바이마르 공화국 (2) 독일 제국 (3) 프로이센 왕국 (4) 비시 정부","acceptedAnswer":{"@type":"Answer","text":"1. 바이마르 공화국 — 해설: 1919년 바이마르에서 제정된 헌법에 따라 독일 최초의 공화국인 바이마르 공화국이 수립되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1648년 베스트팔렌 조약으로 30년 전쟁이 끝났다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 베스트팔렌 조약(1648)은 30년 전쟁을 끝냈으며, 근대 주권 국가 체제의 출발점으로 평가받습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"명예혁명의 결과 프랑스에서 권리장전이 승인되었다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 명예혁명(1688)은 영국에서 일어났으며, 그 결과 1689년 영국에서 권리장전이 승인되어 입헌 군주제의 기틀이 마련되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"제2차 세계대전 당시 영국 총리로 전시 내각을 이끈 인물은?","acceptedAnswer":{"@type":"Answer","text":"처칠 / 윈스턴 처칠 / churchill / winston churchill — 해설: 윈스턴 처칠은 1940년 총리가 되어 제2차 세계대전 기간 영국의 전시 내각을 이끌었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"비스마르크의 주도 아래 1871년 독일 제국이 선포되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 프로이센의 재상 비스마르크는 통일 전쟁을 이끌었고, 1871년 베르사유 궁전에서 독일 제국이 선포되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미국 남북전쟁은 남부의 승리로 끝났다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 남북전쟁(1861~1865)은 링컨이 이끄는 북부(연방)의 승리로 끝났고, 이후 노예제가 폐지되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"제2차 세계대전 후 미국이 서유럽 경제 재건을 위해 추진한 원조 계획은? (1) 먼로 독트린 (2) 마셜 플랜 (3) 브레턴우즈 체제 (4) 뉴딜 정책","acceptedAnswer":{"@type":"Answer","text":"2. 마셜 플랜 — 해설: 마셜 플랜은 1947년 발표된 미국의 서유럽 경제 원조 계획으로, 전후 유럽 재건과 냉전 구도 형성에 큰 영향을 주었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1919년 베르사유 조약으로 제1차 세계대전의 전후 처리가 이루어졌다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 베르사유 조약(1919)은 독일에 영토 상실과 막대한 배상금을 부과하는 등 1차 대전의 전후 처리를 규정했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미국은 국제연맹 창설 직후 가입해 연맹을 주도했다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 국제연맹은 윌슨 대통령의 제안으로 창설되었지만, 정작 미국은 상원의 반대로 가입하지 않았습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미국은 대공황 극복을 위해 뉴딜 정책을 시행했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 루스벨트 대통령은 대공황 극복을 위해 공공사업 확대 등 정부가 경제에 적극 개입하는 뉴딜 정책을 시행했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1917년 러시아 10월 혁명을 이끈 볼셰비키의 지도자는?","acceptedAnswer":{"@type":"Answer","text":"레닌 / 블라디미르 레닌 / lenin / vladimir lenin — 해설: 레닌은 볼셰비키를 이끌고 1917년 10월 혁명을 성공시켜 세계 최초의 사회주의 정권을 세웠습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"쿠바 미사일 위기는 1980년대에 일어났다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 쿠바 미사일 위기는 1962년 소련의 쿠바 미사일 배치를 둘러싸고 미국과 소련이 핵전쟁 직전까지 갔던 사건입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"프랑스 혁명 중이던 1789년 '인간과 시민의 권리선언'이 발표되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 1789년 8월 프랑스 국민의회는 자유·평등 등 근대 인권 사상을 담은 '인간과 시민의 권리선언'을 발표했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1945년 2월 미국·영국·소련 정상이 모여 전후 처리를 논의한 회담은? (1) 카이로 회담 (2) 테헤란 회담 (3) 얄타 회담 (4) 포츠담 회담","acceptedAnswer":{"@type":"Answer","text":"3. 얄타 회담 — 해설: 얄타 회담(1945년 2월)에서 루스벨트·처칠·스탈린은 독일 분할 점령 등 전후 처리 문제를 논의했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"크림 전쟁에서 러시아는 오스만 제국·영국·프랑스 연합에 승리했다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 크림 전쟁(1853~1856)은 오스만 제국·영국·프랑스 연합의 승리로 끝났고, 러시아는 패배 후 개혁의 필요성을 절감했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"1869년 수에즈 운하가 개통되어 유럽과 아시아를 잇는 항로가 크게 단축되었다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 수에즈 운하는 1869년 개통되어 지중해와 홍해를 이었고, 아프리카를 돌아가던 항로를 크게 단축했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"제1차 세계대전 말 '14개조 평화 원칙'과 민족자결주의를 제창한 미국 대통령은?","acceptedAnswer":{"@type":"Answer","text":"윌슨 / 우드로 윌슨 / wilson / woodrow wilson — 해설: 우드로 윌슨 대통령은 1918년 14개조 평화 원칙을 발표했고, 그 속의 민족자결주의는 식민지 독립운동에 큰 영향을 주었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"청일전쟁의 결과 체결된 조약은 난징 조약이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 청일전쟁(1894~1895)의 결과 체결된 것은 시모노세키 조약입니다. 난징 조약은 아편전쟁의 결과 체결되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미국은 1917년 독일의 무제한 잠수함 작전을 계기로 제1차 세계대전에 참전했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 독일이 1917년 무제한 잠수함 작전을 재개하자 미국은 연합국 측으로 제1차 세계대전에 참전했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"아편전쟁의 결과 1842년 청나라가 영국과 체결한 조약은? (1) 시모노세키 조약 (2) 베이징 조약 (3) 포츠머스 조약 (4) 난징 조약","acceptedAnswer":{"@type":"Answer","text":"4. 난징 조약 — 해설: 아편전쟁에서 패한 청나라는 1842년 난징 조약을 체결해 홍콩을 할양하고 5개 항구를 개방했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"베트남 전쟁은 미국의 승리로 끝났다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 베트남 전쟁은 1975년 사이공 함락으로 끝났고, 미국은 목표를 이루지 못한 채 철수해 이후 베트남은 통일되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"냉전 말기 페레스트로이카(개혁) 정책을 추진한 소련의 지도자는?","acceptedAnswer":{"@type":"Answer","text":"고르바초프 / 미하일 고르바초프 / gorbachev / mikhail gorbachev — 해설: 고르바초프는 1985년 집권 후 페레스트로이카(개혁)와 글라스노스트(개방)를 추진했고, 이는 냉전 종식으로 이어졌습니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">역사</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.history.world-advanced">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.history.world-advanced">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.history.world-advanced">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.history.world-advanced.swiq" download="seed.ko.history.world-advanced.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.history.world-advanced.json" download="seed.ko.history.world-advanced.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 프랑스 혁명은 1789년 바스티유 감옥 습격을 계기로 본격화되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1789년 7월 14일 바스티유 습격은 프랑스 혁명의 상징적 시작으로 꼽힙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 제1차 세계대전은 1914년 사라예보 사건을 발단으로 발발했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 오스트리아 황태자 부부가 사라예보에서 암살된 사건이 1차 대전의 직접적 발단이 되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 산업혁명은 18세기 후반 영국에서 시작되어 증기기관 등 기계화가 확산되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 산업혁명은 18세기 후반 영국에서 시작해 방적기·증기기관 등으로 생산 방식이 크게 바뀌었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 미국 독립선언은 1876년에 발표되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 미국 독립선언은 1776년 7월 4일에 채택되었습니다. 1876년이 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 종교개혁은 1517년 마르틴 루터가 95개조 반박문을 게시하면서 촉발되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 루터의 95개조 반박문(1517)은 종교개혁의 도화선이 되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 러시아 혁명으로 1917년 로마노프 왕조가 무너지고 이후 소비에트 정권이 수립되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1917년 2월·10월 혁명을 거쳐 로마노프 왕조가 붕괴하고 볼셰비키가 권력을 잡았습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 콜럼버스의 첫 항해는 1492년에 이루어졌다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 콜럼버스는 1492년 대서양을 건너 아메리카 대륙 부근에 도달했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 제2차 세계대전은 1945년에 시작되어 1939년에 끝났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 제2차 세계대전은 1939년 발발해 1945년에 종전했습니다. 연도 순서가 뒤바뀌었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 1789년 프랑스 혁명 당시 시민들이 습격한 상징적 감옥은?</p><ol class="clist-choices"><li>루브르</li><li>튈르리</li><li>바스티유</li><li>베르사유</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 바스티유</p><p class="clist-expl"><b>해설</b> 바스티유 감옥 습격은 프랑스 혁명의 상징적 사건입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 제2차 세계대전의 종전 연도는?</p><ol class="clist-choices"><li>1939년</li><li>1918년</li><li>1950년</li><li>1945년</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 1945년</p><p class="clist-expl"><b>해설</b> 제2차 세계대전은 1945년 종전했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">주관식</span> 15세기 중반 금속활자 인쇄술을 개량해 유럽에 보급하고 성경을 인쇄한 독일의 인물은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 구텐베르크 <span class="also">(함께 인정: gutenberg, 요하네스 구텐베르크, 요한 구텐베르크)</span></p><p class="clist-expl"><b>해설</b> 구텐베르크는 15세기 중반 활판 인쇄술을 실용화해 지식 보급에 큰 영향을 주었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">주관식</span> 냉전 시기 동독과 서독을 갈랐다가 1989년에 무너진 장벽의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 베를린 장벽 <span class="also">(함께 인정: 베를린장벽, berlin wall, 베를린 벽)</span></p><p class="clist-expl"><b>해설</b> 베를린 장벽은 1961년 세워져 냉전을 상징했고 1989년 붕괴했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 나폴레옹은 1815년 워털루 전투에서 패배하며 최종적으로 몰락했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 엘바섬에서 돌아온 나폴레옹은 1815년 워털루 전투에서 패배한 뒤 세인트헬레나섬으로 유배되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 빈 회의는 프랑스 혁명이 일어나기 직전에 열렸다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 빈 회의(1814~1815)는 나폴레옹 전쟁이 끝난 뒤 유럽의 질서를 재편하기 위해 열린 회의입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 제1차 세계대전 패전 후 1919년 독일에 수립된 공화국은?</p><ol class="clist-choices"><li>바이마르 공화국</li><li>독일 제국</li><li>프로이센 왕국</li><li>비시 정부</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 바이마르 공화국</p><p class="clist-expl"><b>해설</b> 1919년 바이마르에서 제정된 헌법에 따라 독일 최초의 공화국인 바이마르 공화국이 수립되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 1648년 베스트팔렌 조약으로 30년 전쟁이 끝났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 베스트팔렌 조약(1648)은 30년 전쟁을 끝냈으며, 근대 주권 국가 체제의 출발점으로 평가받습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 명예혁명의 결과 프랑스에서 권리장전이 승인되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 명예혁명(1688)은 영국에서 일어났으며, 그 결과 1689년 영국에서 권리장전이 승인되어 입헌 군주제의 기틀이 마련되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">주관식</span> 제2차 세계대전 당시 영국 총리로 전시 내각을 이끈 인물은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 처칠 <span class="also">(함께 인정: 윈스턴 처칠, churchill, winston churchill)</span></p><p class="clist-expl"><b>해설</b> 윈스턴 처칠은 1940년 총리가 되어 제2차 세계대전 기간 영국의 전시 내각을 이끌었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 비스마르크의 주도 아래 1871년 독일 제국이 선포되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 프로이센의 재상 비스마르크는 통일 전쟁을 이끌었고, 1871년 베르사유 궁전에서 독일 제국이 선포되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 미국 남북전쟁은 남부의 승리로 끝났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 남북전쟁(1861~1865)은 링컨이 이끄는 북부(연방)의 승리로 끝났고, 이후 노예제가 폐지되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 제2차 세계대전 후 미국이 서유럽 경제 재건을 위해 추진한 원조 계획은?</p><ol class="clist-choices"><li>먼로 독트린</li><li>마셜 플랜</li><li>브레턴우즈 체제</li><li>뉴딜 정책</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 마셜 플랜</p><p class="clist-expl"><b>해설</b> 마셜 플랜은 1947년 발표된 미국의 서유럽 경제 원조 계획으로, 전후 유럽 재건과 냉전 구도 형성에 큰 영향을 주었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 1919년 베르사유 조약으로 제1차 세계대전의 전후 처리가 이루어졌다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 베르사유 조약(1919)은 독일에 영토 상실과 막대한 배상금을 부과하는 등 1차 대전의 전후 처리를 규정했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 미국은 국제연맹 창설 직후 가입해 연맹을 주도했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 국제연맹은 윌슨 대통령의 제안으로 창설되었지만, 정작 미국은 상원의 반대로 가입하지 않았습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 미국은 대공황 극복을 위해 뉴딜 정책을 시행했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 루스벨트 대통령은 대공황 극복을 위해 공공사업 확대 등 정부가 경제에 적극 개입하는 뉴딜 정책을 시행했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">주관식</span> 1917년 러시아 10월 혁명을 이끈 볼셰비키의 지도자는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 레닌 <span class="also">(함께 인정: 블라디미르 레닌, lenin, vladimir lenin)</span></p><p class="clist-expl"><b>해설</b> 레닌은 볼셰비키를 이끌고 1917년 10월 혁명을 성공시켜 세계 최초의 사회주의 정권을 세웠습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 쿠바 미사일 위기는 1980년대에 일어났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 쿠바 미사일 위기는 1962년 소련의 쿠바 미사일 배치를 둘러싸고 미국과 소련이 핵전쟁 직전까지 갔던 사건입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 프랑스 혁명 중이던 1789년 &#x27;인간과 시민의 권리선언&#x27;이 발표되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 1789년 8월 프랑스 국민의회는 자유·평등 등 근대 인권 사상을 담은 &#x27;인간과 시민의 권리선언&#x27;을 발표했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 1945년 2월 미국·영국·소련 정상이 모여 전후 처리를 논의한 회담은?</p><ol class="clist-choices"><li>카이로 회담</li><li>테헤란 회담</li><li>얄타 회담</li><li>포츠담 회담</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 얄타 회담</p><p class="clist-expl"><b>해설</b> 얄타 회담(1945년 2월)에서 루스벨트·처칠·스탈린은 독일 분할 점령 등 전후 처리 문제를 논의했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 크림 전쟁에서 러시아는 오스만 제국·영국·프랑스 연합에 승리했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 크림 전쟁(1853~1856)은 오스만 제국·영국·프랑스 연합의 승리로 끝났고, 러시아는 패배 후 개혁의 필요성을 절감했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 1869년 수에즈 운하가 개통되어 유럽과 아시아를 잇는 항로가 크게 단축되었다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 수에즈 운하는 1869년 개통되어 지중해와 홍해를 이었고, 아프리카를 돌아가던 항로를 크게 단축했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">주관식</span> 제1차 세계대전 말 &#x27;14개조 평화 원칙&#x27;과 민족자결주의를 제창한 미국 대통령은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 윌슨 <span class="also">(함께 인정: 우드로 윌슨, wilson, woodrow wilson)</span></p><p class="clist-expl"><b>해설</b> 우드로 윌슨 대통령은 1918년 14개조 평화 원칙을 발표했고, 그 속의 민족자결주의는 식민지 독립운동에 큰 영향을 주었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 청일전쟁의 결과 체결된 조약은 난징 조약이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 청일전쟁(1894~1895)의 결과 체결된 것은 시모노세키 조약입니다. 난징 조약은 아편전쟁의 결과 체결되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 미국은 1917년 독일의 무제한 잠수함 작전을 계기로 제1차 세계대전에 참전했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 독일이 1917년 무제한 잠수함 작전을 재개하자 미국은 연합국 측으로 제1차 세계대전에 참전했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 아편전쟁의 결과 1842년 청나라가 영국과 체결한 조약은?</p><ol class="clist-choices"><li>시모노세키 조약</li><li>베이징 조약</li><li>포츠머스 조약</li><li>난징 조약</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 난징 조약</p><p class="clist-expl"><b>해설</b> 아편전쟁에서 패한 청나라는 1842년 난징 조약을 체결해 홍콩을 할양하고 5개 항구를 개방했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 베트남 전쟁은 미국의 승리로 끝났다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 베트남 전쟁은 1975년 사이공 함락으로 끝났고, 미국은 목표를 이루지 못한 채 철수해 이후 베트남은 통일되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">주관식</span> 냉전 말기 페레스트로이카(개혁) 정책을 추진한 소련의 지도자는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 고르바초프 <span class="also">(함께 인정: 미하일 고르바초프, gorbachev, mikhail gorbachev)</span></p><p class="clist-expl"><b>해설</b> 고르바초프는 1985년 집권 후 페레스트로이카(개혁)와 글라스노스트(개방)를 추진했고, 이는 냉전 종식으로 이어졌습니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

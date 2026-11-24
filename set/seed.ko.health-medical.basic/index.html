@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>건강 상식 기초 퀴즈 | Swiq</title>
-<meta name="description" content="일상 건강 관리의 기본 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="일상 건강 관리의 기본 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="건강 상식 기초 퀴즈 | Swiq">
-<meta property="og:description" content="일상 건강 관리의 기본 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="일상 건강 관리의 기본 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.health-medical.basic/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.health-medical.basic.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="건강 상식 기초 퀴즈 | Swiq">
-<meta name="twitter:description" content="일상 건강 관리의 기본 상식. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="일상 건강 관리의 기본 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.health-medical.basic.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"건강 상식 기초","description":"일상 건강 관리의 기본 상식. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.health-medical.basic/","inLanguage":"ko","about":{"@type":"Thing","name":"건강·의학"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"성인의 정상 체온은 사람과 측정 시간 등에 따라 달라질 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 정상 체온의 평균은 흔히 약 37도로 설명하지만 개인, 나이, 활동, 시간대에 따라 달라집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"항생제는 감기 바이러스를 직접 죽이는 약이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 항생제는 세균에 작용하며 감기 같은 바이러스에는 효과가 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"손을 자주 씻으면 감염병 예방에 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 손 씻기는 병원체 전파를 줄여 감염병 예방에 효과적입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"물은 많이 마실수록 좋으므로 하루 10리터 이상 마시는 것이 권장된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 과도한 수분 섭취는 오히려 위험할 수 있어 무작정 많이 마시는 것은 권장되지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"규칙적인 운동은 심혈관 건강에 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 꾸준한 운동은 심장과 혈관 건강을 좋게 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"비타민 C는 지용성 비타민이라 몸에 과도하게 축적된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 비타민 C는 수용성이라 남으면 소변으로 빠져나갑니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"충분한 수면은 면역력 유지에 중요하다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 잠이 부족하면 면역 기능이 떨어질 수 있어 충분한 수면이 중요합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"흡연은 폐암 위험과 관련이 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 흡연은 폐암을 비롯한 여러 암과 밀접하게 관련되어 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"과도한 음주는 간 건강에 해로울 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 지나친 음주는 지방간·간경변 등 간 질환 위험을 높입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"혈액형은 A, B, O 세 가지뿐이며 AB형은 존재하지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: ABO 혈액형은 A, B, O, AB의 네 가지입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"심장은 온몸으로 혈액을 순환시키는 기관이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 심장은 펌프처럼 뛰며 혈액을 온몸으로 보냅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사람의 폐는 몸의 왼쪽에만 하나 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 폐는 가슴 좌우에 하나씩 모두 두 개 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"규칙적이고 균형 잡힌 식사는 건강 유지에 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 식사 시간뿐 아니라 다양한 영양소와 적절한 식사량을 함께 고려하는 것이 중요합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"감기는 추운 날씨 자체가 직접적인 원인이 되어 걸린다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 감기는 바이러스 감염으로 걸리며, 추위는 직접 원인이 아니라 환경적 요인일 뿐입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"치아 건강을 위해 하루 두 번 이상 칫솔질하는 것이 좋다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 규칙적인 칫솔질은 치태를 제거해 충치와 잇몸병 예방에 도움이 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"어두운 곳에서 책을 읽으면 시력이 좋아진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 어두운 곳에서 읽으면 눈이 쉽게 피로해질 뿐 시력이 좋아지지는 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"자외선 차단제는 피부를 햇볕 손상으로부터 보호하는 데 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 자외선 차단제는 햇볕에 의한 화상을 줄이는 데 도움이 됩니다. FDA는 피부암·조기 피부 노화 위험을 줄이려면 UVA·UVB를 함께 막는 광범위 차단 제품(SPF 15 이상)을 지침대로 사용하고, 그늘·옷 등 다른 보호 조치도 병행하도록 안내합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"준비운동 없이 곧바로 격한 운동을 해도 부상 위험은 전혀 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 준비운동은 운동 강도를 서서히 높여 몸이 적응하도록 돕고 부상 위험을 줄이는 데 도움이 될 수 있습니다. 곧바로 격한 운동을 해도 위험이 전혀 없다는 주장은 옳지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"CDC는 18~60세 성인에게 하루 7시간 이상의 수면을 권장한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: CDC의 18~60세 기준은 하루 7시간 이상입니다. 61~64세는 7~9시간, 65세 이상은 7~8시간으로 연령별 안내가 다릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"아침 식사를 거르면 누구나 반드시 살이 빠진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 체중 변화에는 전체 섭취량과 신체 활동 등 여러 요인이 영향을 줍니다. 아침을 거르는 것만으로 누구나 체중이 감소한다고 보장할 수는 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"과일에도 당분이 들어 있어 지나치게 많이 먹으면 열량 섭취가 늘 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 과일은 건강에 좋지만 과당 등 당분이 있어 과다 섭취하면 열량이 늘 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"커피에는 카페인이 없어 잠을 방해하지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 커피에는 카페인이 들어 있어 늦은 시간에 마시면 수면을 방해할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"실외 공기 상태와 안전을 고려한 적절한 환기는 실내 공기 질 관리에 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 환기는 실내 오염 물질을 줄이는 데 도움이 됩니다. 다만 실외 오염이 심하거나 실내가 지나치게 춥거나 덥고 습해지는 상황은 고려해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"상처에 소독 없이 흙을 바르면 더 빨리 낫는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 상처에 흙을 바르면 오염과 감염 위험이 커집니다. 작은 베인 상처나 찰과상은 깨끗한 흐르는 물로 씻고 이물을 제거합니다. 이물이 남거나 깊은 상처라면 진료가 필요합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"예방접종은 특정 감염병을 예방하는 데 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 예방접종은 몸에 면역을 형성시켜 해당 감염병에 걸리거나 중증화되는 위험을 낮춥니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"비만은 건강에 아무런 영향을 주지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 비만은 당뇨병·심혈관 질환 등 여러 질환의 위험을 높이는 것으로 알려져 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"오래 앉아 있을 때는 중간중간 일어나 몸을 움직이는 것이 좋다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 장시간 앉아 있는 것은 건강에 좋지 않아, 자주 일어나 움직이는 것이 도움이 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"간접흡연은 주변 사람의 건강에 해를 끼치지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 간접흡연도 담배 연기 속 유해 물질에 노출되게 하여 주변 사람 건강에 해롭습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"짜게 먹는 식습관은 혈압 관리에 좋지 않을 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 나트륨을 많이 섭취하면 혈압이 오를 수 있어 짜게 먹는 습관은 주의가 필요합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"근육은 전혀 사용하지 않아도 저절로 점점 커진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 근육은 적절히 사용하고 자극해야 유지·성장하며, 쓰지 않으면 오히려 줄어듭니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"눈을 오래 쓸 때는 중간중간 먼 곳을 보며 쉬어 주는 것이 좋다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 가까운 곳을 오래 보면 눈이 피로해지므로 먼 곳을 보며 쉬면 눈의 피로를 덜 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"설탕이 든 탄산음료는 물 대신 마시기에 가장 좋은 음료다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 설탕이 든 탄산음료는 당과 열량이 높아 수분 보충용으로는 물이 더 적합합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"변의를 참지 않고 충분한 시간을 두고 화장실을 이용하는 습관은 배변 관리에 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 변의가 생기면 화장실을 이용하고 편안하게 충분한 시간을 두는 것이 도움이 됩니다. 변비가 있으면 의료진이 규칙적인 배변훈련을 제안할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"체중은 근육량과 무관하게 오직 지방의 양으로만 결정된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 체중은 지방뿐 아니라 근육·뼈·수분 등 여러 요소로 결정됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"나이와 위험요인에 맞게 권고되는 건강검진은 질병의 조기 발견에 도움이 될 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 적절한 검진은 증상이 없을 때 문제를 발견하는 데 도움이 됩니다. 검사마다 이점과 한계가 있어 대상과 주기를 확인해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"햇빛을 전혀 보지 않아도 몸에서 비타민 D는 충분히 만들어진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 비타민 D는 햇빛을 받아야 피부에서 잘 합성되므로, 햇빛이 부족하면 부족해질 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성인의 정상 안정 시 심박수 범위는? (1) 분당 60~100회 (2) 분당 30~50회 (3) 분당 110~140회 (4) 분당 150~180회","acceptedAnswer":{"@type":"Answer","text":"1. 분당 60~100회 — 해설: 건강한 성인은 보통 분당 60~100회입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"햇빛을 쬘 때 피부에서 만들어지는 비타민은? (1) 비타민 K (2) 비타민 D (3) 비타민 C (4) 비타민 A","acceptedAnswer":{"@type":"Answer","text":"2. 비타민 D — 해설: 자외선 B가 피부에서 비타민 D 합성을 일으킵니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"항생제가 효과를 내는 감염은? (1) 곰팡이 감염 (2) 기생충 감염 (3) 세균 감염 (4) 바이러스 감염","acceptedAnswer":{"@type":"Answer","text":"3. 세균 감염 — 해설: 감기 같은 바이러스 질환에는 항생제가 듣지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"혈액에서 노폐물을 걸러 오줌을 만드는 기관은? (1) 간 (2) 이자 (3) 지라 (4) 콩팥","acceptedAnswer":{"@type":"Answer","text":"4. 콩팥 — 해설: 콩팥(신장)이 혈액을 여과합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"성인의 하루 권장 수면 시간으로 알맞은 것은? (1) 7~9시간 (2) 3~4시간 (3) 10~12시간 (4) 5시간 이하","acceptedAnswer":{"@type":"Answer","text":"1. 7~9시간 — 해설: 성인은 하루 7~9시간이 권장됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"체온이 정상보다 높아진 상태를 무엇이라 하나요? (1) 빈혈 (2) 발열 (3) 저체온 (4) 탈수","acceptedAnswer":{"@type":"Answer","text":"2. 발열 — 해설: 발열은 감염 등에 대한 몸의 반응입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"우리 몸에서 가장 큰 내장 기관은?","acceptedAnswer":{"@type":"Answer","text":"간 — 해설: 피부를 제외하면 간이 가장 큰 기관입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"고혈압을 뜻하는 의학 용어를 쓰세요.","acceptedAnswer":{"@type":"Answer","text":"고혈압 / hypertension — 해설: 동맥 혈압이 지속적으로 높은 상태입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"괴혈병을 예방하며 감귤류에 많은 비타민의 이름은?","acceptedAnswer":{"@type":"Answer","text":"비타민 C / C / 아스코르브산 — 해설: 비타민 C는 콜라겐 합성에 필요합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"MedlinePlus의 발열 안내가 대표적인 정상 체온으로 설명하는 섭씨 온도는 약 몇 도인가요? (정수 숫자만)","acceptedAnswer":{"@type":"Answer","text":"37 — 해설: 해당 안내의 대표값은 약 37°C입니다. 정상 체온은 사람마다 다르며 이 값 하나로 정상·질병을 판정하지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"체질량지수를 뜻하는 세 글자 영어 약자는?","acceptedAnswer":{"@type":"Answer","text":"BMI — 해설: 몸무게를 키의 제곱으로 나눈 값입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인슐린을 분비하는 기관의 이름은?","acceptedAnswer":{"@type":"Answer","text":"이자 / 췌장 — 해설: 이자(췌장)의 베타세포에서 분비됩니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">건강·의학</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.health-medical.basic">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.health-medical.basic">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.health-medical.basic">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.health-medical.basic.swiq" download="seed.ko.health-medical.basic.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.health-medical.basic.json" download="seed.ko.health-medical.basic.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 성인의 정상 체온은 사람과 측정 시간 등에 따라 달라질 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 정상 체온의 평균은 흔히 약 37도로 설명하지만 개인, 나이, 활동, 시간대에 따라 달라집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 항생제는 감기 바이러스를 직접 죽이는 약이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 항생제는 세균에 작용하며 감기 같은 바이러스에는 효과가 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 손을 자주 씻으면 감염병 예방에 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 손 씻기는 병원체 전파를 줄여 감염병 예방에 효과적입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 물은 많이 마실수록 좋으므로 하루 10리터 이상 마시는 것이 권장된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 과도한 수분 섭취는 오히려 위험할 수 있어 무작정 많이 마시는 것은 권장되지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 규칙적인 운동은 심혈관 건강에 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 꾸준한 운동은 심장과 혈관 건강을 좋게 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 비타민 C는 지용성 비타민이라 몸에 과도하게 축적된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 비타민 C는 수용성이라 남으면 소변으로 빠져나갑니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 충분한 수면은 면역력 유지에 중요하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 잠이 부족하면 면역 기능이 떨어질 수 있어 충분한 수면이 중요합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 흡연은 폐암 위험과 관련이 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 흡연은 폐암을 비롯한 여러 암과 밀접하게 관련되어 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 과도한 음주는 간 건강에 해로울 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 지나친 음주는 지방간·간경변 등 간 질환 위험을 높입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 혈액형은 A, B, O 세 가지뿐이며 AB형은 존재하지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> ABO 혈액형은 A, B, O, AB의 네 가지입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 심장은 온몸으로 혈액을 순환시키는 기관이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 심장은 펌프처럼 뛰며 혈액을 온몸으로 보냅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사람의 폐는 몸의 왼쪽에만 하나 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 폐는 가슴 좌우에 하나씩 모두 두 개 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 규칙적이고 균형 잡힌 식사는 건강 유지에 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 식사 시간뿐 아니라 다양한 영양소와 적절한 식사량을 함께 고려하는 것이 중요합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 감기는 추운 날씨 자체가 직접적인 원인이 되어 걸린다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 감기는 바이러스 감염으로 걸리며, 추위는 직접 원인이 아니라 환경적 요인일 뿐입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 치아 건강을 위해 하루 두 번 이상 칫솔질하는 것이 좋다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 규칙적인 칫솔질은 치태를 제거해 충치와 잇몸병 예방에 도움이 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 어두운 곳에서 책을 읽으면 시력이 좋아진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 어두운 곳에서 읽으면 눈이 쉽게 피로해질 뿐 시력이 좋아지지는 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 자외선 차단제는 피부를 햇볕 손상으로부터 보호하는 데 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 자외선 차단제는 햇볕에 의한 화상을 줄이는 데 도움이 됩니다. FDA는 피부암·조기 피부 노화 위험을 줄이려면 UVA·UVB를 함께 막는 광범위 차단 제품(SPF 15 이상)을 지침대로 사용하고, 그늘·옷 등 다른 보호 조치도 병행하도록 안내합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 준비운동 없이 곧바로 격한 운동을 해도 부상 위험은 전혀 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 준비운동은 운동 강도를 서서히 높여 몸이 적응하도록 돕고 부상 위험을 줄이는 데 도움이 될 수 있습니다. 곧바로 격한 운동을 해도 위험이 전혀 없다는 주장은 옳지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> CDC는 18~60세 성인에게 하루 7시간 이상의 수면을 권장한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> CDC의 18~60세 기준은 하루 7시간 이상입니다. 61~64세는 7~9시간, 65세 이상은 7~8시간으로 연령별 안내가 다릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 아침 식사를 거르면 누구나 반드시 살이 빠진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 체중 변화에는 전체 섭취량과 신체 활동 등 여러 요인이 영향을 줍니다. 아침을 거르는 것만으로 누구나 체중이 감소한다고 보장할 수는 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 과일에도 당분이 들어 있어 지나치게 많이 먹으면 열량 섭취가 늘 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 과일은 건강에 좋지만 과당 등 당분이 있어 과다 섭취하면 열량이 늘 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 커피에는 카페인이 없어 잠을 방해하지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 커피에는 카페인이 들어 있어 늦은 시간에 마시면 수면을 방해할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 실외 공기 상태와 안전을 고려한 적절한 환기는 실내 공기 질 관리에 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 환기는 실내 오염 물질을 줄이는 데 도움이 됩니다. 다만 실외 오염이 심하거나 실내가 지나치게 춥거나 덥고 습해지는 상황은 고려해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 상처에 소독 없이 흙을 바르면 더 빨리 낫는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 상처에 흙을 바르면 오염과 감염 위험이 커집니다. 작은 베인 상처나 찰과상은 깨끗한 흐르는 물로 씻고 이물을 제거합니다. 이물이 남거나 깊은 상처라면 진료가 필요합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 예방접종은 특정 감염병을 예방하는 데 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 예방접종은 몸에 면역을 형성시켜 해당 감염병에 걸리거나 중증화되는 위험을 낮춥니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 비만은 건강에 아무런 영향을 주지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 비만은 당뇨병·심혈관 질환 등 여러 질환의 위험을 높이는 것으로 알려져 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 오래 앉아 있을 때는 중간중간 일어나 몸을 움직이는 것이 좋다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 장시간 앉아 있는 것은 건강에 좋지 않아, 자주 일어나 움직이는 것이 도움이 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 간접흡연은 주변 사람의 건강에 해를 끼치지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 간접흡연도 담배 연기 속 유해 물질에 노출되게 하여 주변 사람 건강에 해롭습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 짜게 먹는 식습관은 혈압 관리에 좋지 않을 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 나트륨을 많이 섭취하면 혈압이 오를 수 있어 짜게 먹는 습관은 주의가 필요합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 근육은 전혀 사용하지 않아도 저절로 점점 커진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 근육은 적절히 사용하고 자극해야 유지·성장하며, 쓰지 않으면 오히려 줄어듭니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 눈을 오래 쓸 때는 중간중간 먼 곳을 보며 쉬어 주는 것이 좋다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 가까운 곳을 오래 보면 눈이 피로해지므로 먼 곳을 보며 쉬면 눈의 피로를 덜 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 설탕이 든 탄산음료는 물 대신 마시기에 가장 좋은 음료다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 설탕이 든 탄산음료는 당과 열량이 높아 수분 보충용으로는 물이 더 적합합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 변의를 참지 않고 충분한 시간을 두고 화장실을 이용하는 습관은 배변 관리에 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 변의가 생기면 화장실을 이용하고 편안하게 충분한 시간을 두는 것이 도움이 됩니다. 변비가 있으면 의료진이 규칙적인 배변훈련을 제안할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 체중은 근육량과 무관하게 오직 지방의 양으로만 결정된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 체중은 지방뿐 아니라 근육·뼈·수분 등 여러 요소로 결정됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 나이와 위험요인에 맞게 권고되는 건강검진은 질병의 조기 발견에 도움이 될 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 적절한 검진은 증상이 없을 때 문제를 발견하는 데 도움이 됩니다. 검사마다 이점과 한계가 있어 대상과 주기를 확인해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 햇빛을 전혀 보지 않아도 몸에서 비타민 D는 충분히 만들어진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 비타민 D는 햇빛을 받아야 피부에서 잘 합성되므로, 햇빛이 부족하면 부족해질 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 성인의 정상 안정 시 심박수 범위는?</p><ol class="clist-choices"><li>분당 60~100회</li><li>분당 30~50회</li><li>분당 110~140회</li><li>분당 150~180회</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 분당 60~100회</p><p class="clist-expl"><b>해설</b> 건강한 성인은 보통 분당 60~100회입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 햇빛을 쬘 때 피부에서 만들어지는 비타민은?</p><ol class="clist-choices"><li>비타민 K</li><li>비타민 D</li><li>비타민 C</li><li>비타민 A</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 비타민 D</p><p class="clist-expl"><b>해설</b> 자외선 B가 피부에서 비타민 D 합성을 일으킵니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 항생제가 효과를 내는 감염은?</p><ol class="clist-choices"><li>곰팡이 감염</li><li>기생충 감염</li><li>세균 감염</li><li>바이러스 감염</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 세균 감염</p><p class="clist-expl"><b>해설</b> 감기 같은 바이러스 질환에는 항생제가 듣지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 혈액에서 노폐물을 걸러 오줌을 만드는 기관은?</p><ol class="clist-choices"><li>간</li><li>이자</li><li>지라</li><li>콩팥</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 콩팥</p><p class="clist-expl"><b>해설</b> 콩팥(신장)이 혈액을 여과합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 성인의 하루 권장 수면 시간으로 알맞은 것은?</p><ol class="clist-choices"><li>7~9시간</li><li>3~4시간</li><li>10~12시간</li><li>5시간 이하</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 7~9시간</p><p class="clist-expl"><b>해설</b> 성인은 하루 7~9시간이 권장됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 체온이 정상보다 높아진 상태를 무엇이라 하나요?</p><ol class="clist-choices"><li>빈혈</li><li>발열</li><li>저체온</li><li>탈수</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 발열</p><p class="clist-expl"><b>해설</b> 발열은 감염 등에 대한 몸의 반응입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> 우리 몸에서 가장 큰 내장 기관은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 간</p><p class="clist-expl"><b>해설</b> 피부를 제외하면 간이 가장 큰 기관입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> 고혈압을 뜻하는 의학 용어를 쓰세요.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 고혈압 <span class="also">(함께 인정: hypertension)</span></p><p class="clist-expl"><b>해설</b> 동맥 혈압이 지속적으로 높은 상태입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> 괴혈병을 예방하며 감귤류에 많은 비타민의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 비타민 C <span class="also">(함께 인정: C, 아스코르브산)</span></p><p class="clist-expl"><b>해설</b> 비타민 C는 콜라겐 합성에 필요합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> MedlinePlus의 발열 안내가 대표적인 정상 체온으로 설명하는 섭씨 온도는 약 몇 도인가요? (정수 숫자만)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 37</p><p class="clist-expl"><b>해설</b> 해당 안내의 대표값은 약 37°C입니다. 정상 체온은 사람마다 다르며 이 값 하나로 정상·질병을 판정하지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> 체질량지수를 뜻하는 세 글자 영어 약자는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> BMI</p><p class="clist-expl"><b>해설</b> 몸무게를 키의 제곱으로 나눈 값입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> 인슐린을 분비하는 기관의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 이자 <span class="also">(함께 인정: 췌장)</span></p><p class="clist-expl"><b>해설</b> 이자(췌장)의 베타세포에서 분비됩니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

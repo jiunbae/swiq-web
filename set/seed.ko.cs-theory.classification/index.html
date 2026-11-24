@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>패러다임 분류의 사회문화성 퀴즈 | Swiq</title>
-<meta name="description" content="패러다임 분류의 기준과 한계를 검토하고, 언어의 계산 방식과 메모리 모델의 명세 방식을 구별합니다. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="패러다임 분류의 기준과 한계를 검토하고, 언어의 계산 방식과 메모리 모델의 명세 방식을 구별합니다. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="패러다임 분류의 사회문화성 퀴즈 | Swiq">
-<meta property="og:description" content="패러다임 분류의 기준과 한계를 검토하고, 언어의 계산 방식과 메모리 모델의 명세 방식을 구별합니다. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="패러다임 분류의 기준과 한계를 검토하고, 언어의 계산 방식과 메모리 모델의 명세 방식을 구별합니다. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.cs-theory.classification/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.cs-theory.classification.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="패러다임 분류의 사회문화성 퀴즈 | Swiq">
-<meta name="twitter:description" content="패러다임 분류의 기준과 한계를 검토하고, 언어의 계산 방식과 메모리 모델의 명세 방식을 구별합니다. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="패러다임 분류의 기준과 한계를 검토하고, 언어의 계산 방식과 메모리 모델의 명세 방식을 구별합니다. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.cs-theory.classification.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"패러다임 분류의 사회문화성","description":"패러다임 분류의 기준과 한계를 검토하고, 언어의 계산 방식과 메모리 모델의 명세 방식을 구별합니다. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.cs-theory.classification/","inLanguage":"ko","about":{"@type":"Thing","name":"CS 이론"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"'제약을 만족하는 실행 관계의 존재를 명세한다'는 사실만을 선언형의 기준으로 삼으면, C++의 원자 접근 규칙도 그 기준에 포함될 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: C++ 규격은 원자 읽기가 관측하는 쓰기와 수정 순서,그로부터 유도되는 happens-before 관계가 함께 제약을 만족해야 한다고 설명합니다. 이를 선언형의 유일한 기준으로 삼는다는 가정에 대한 논증이며, 통상적인 언어 분류에 관한 규격의 선언은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"메모리 모델이 어떤 분류 기준을 만족한다는 사실만으로, 그 언어가 다른 모든 선언형 정의도 만족한다고 결론 낼 수는 없다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 한 기준의 충족은 다른 기준의 충족을 보장하지 않습니다. 실행을 관계와 제약으로 명세하는 방식과 프로그래머가 사용하는 언어의 계산 모델은 구별해야 합니다. C++·Java·Rust의 메모리 모델이 있다는 사실은 모든 정의에서 이 언어들이 선언형이라는 증명이 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"C++·Java는 공유 메모리 접근의 허용 동작을 규격으로 설명하며, Rust 표준 라이브러리도 원자 접근의 메모리 모델을 명시한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 실행 결과를 제약으로 명세하는 일과 명령형 코드를 작성하는 일은 모순되지 않습니다. C++의 원자 접근 규칙,Java의 JMM,Rust의 원자 접근 규칙은 각각의 적용 범위가 있으며,이 사실만으로 언어 전체를 같은 패러다임으로 분류하지는 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"비교 대상인 모든 언어에서 참인 존재 명제(∃)가 하나 있다는 사실만으로, 그 언어들을 선언형과 명령형으로 구별할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 그 사실만을 기준으로 삼으면 비교 대상 모두가 같은 판정을 받으므로 서로를 구별할 수 없습니다. 이는 질문에 주어진 가정에서 나오는 결론이며, 실제로 모든 언어가 특정 존재 명제를 만족한다는 주장은 아닙니다. 존재 기호의 등장 여부만이 아니라 명제의 내용과 해석을 명시해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Scala·JavaScript처럼 여러 프로그래밍 스타일을 지원하는 언어는 하나의 패러다임 이름만으로 모든 기능을 설명하기 어렵다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Scala는 함수형과 객체지향 스타일을 결합하고, JavaScript는 명령형·함수형·객체지향 스타일을 지원합니다. 이는 한 언어가 여러 성격을 가질 수 있다는 예이며, 각 패러다임의 형식적 정의가 불가능하다는 증명은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"타입 추론에서 타입의 존재를 묻는다는 사실만으로, 그 언어의 실행 방식이 선언형이라고 결론 내릴 수는 없다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 다마스–밀너의 타입 추론은 주어진 타입 환경에서 항에 타입을 부여할 수 있는지를 다룹니다. 이는 정적 타입 판단에 관한 문제입니다. 실행 방식으로 패러다임을 분류하려면 별도의 기준이 필요하며, 타입 존재에 관한 명제를 곧바로 실행 의미론의 성질로 취급해서는 안 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"C++의 메모리 모델에는 실행이 만족해야 하는 관계 제약이 전혀 없으므로, 명세의 어느 부분도 선언적인 방식으로 설명할 수 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: C++ 작업 초안은 원자 읽기가 관측하는 쓰기, 수정 순서, happens-before 관계가 함께 제약을 만족해야 한다고 설명합니다. 따라서 관계 제약이 전혀 없다는 주장은 틀립니다. 이런 명세 방식이 존재한다는 사실만으로 C++ 전체가 모든 정의에서 선언형 언어라는 결론이 나오지는 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"명령형과 선언형은 상호 배타적이라, 한 언어가 두 성격을 동시에 가질 수는 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 한 언어에서 선언형과 명령형 스타일을 함께 사용할 수 있습니다. 예를 들어 C#은 LINQ의 선언형 질의 구문과 foreach 같은 반복문을 함께 제공합니다. 이 공존이 모든 형식적 분류 기준을 무효로 만드는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"판 로이의 「Programming Paradigms for Dummies」 그림 3은 관계형·함수형 선언형 패러다임을 이름 붙은 상태가 없고 결정적이며 순차적인 범주에 놓고, 선언형 동시성도 별도로 설명한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 그림 3과 본문은 상태 지원을 이름의 유무, 결정성, 동시성으로 구분합니다. 함수형의 상태 전달 방식은 unnamed·deterministic·sequential로 설명하고, 동시성을 추가한 선언형 동시성은 unnamed·deterministic·concurrent로 설명합니다. 이를 단순히 모든 형태의 상태가 없다는 기준으로 바꿔 읽어서는 안 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"문헌에서 선언형이라는 표현을 비교할 때는, 무엇을 기술하는지에 관한 설명인지 상태·결정성 같은 계산 모델의 성질에 관한 분류인지 구별해야 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 판 로이는 제약 프로그래밍을 필요한 것을 기술한다는 의미에서 선언형이라고 설명하는 한편, 패러다임 지도에서는 이름 붙은 상태·결정성·동시성을 구분합니다. Microsoft는 LINQ의 query 구문을 선언형이라고 부릅니다. 이런 용례를 같은 형식적 정의로 간주하기 전에 대상과 기준을 확인해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"판 로이의 패러다임 지도는 프로그래밍 패러다임을 선언형과 명령형 정확히 둘로 나눈다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 「Programming Paradigms for Dummies」의 그림 2는 개념들의 조합을 27개 상자로 나타냅니다. 이 중 8개 상자에는 같은 개념 집합에 대응하는 두 패러다임 이름이 들어 있습니다. 따라서 단순한 선언형·명령형 이분법도, 이름이 정확히 27개라는 뜻도 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"판 로이의 「Programming Paradigms for Dummies」 그림 2에서 상자 사이의 화살표는 다음 패러다임으로 가기 위해 추가하는 개념을 나타낸다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 그림에는 클로저, 스레드, 단일 대입, cell 같은 개념을 추가하는 연결이 있습니다. 저자는 개념이 너무 적으면 프로그램이 복잡해지고 너무 많으면 추론이 복잡해질 수 있으므로, 문제에 필요한 개념을 선택하라고 설명합니다. 모든 추가가 언제나 같은 효과를 낸다는 법칙은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"판 로이의 「Programming Paradigms for Dummies」 그림 2에서 함수형 프로그래밍에 cell(상태)을 추가하는 화살표로 직접 연결되는 모델은? (1) 타입 추론 (2) 상태 기반·객체지향 모델 (3) 순수 함수형 모델 (4) 정규표현식","acceptedAnswer":{"@type":"Answer","text":"2. 상태 기반·객체지향 모델 — 해설: 그 연결은 순차 객체지향 프로그래밍과 상태를 가진 함수형 프로그래밍이 함께 적힌 상자로 이어집니다. 보기 중에서는 상태 기반·객체지향 모델이 이에 해당합니다. 출발점이나 추가하는 개념이 달라지면 다른 상자로 이어질 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"튜링 완전성만으로 어떤 언어가 명령형인지 선언형인지를 판별할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 튜링 완전성은 자원에 고정된 상한을 두지 않는 계산 모델의 계산 능력에 관한 성질입니다. 명령형 교육 언어 IMP와 타입 없는 람다 계산법처럼 표현과 실행 규칙이 다른 모델도 모두 튜링 완전할 수 있습니다. 따라서 이 성질만으로 명령형·선언형의 구분을 결정할 수는 없으며, 분류 기준을 별도로 명시해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"입출력을 적절히 부호화하고 자원에 고정된 상한을 두지 않을 때, 타입 없는 람다 계산법과 튜링 기계는 같은 계산 가능한 함수를 표현할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 두 형식적 계산 모델의 계산 능력 동등성에 관한 결과입니다. 같은 계산을 표현할 수 있다는 뜻이지, 표현 방식이나 실행 비용까지 같다는 뜻은 아닙니다. 이 결과를 모든 타입 체계의 람다 계산법이나 모든 프로그래밍 패러다임에 그대로 확대해서는 안 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"C++ 원자 접근 규칙은 읽기가 관측하는 쓰기와 수정 순서 등이 happens-before 및 일관성 제약을 함께 만족해야 한다고 요구한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 현재 C++ 작업 초안은 원자 읽기와 쓰기의 대응,선택한 수정 순서,규칙에서 유도되는 happens-before가 함께 제약을 만족해야 한다고 설명합니다. 모든 관계를 서로 독립적으로 임의 선택하는 것은 아니며,이 문장은 C++ 전체 의미론이나 모든 역사적 판본의 동일성을 주장하지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"순차 일관성(sequential consistency)은 모든 스레드가 물리적으로 같은 순간의 메모리를 동시에 본다는 뜻이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 순차 일관성은 각 스레드의 프로그램 순서를 보존하는 하나의 전체 순서로 실행 결과를 설명할 수 있다는 뜻입니다. 각 읽기는 그 순서에서 같은 위치에 마지막으로 쓴 값을 관측합니다. 물리적으로 같은 순간에 모든 스레드가 메모리를 읽는다는 뜻은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"happens-before는 전체 순서(total order)가 아니라 부분 순서(partial order)이며, 서로 순서가 정해지지 않은 두 접근이 존재할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 순서가 정해지지 않은 채로 남는 접근들이 있기 때문에 데이터 경쟁이라는 개념이 정의될 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"C++에서 서로 다른 스레드가 같은 메모리 위치를 읽거나 쓰고, 적어도 하나가 쓰기이며 적어도 하나가 비원자 접근일 때, 두 접근이 happens-before로 순서 지어지지 않으면 데이터 경쟁으로 미정의 동작이 발생한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 읽기·쓰기 접근에 한정한 데이터 경쟁 조건입니다. 양쪽 모두 원자 접근이면 이 조건의 데이터 경쟁에 해당하지 않습니다. C++의 전체 충돌 정의에는 객체 수명의 시작·종료도 포함되며, 규격은 잠재적 동시 실행과 신호 처리기의 별도 조건도 다룹니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"각 스레드의 프로그램 순서를 보존하는 전체 순서가 존재하고, 각 읽기가 그 순서에서 같은 위치에 마지막으로 쓴 값을 관측하는 메모리 일관성 모델의 이름은?","acceptedAnswer":{"@type":"Answer","text":"순차 일관성 / 순차일관성 / sequential consistency / SC / 순차적 일관성 — 해설: 순차 일관성(sequential consistency, SC)입니다. 프로그램 순서를 보존하는 전체 순서뿐 아니라 각 읽기가 그 순서의 최근 쓰기를 관측한다는 조건도 필요합니다. 실제 실행이 물리적으로 한 번에 하나의 연산만 수행해야 한다는 뜻은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"명령형 언어의 의미론은 언제나 한 단계씩 상태를 바꾸는 작동 의미론(operational semantics)으로만 주어진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 언어가 명령형으로 사용된다고 해서 실행의 의미를 반드시 단계별 상태 전이로만 명세해야 하는 것은 아닙니다. 예를 들어 C++의 원자 접근 규칙은 읽기가 관측하는 쓰기와 수정 순서 등이 함께 만족해야 할 제약을 설명합니다. 언어의 사용 스타일과 의미를 기술하는 방법은 구별해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"'유효한 실행이 무엇인가'를 관계의 존재 조건으로 규정하는 방식은, 절차를 지정하지 않고 조건을 만족하는 답을 요구한다는 점에서 제약 만족 문제의 형태와 닮았다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 후보 실행의 읽기·쓰기 관계와 순서가 규격의 제약을 만족하는지 따지는 관점에서 닮았다는 뜻입니다. 이는 명세 방식에 관한 비유이며,구현이 실행 중 제약 해결기를 돌려야 한다거나 언어 전체가 선언형이라는 뜻은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Prolog 프로그램은 '무엇이 참인가'라는 선언적 읽기만으로 완전히 이해할 수 있고, 절의 순서나 cut(!) 같은 제어 요소는 의미에 영향을 주지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: cut(!)은 자신이 속한 술어 호출 이후 만들어진 선택점을 제거해, 현재 절과 cut 왼쪽 목표의 선택에 커밋합니다. 따라서 사용할 위치에 따라 탐색 가능한 답을 바꿀 수 있습니다. 모든 cut이 해집합을 바꾸는 것은 아니지만, 제어 요소를 항상 무시해도 된다는 주장은 틀립니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"힌들리–밀너 타입 추론은, 자유 타입 변수가 없는 주어진 타입 환경에서 항에 부여할 수 있는 타입 스킴이 존재하는지를 판정하고, 존재하면 주 타입 스킴을 구할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 다마스–밀너의 알고리즘 W는 타입 단일화를 사용하며, 위 조건에서 타입을 부여할 수 있는 항의 주 타입 스킴을 계산합니다. 이는 정적 타입 판단에 관한 존재 문제로, 프로그램 실행 중 값을 찾는 과정과 구별됩니다. 타입 환경에 자유 타입 변수가 있는 일반적인 정리는 환경에 대한 치환도 함께 고려합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"패러다임 분류가 형식적으로 엄밀하지 않다면 그 분류는 쓸모가 없으므로 폐기해야 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 분류의 경계가 겹친다는 이유만으로 그 용어가 쓸모없어지는 것은 아닙니다. 예를 들어 Scala 공식 교육 자료는 객체지향·함수형 모델링을 구분해 설명합니다. 이런 구분은 학습할 기법을 안내하는 데 쓰일 수 있으며, 모든 언어를 서로 겹치지 않는 부류로 나눠야만 유용한 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Java에 원시 타입·정적 메서드·람다가 있다는 사실만으로 Java의 객체지향 언어 분류가 부정되는 것은 아니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Java 언어 규격은 Java를 클래스 기반 객체지향 언어로 소개하면서 원시 타입과 클래스 메서드도 정의합니다. 람다의 평가 결과 역시 함수형 인터페이스의 인스턴스입니다. 개별 기능의 존재를 곧바로 객체지향 분류의 반증으로 삼아서는 안 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"C++에서 서로 다른 스레드가 같은 위치를 읽거나 쓰고, 적어도 하나가 쓰기이며 적어도 하나가 비원자 접근일 때, 두 접근이 happens-before로 순서 지어지지 않아 미정의 동작을 일으키는 상황의 이름은?","acceptedAnswer":{"@type":"Answer","text":"데이터 경쟁 / 데이터경쟁 / 데이터 레이스 / data race — 해설: 데이터 경쟁(data race)입니다. 여기서는 읽기·쓰기 접근의 경우를 묻습니다. 실행 순서에 따라 결과가 달라지는 일반적인 레이스 컨디션은 더 넓은 개념으로, 원자 연산만 사용해 데이터 경쟁이 없어도 발생할 수 있습니다. C++의 전체 충돌 정의에는 객체 수명의 시작·종료도 포함됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"SQL을 사용하는 데이터베이스에는 조건 분기나 반복문을 작성할 수 있는 절차적 확장이 전혀 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 예를 들어 PostgreSQL의 PL/pgSQL은 SQL에 제어 구조를 더하는 절차적 언어로, IF·CASE와 LOOP·WHILE·FOR 등을 제공합니다. SQL 질의 자체의 성격과 데이터베이스가 함께 제공하는 절차적 언어는 구별해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"어떤 언어가 다중 패러다임이라면 그 언어에는 지배적인 스타일이나 관용구가 존재하지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 여러 스타일을 지원하는 언어에도 관례가 있을 수 있습니다. Scala 공식 자료는 명명 규칙과 스타일 지침을 제시합니다. 이는 모든 사용자가 하나의 스타일에 동의한다거나 그 관례만으로 패러다임 분류가 결정된다는 뜻은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정교한 메모리 모델은 C++에만 있는 특수 장치이고 자바나 Rust에는 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Java에는 JLS에 명시된 메모리 모델이 있고, Rust 표준 라이브러리도 원자 접근의 메모리 모델을 설명합니다. Rust 원자 연산은 consume을 제외한 C++20 원자 규칙을 따르되, 객체 기반인 C++ 규칙을 접근 기반인 Rust에 맞게 해석합니다. 세 언어의 모든 의미론이 동일하거나 모두 선언형 언어가 된다는 뜻은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Python 공식 문서는 Python을 절차형·객체지향·함수형 접근을 지원하는 다중 패러다임 언어로 설명한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 한 언어가 여러 프로그래밍 접근을 지원할 수 있습니다. 따라서 언어 이름 하나를 보고 오직 한 패러다임만 사용할 수 있다고 단정하면 안 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Python을 오직 하나의 패러다임으로만 분류하기 어려운 이유로 가장 적절한 것은? (1) 절차형·객체지향·함수형 접근을 함께 지원하기 때문에 (2) 프로그래밍 언어가 세상에 하나뿐이기 때문에 (3) 컴파일러가 존재하지 않기 때문에 (4) 모든 언어의 문법이 같기 때문에","acceptedAnswer":{"@type":"Answer","text":"1. 절차형·객체지향·함수형 접근을 함께 지원하기 때문에 — 해설: Python 공식 문서는 절차형·객체지향·함수형 접근을 함께 지원한다고 설명합니다. 이는 모든 언어가 같은 성격이라는 뜻은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Python처럼 여러 프로그래밍 패러다임을 지원하는 언어를 무엇이라고 하는가?","acceptedAnswer":{"@type":"Answer","text":"다중 패러다임 언어 / 다중패러다임 언어 / 다중 패러다임 / 다중패러다임 / multi-paradigm / multiparadigm / multi-paradigm language — 해설: 다중 패러다임 언어라고 합니다. 같은 프로그램 안에서도 부분별로 서로 다른 접근을 사용할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다중 패러다임 언어로 작성한 큰 프로그램에서는 부분마다 서로 다른 프로그래밍 접근을 사용할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: Python 공식 문서는 GUI 부분을 객체지향으로, 처리 로직을 절차형이나 함수형으로 작성하는 예를 듭니다. 언어 전체에 붙인 분류와 개별 코드의 작성 방식을 구분해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"SQL 질의가 원하는 데이터 집합을 명세하고 엔진이 테이블 스캔이나 인덱스 사용을 결정한다는 예에서 구분하는 것은? (1) 질의 파일의 크기와 컴퓨터 화면의 크기 (2) 프로그래밍 언어의 개수와 컴파일러의 개수 (3) 원하는 결과의 명세와 이를 계산하는 실행 방법 (4) SQL 문장의 글자 수와 답안의 글자 수","acceptedAnswer":{"@type":"Answer","text":"3. 원하는 결과의 명세와 이를 계산하는 실행 방법 — 해설: Python 공식 문서의 선언형 언어 예입니다. SQL 질의가 원하는 결과를 기술하고, SQL 엔진이 이를 계산할 실행 방법을 결정합니다. 이 예만으로 모든 언어의 패러다임 경계가 정해지는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Van Roy의 패러다임 분류는 핵심 언어가 지원하는 계산 개념을 기준으로 패러다임을 비교한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 패러다임을 비교하는 구체적인 기준의 한 예입니다. 저자는 언어가 특정 패러다임 아래에 표시되어도 그 언어와 패러다임이 완벽히 일치한다는 뜻은 아니라고 설명합니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">CS 이론</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.cs-theory.classification">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.cs-theory.classification">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.cs-theory.classification">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.cs-theory.classification.swiq" download="seed.ko.cs-theory.classification.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.cs-theory.classification.json" download="seed.ko.cs-theory.classification.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;제약을 만족하는 실행 관계의 존재를 명세한다&#x27;는 사실만을 선언형의 기준으로 삼으면, C++의 원자 접근 규칙도 그 기준에 포함될 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> C++ 규격은 원자 읽기가 관측하는 쓰기와 수정 순서,그로부터 유도되는 happens-before 관계가 함께 제약을 만족해야 한다고 설명합니다. 이를 선언형의 유일한 기준으로 삼는다는 가정에 대한 논증이며, 통상적인 언어 분류에 관한 규격의 선언은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 메모리 모델이 어떤 분류 기준을 만족한다는 사실만으로, 그 언어가 다른 모든 선언형 정의도 만족한다고 결론 낼 수는 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 한 기준의 충족은 다른 기준의 충족을 보장하지 않습니다. 실행을 관계와 제약으로 명세하는 방식과 프로그래머가 사용하는 언어의 계산 모델은 구별해야 합니다. C++·Java·Rust의 메모리 모델이 있다는 사실은 모든 정의에서 이 언어들이 선언형이라는 증명이 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> C++·Java는 공유 메모리 접근의 허용 동작을 규격으로 설명하며, Rust 표준 라이브러리도 원자 접근의 메모리 모델을 명시한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 실행 결과를 제약으로 명세하는 일과 명령형 코드를 작성하는 일은 모순되지 않습니다. C++의 원자 접근 규칙,Java의 JMM,Rust의 원자 접근 규칙은 각각의 적용 범위가 있으며,이 사실만으로 언어 전체를 같은 패러다임으로 분류하지는 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 비교 대상인 모든 언어에서 참인 존재 명제(∃)가 하나 있다는 사실만으로, 그 언어들을 선언형과 명령형으로 구별할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 그 사실만을 기준으로 삼으면 비교 대상 모두가 같은 판정을 받으므로 서로를 구별할 수 없습니다. 이는 질문에 주어진 가정에서 나오는 결론이며, 실제로 모든 언어가 특정 존재 명제를 만족한다는 주장은 아닙니다. 존재 기호의 등장 여부만이 아니라 명제의 내용과 해석을 명시해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> Scala·JavaScript처럼 여러 프로그래밍 스타일을 지원하는 언어는 하나의 패러다임 이름만으로 모든 기능을 설명하기 어렵다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Scala는 함수형과 객체지향 스타일을 결합하고, JavaScript는 명령형·함수형·객체지향 스타일을 지원합니다. 이는 한 언어가 여러 성격을 가질 수 있다는 예이며, 각 패러다임의 형식적 정의가 불가능하다는 증명은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 타입 추론에서 타입의 존재를 묻는다는 사실만으로, 그 언어의 실행 방식이 선언형이라고 결론 내릴 수는 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 다마스–밀너의 타입 추론은 주어진 타입 환경에서 항에 타입을 부여할 수 있는지를 다룹니다. 이는 정적 타입 판단에 관한 문제입니다. 실행 방식으로 패러다임을 분류하려면 별도의 기준이 필요하며, 타입 존재에 관한 명제를 곧바로 실행 의미론의 성질로 취급해서는 안 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> C++의 메모리 모델에는 실행이 만족해야 하는 관계 제약이 전혀 없으므로, 명세의 어느 부분도 선언적인 방식으로 설명할 수 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> C++ 작업 초안은 원자 읽기가 관측하는 쓰기, 수정 순서, happens-before 관계가 함께 제약을 만족해야 한다고 설명합니다. 따라서 관계 제약이 전혀 없다는 주장은 틀립니다. 이런 명세 방식이 존재한다는 사실만으로 C++ 전체가 모든 정의에서 선언형 언어라는 결론이 나오지는 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 명령형과 선언형은 상호 배타적이라, 한 언어가 두 성격을 동시에 가질 수는 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 한 언어에서 선언형과 명령형 스타일을 함께 사용할 수 있습니다. 예를 들어 C#은 LINQ의 선언형 질의 구문과 foreach 같은 반복문을 함께 제공합니다. 이 공존이 모든 형식적 분류 기준을 무효로 만드는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 판 로이의 「Programming Paradigms for Dummies」 그림 3은 관계형·함수형 선언형 패러다임을 이름 붙은 상태가 없고 결정적이며 순차적인 범주에 놓고, 선언형 동시성도 별도로 설명한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 그림 3과 본문은 상태 지원을 이름의 유무, 결정성, 동시성으로 구분합니다. 함수형의 상태 전달 방식은 unnamed·deterministic·sequential로 설명하고, 동시성을 추가한 선언형 동시성은 unnamed·deterministic·concurrent로 설명합니다. 이를 단순히 모든 형태의 상태가 없다는 기준으로 바꿔 읽어서는 안 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 문헌에서 선언형이라는 표현을 비교할 때는, 무엇을 기술하는지에 관한 설명인지 상태·결정성 같은 계산 모델의 성질에 관한 분류인지 구별해야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 판 로이는 제약 프로그래밍을 필요한 것을 기술한다는 의미에서 선언형이라고 설명하는 한편, 패러다임 지도에서는 이름 붙은 상태·결정성·동시성을 구분합니다. Microsoft는 LINQ의 query 구문을 선언형이라고 부릅니다. 이런 용례를 같은 형식적 정의로 간주하기 전에 대상과 기준을 확인해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 판 로이의 패러다임 지도는 프로그래밍 패러다임을 선언형과 명령형 정확히 둘로 나눈다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 「Programming Paradigms for Dummies」의 그림 2는 개념들의 조합을 27개 상자로 나타냅니다. 이 중 8개 상자에는 같은 개념 집합에 대응하는 두 패러다임 이름이 들어 있습니다. 따라서 단순한 선언형·명령형 이분법도, 이름이 정확히 27개라는 뜻도 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 판 로이의 「Programming Paradigms for Dummies」 그림 2에서 상자 사이의 화살표는 다음 패러다임으로 가기 위해 추가하는 개념을 나타낸다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 그림에는 클로저, 스레드, 단일 대입, cell 같은 개념을 추가하는 연결이 있습니다. 저자는 개념이 너무 적으면 프로그램이 복잡해지고 너무 많으면 추론이 복잡해질 수 있으므로, 문제에 필요한 개념을 선택하라고 설명합니다. 모든 추가가 언제나 같은 효과를 낸다는 법칙은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 판 로이의 「Programming Paradigms for Dummies」 그림 2에서 함수형 프로그래밍에 cell(상태)을 추가하는 화살표로 직접 연결되는 모델은?</p><ol class="clist-choices"><li>타입 추론</li><li>상태 기반·객체지향 모델</li><li>순수 함수형 모델</li><li>정규표현식</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 상태 기반·객체지향 모델</p><p class="clist-expl"><b>해설</b> 그 연결은 순차 객체지향 프로그래밍과 상태를 가진 함수형 프로그래밍이 함께 적힌 상자로 이어집니다. 보기 중에서는 상태 기반·객체지향 모델이 이에 해당합니다. 출발점이나 추가하는 개념이 달라지면 다른 상자로 이어질 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 튜링 완전성만으로 어떤 언어가 명령형인지 선언형인지를 판별할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 튜링 완전성은 자원에 고정된 상한을 두지 않는 계산 모델의 계산 능력에 관한 성질입니다. 명령형 교육 언어 IMP와 타입 없는 람다 계산법처럼 표현과 실행 규칙이 다른 모델도 모두 튜링 완전할 수 있습니다. 따라서 이 성질만으로 명령형·선언형의 구분을 결정할 수는 없으며, 분류 기준을 별도로 명시해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 입출력을 적절히 부호화하고 자원에 고정된 상한을 두지 않을 때, 타입 없는 람다 계산법과 튜링 기계는 같은 계산 가능한 함수를 표현할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 두 형식적 계산 모델의 계산 능력 동등성에 관한 결과입니다. 같은 계산을 표현할 수 있다는 뜻이지, 표현 방식이나 실행 비용까지 같다는 뜻은 아닙니다. 이 결과를 모든 타입 체계의 람다 계산법이나 모든 프로그래밍 패러다임에 그대로 확대해서는 안 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> C++ 원자 접근 규칙은 읽기가 관측하는 쓰기와 수정 순서 등이 happens-before 및 일관성 제약을 함께 만족해야 한다고 요구한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 현재 C++ 작업 초안은 원자 읽기와 쓰기의 대응,선택한 수정 순서,규칙에서 유도되는 happens-before가 함께 제약을 만족해야 한다고 설명합니다. 모든 관계를 서로 독립적으로 임의 선택하는 것은 아니며,이 문장은 C++ 전체 의미론이나 모든 역사적 판본의 동일성을 주장하지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 순차 일관성(sequential consistency)은 모든 스레드가 물리적으로 같은 순간의 메모리를 동시에 본다는 뜻이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 순차 일관성은 각 스레드의 프로그램 순서를 보존하는 하나의 전체 순서로 실행 결과를 설명할 수 있다는 뜻입니다. 각 읽기는 그 순서에서 같은 위치에 마지막으로 쓴 값을 관측합니다. 물리적으로 같은 순간에 모든 스레드가 메모리를 읽는다는 뜻은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> happens-before는 전체 순서(total order)가 아니라 부분 순서(partial order)이며, 서로 순서가 정해지지 않은 두 접근이 존재할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 순서가 정해지지 않은 채로 남는 접근들이 있기 때문에 데이터 경쟁이라는 개념이 정의될 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> C++에서 서로 다른 스레드가 같은 메모리 위치를 읽거나 쓰고, 적어도 하나가 쓰기이며 적어도 하나가 비원자 접근일 때, 두 접근이 happens-before로 순서 지어지지 않으면 데이터 경쟁으로 미정의 동작이 발생한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 읽기·쓰기 접근에 한정한 데이터 경쟁 조건입니다. 양쪽 모두 원자 접근이면 이 조건의 데이터 경쟁에 해당하지 않습니다. C++의 전체 충돌 정의에는 객체 수명의 시작·종료도 포함되며, 규격은 잠재적 동시 실행과 신호 처리기의 별도 조건도 다룹니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">주관식</span> 각 스레드의 프로그램 순서를 보존하는 전체 순서가 존재하고, 각 읽기가 그 순서에서 같은 위치에 마지막으로 쓴 값을 관측하는 메모리 일관성 모델의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 순차 일관성 <span class="also">(함께 인정: 순차일관성, sequential consistency, SC, 순차적 일관성)</span></p><p class="clist-expl"><b>해설</b> 순차 일관성(sequential consistency, SC)입니다. 프로그램 순서를 보존하는 전체 순서뿐 아니라 각 읽기가 그 순서의 최근 쓰기를 관측한다는 조건도 필요합니다. 실제 실행이 물리적으로 한 번에 하나의 연산만 수행해야 한다는 뜻은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 명령형 언어의 의미론은 언제나 한 단계씩 상태를 바꾸는 작동 의미론(operational semantics)으로만 주어진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 언어가 명령형으로 사용된다고 해서 실행의 의미를 반드시 단계별 상태 전이로만 명세해야 하는 것은 아닙니다. 예를 들어 C++의 원자 접근 규칙은 읽기가 관측하는 쓰기와 수정 순서 등이 함께 만족해야 할 제약을 설명합니다. 언어의 사용 스타일과 의미를 기술하는 방법은 구별해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> &#x27;유효한 실행이 무엇인가&#x27;를 관계의 존재 조건으로 규정하는 방식은, 절차를 지정하지 않고 조건을 만족하는 답을 요구한다는 점에서 제약 만족 문제의 형태와 닮았다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 후보 실행의 읽기·쓰기 관계와 순서가 규격의 제약을 만족하는지 따지는 관점에서 닮았다는 뜻입니다. 이는 명세 방식에 관한 비유이며,구현이 실행 중 제약 해결기를 돌려야 한다거나 언어 전체가 선언형이라는 뜻은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> Prolog 프로그램은 &#x27;무엇이 참인가&#x27;라는 선언적 읽기만으로 완전히 이해할 수 있고, 절의 순서나 cut(!) 같은 제어 요소는 의미에 영향을 주지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> cut(!)은 자신이 속한 술어 호출 이후 만들어진 선택점을 제거해, 현재 절과 cut 왼쪽 목표의 선택에 커밋합니다. 따라서 사용할 위치에 따라 탐색 가능한 답을 바꿀 수 있습니다. 모든 cut이 해집합을 바꾸는 것은 아니지만, 제어 요소를 항상 무시해도 된다는 주장은 틀립니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 힌들리–밀너 타입 추론은, 자유 타입 변수가 없는 주어진 타입 환경에서 항에 부여할 수 있는 타입 스킴이 존재하는지를 판정하고, 존재하면 주 타입 스킴을 구할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 다마스–밀너의 알고리즘 W는 타입 단일화를 사용하며, 위 조건에서 타입을 부여할 수 있는 항의 주 타입 스킴을 계산합니다. 이는 정적 타입 판단에 관한 존재 문제로, 프로그램 실행 중 값을 찾는 과정과 구별됩니다. 타입 환경에 자유 타입 변수가 있는 일반적인 정리는 환경에 대한 치환도 함께 고려합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 패러다임 분류가 형식적으로 엄밀하지 않다면 그 분류는 쓸모가 없으므로 폐기해야 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 분류의 경계가 겹친다는 이유만으로 그 용어가 쓸모없어지는 것은 아닙니다. 예를 들어 Scala 공식 교육 자료는 객체지향·함수형 모델링을 구분해 설명합니다. 이런 구분은 학습할 기법을 안내하는 데 쓰일 수 있으며, 모든 언어를 서로 겹치지 않는 부류로 나눠야만 유용한 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> Java에 원시 타입·정적 메서드·람다가 있다는 사실만으로 Java의 객체지향 언어 분류가 부정되는 것은 아니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Java 언어 규격은 Java를 클래스 기반 객체지향 언어로 소개하면서 원시 타입과 클래스 메서드도 정의합니다. 람다의 평가 결과 역시 함수형 인터페이스의 인스턴스입니다. 개별 기능의 존재를 곧바로 객체지향 분류의 반증으로 삼아서는 안 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">주관식</span> C++에서 서로 다른 스레드가 같은 위치를 읽거나 쓰고, 적어도 하나가 쓰기이며 적어도 하나가 비원자 접근일 때, 두 접근이 happens-before로 순서 지어지지 않아 미정의 동작을 일으키는 상황의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 데이터 경쟁 <span class="also">(함께 인정: 데이터경쟁, 데이터 레이스, data race)</span></p><p class="clist-expl"><b>해설</b> 데이터 경쟁(data race)입니다. 여기서는 읽기·쓰기 접근의 경우를 묻습니다. 실행 순서에 따라 결과가 달라지는 일반적인 레이스 컨디션은 더 넓은 개념으로, 원자 연산만 사용해 데이터 경쟁이 없어도 발생할 수 있습니다. C++의 전체 충돌 정의에는 객체 수명의 시작·종료도 포함됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> SQL을 사용하는 데이터베이스에는 조건 분기나 반복문을 작성할 수 있는 절차적 확장이 전혀 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 예를 들어 PostgreSQL의 PL/pgSQL은 SQL에 제어 구조를 더하는 절차적 언어로, IF·CASE와 LOOP·WHILE·FOR 등을 제공합니다. SQL 질의 자체의 성격과 데이터베이스가 함께 제공하는 절차적 언어는 구별해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 어떤 언어가 다중 패러다임이라면 그 언어에는 지배적인 스타일이나 관용구가 존재하지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 여러 스타일을 지원하는 언어에도 관례가 있을 수 있습니다. Scala 공식 자료는 명명 규칙과 스타일 지침을 제시합니다. 이는 모든 사용자가 하나의 스타일에 동의한다거나 그 관례만으로 패러다임 분류가 결정된다는 뜻은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정교한 메모리 모델은 C++에만 있는 특수 장치이고 자바나 Rust에는 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Java에는 JLS에 명시된 메모리 모델이 있고, Rust 표준 라이브러리도 원자 접근의 메모리 모델을 설명합니다. Rust 원자 연산은 consume을 제외한 C++20 원자 규칙을 따르되, 객체 기반인 C++ 규칙을 접근 기반인 Rust에 맞게 해석합니다. 세 언어의 모든 의미론이 동일하거나 모두 선언형 언어가 된다는 뜻은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> Python 공식 문서는 Python을 절차형·객체지향·함수형 접근을 지원하는 다중 패러다임 언어로 설명한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 한 언어가 여러 프로그래밍 접근을 지원할 수 있습니다. 따라서 언어 이름 하나를 보고 오직 한 패러다임만 사용할 수 있다고 단정하면 안 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">4지선다</span> Python을 오직 하나의 패러다임으로만 분류하기 어려운 이유로 가장 적절한 것은?</p><ol class="clist-choices"><li>절차형·객체지향·함수형 접근을 함께 지원하기 때문에</li><li>프로그래밍 언어가 세상에 하나뿐이기 때문에</li><li>컴파일러가 존재하지 않기 때문에</li><li>모든 언어의 문법이 같기 때문에</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 절차형·객체지향·함수형 접근을 함께 지원하기 때문에</p><p class="clist-expl"><b>해설</b> Python 공식 문서는 절차형·객체지향·함수형 접근을 함께 지원한다고 설명합니다. 이는 모든 언어가 같은 성격이라는 뜻은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">주관식</span> Python처럼 여러 프로그래밍 패러다임을 지원하는 언어를 무엇이라고 하는가?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 다중 패러다임 언어 <span class="also">(함께 인정: 다중패러다임 언어, 다중 패러다임, 다중패러다임, multi-paradigm, multiparadigm, multi-paradigm language)</span></p><p class="clist-expl"><b>해설</b> 다중 패러다임 언어라고 합니다. 같은 프로그램 안에서도 부분별로 서로 다른 접근을 사용할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 다중 패러다임 언어로 작성한 큰 프로그램에서는 부분마다 서로 다른 프로그래밍 접근을 사용할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> Python 공식 문서는 GUI 부분을 객체지향으로, 처리 로직을 절차형이나 함수형으로 작성하는 예를 듭니다. 언어 전체에 붙인 분류와 개별 코드의 작성 방식을 구분해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">4지선다</span> SQL 질의가 원하는 데이터 집합을 명세하고 엔진이 테이블 스캔이나 인덱스 사용을 결정한다는 예에서 구분하는 것은?</p><ol class="clist-choices"><li>질의 파일의 크기와 컴퓨터 화면의 크기</li><li>프로그래밍 언어의 개수와 컴파일러의 개수</li><li>원하는 결과의 명세와 이를 계산하는 실행 방법</li><li>SQL 문장의 글자 수와 답안의 글자 수</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 원하는 결과의 명세와 이를 계산하는 실행 방법</p><p class="clist-expl"><b>해설</b> Python 공식 문서의 선언형 언어 예입니다. SQL 질의가 원하는 결과를 기술하고, SQL 엔진이 이를 계산할 실행 방법을 결정합니다. 이 예만으로 모든 언어의 패러다임 경계가 정해지는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> Van Roy의 패러다임 분류는 핵심 언어가 지원하는 계산 개념을 기준으로 패러다임을 비교한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 패러다임을 비교하는 구체적인 기준의 한 예입니다. 저자는 언어가 특정 패러다임 아래에 표시되어도 그 언어와 패러다임이 완벽히 일치한다는 뜻은 아니라고 설명합니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

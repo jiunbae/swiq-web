@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>World Geography — quiz | Swiq</title>
-<meta name="description" content="Countries, oceans, and landmarks. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="description" content="Countries, oceans, and landmarks. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="World Geography — quiz | Swiq">
-<meta property="og:description" content="Countries, oceans, and landmarks. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta property="og:description" content="Countries, oceans, and landmarks. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.en.geography.world-geo/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.geography.world-geo.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="World Geography — quiz | Swiq">
-<meta name="twitter:description" content="Countries, oceans, and landmarks. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
+<meta name="twitter:description" content="Countries, oceans, and landmarks. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.en.geography.world-geo.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"World Geography","description":"Countries, oceans, and landmarks. All 48 cards with answers and explanations. Try 5 cards on the web, then practice up to 10 per Daily 10 session in the app.","url":"https://swiq.jiun.dev/set/seed.en.geography.world-geo/","inLanguage":"en","about":{"@type":"Thing","name":"Geography"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"The capital of France is Paris.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Paris is the capital and largest city of France."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Nile is a river in Africa.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The Nile flows through north-eastern Africa and is one of the world's longest rivers."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Australia is the name of a country and is also used for a continent.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Australia refers both to the country and to the continental landmass. These are two geographic uses of the same name; a country is a political unit, while a continent is a geographic division."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Pacific Ocean is the largest ocean on Earth.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The Pacific is the largest and deepest of Earth's oceans."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Mount Everest is the highest mountain above sea level.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: At about 8,849 metres, Everest is the highest mountain above sea level, in the Himalayas."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Japan is an island country in Asia.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Japan is made up of many islands off the east coast of Asia."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The capital of the United States is New York City.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The capital of the United States is Washington, D.C. New York is its largest city."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Amazon River is in Europe.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The Amazon River is in South America, not Europe."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Africa is the smallest continent.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Africa is the second-largest continent by area. Geoscience Australia identifies Australia as the smallest continental landmass."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Sahara Desert is located in South America.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The Sahara Desert is in northern Africa."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Russia is smaller in area than Italy.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Russia is the largest country in the world by area, far larger than Italy."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Atlantic Ocean is larger than the Pacific Ocean.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The Pacific Ocean is larger than the Atlantic Ocean."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The capital of Japan is Tokyo.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Tokyo is Japan's capital and one of the most populous metropolitan areas in the world."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The capital of Australia is Sydney.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Australia's national capital is Canberra. In the ABS population estimates for 30 June 2025, Greater Sydney had the largest population among Australia's Greater Capital City Statistical Areas."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Brazil is the largest country in South America.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Brazil is the largest country in South America by both area and population. IBGE reports about 8.51 million square kilometres and a 2022 census population of about 203 million, well ahead of Argentina, the next-largest by reported area."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Statue of Liberty is located in London.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The Statue of Liberty stands in New York Harbor in the United States; it was a gift from France."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The capital of Canada is Toronto.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Canada's capital is Ottawa; Toronto is the country's largest city."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The equator divides the Earth into the Northern and Southern Hemispheres.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The equator is an imaginary line around the middle of the Earth that separates the Northern Hemisphere from the Southern Hemisphere."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Canada shares a land border with the United States.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Canada and the United States share the longest border between two adjoining countries. The International Boundary Commission reports a total of 8,891 km, including both land and water sections."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The capital of Brazil is Rio de Janeiro.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Brazil's capital is Brasília, a planned city that replaced Rio de Janeiro as capital in 1960."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The capital of Italy is Rome.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Rome is Italy's capital and largest city, famous for its long history."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Mount Kilimanjaro is located in Europe.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Kilimanjaro is in Tanzania and is the highest mountain in Africa."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Arctic Ocean contains the world's warmest surface waters.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The Arctic Ocean is cold and has extensive sea ice. NOAA identifies the Indo-Pacific warm pool as the warmest part of the global ocean. Arctic sea ice expands in winter and retreats in summer."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Antarctica is the coldest continent on Earth.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Antarctica is almost entirely covered by a thick ice sheet. Vostok Station holds the WMO record for the lowest air temperature measured at a weather station: -89.2°C on 21 July 1983."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Switzerland has a long ocean coastline.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Switzerland is a landlocked country in the Alps with no coastline at all."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Egypt is a country in Africa.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Egypt lies in the north-east corner of Africa, with a small part of its territory, the Sinai Peninsula, in Asia."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Alps are a mountain range in Europe.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The Alps stretch across several European countries, including France, Switzerland, Italy, and Austria."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The capital of South Korea is Busan.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: South Korea's capital is Seoul. Busan's official city overview, using 2025 figures, describes it as the country's second-largest city; it is also a major seaport."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Greenland is the largest island in the world.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: Greenland is the world's largest island; Australia is bigger but is counted as a continent."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"England and France are connected by a bridge.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: There is no bridge between them; they are linked by the Channel Tunnel, an undersea rail tunnel beneath the English Channel."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Andes mountain range is in South America.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The Andes run along the western edge of South America and form the longest mountain range on land."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Madagascar is an island off the coast of India.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: Madagascar lies in the Indian Ocean off the south-east coast of Africa, not near India."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The shore of the Dead Sea is the highest point on Earth's land surface.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: The Dead Sea shore is the lowest point on exposed dry land, more than 400 metres below sea level."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Mediterranean Sea lies between Europe and Africa.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The Mediterranean separates southern Europe from northern Africa and connects to the Atlantic through the Strait of Gibraltar."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"New Zealand is part of the continent of Asia.","acceptedAnswer":{"@type":"Answer","text":"X — Explanation: New Zealand is an island country in Oceania, in the south-western Pacific Ocean."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"The Great Barrier Reef is located off the coast of Australia.","acceptedAnswer":{"@type":"Answer","text":"O — Explanation: The Great Barrier Reef, the world's largest coral reef system, lies off the north-east coast of Australia."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"According to the USGS list of the world's longest rivers, which river is the longest? (1) The Nile (2) The Amazon (3) The Yangtze (4) The Mississippi","acceptedAnswer":{"@type":"Answer","text":"1. The Nile — Explanation: The USGS list gives the Nile a length of roughly 6,650 km. River lengths can vary with the choice of source and measurement method. The Amazon carries the greatest volume of water; discharge and length are different measurements."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which continent contains the Sahara Desert? (1) South America (2) Africa (3) Asia (4) Australia","acceptedAnswer":{"@type":"Answer","text":"2. Africa — Explanation: The Sahara spans northern Africa and is the largest hot desert on Earth."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which ocean lies between Africa and Australia? (1) The Pacific Ocean (2) The Arctic Ocean (3) The Indian Ocean (4) The Atlantic Ocean","acceptedAnswer":{"@type":"Answer","text":"3. The Indian Ocean — Explanation: The Indian Ocean is bounded by Africa to the west and Australia to the east."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"According to UN population estimates, which country became the world's most populous country in 2023? (1) China (2) The United States (3) Indonesia (4) India","acceptedAnswer":{"@type":"Answer","text":"4. India — Explanation: UN estimates placed India ahead of China in population in 2023. The timing of the crossover is estimated, rather than established by a census taken on that exact day."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Mount Everest sits on the border between which two countries? (1) Nepal and China (2) India and Nepal (3) China and Bhutan (4) India and Bhutan","acceptedAnswer":{"@type":"Answer","text":"1. Nepal and China — Explanation: Everest straddles the Nepal–Tibet (China) border in the Himalaya."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which is the smallest country in the world by area? (1) Liechtenstein (2) Vatican City (3) Monaco (4) San Marino","acceptedAnswer":{"@type":"Answer","text":"2. Vatican City — Explanation: Vatican City is the smallest independent state. Its official geography page gives its area as about 0.44 square kilometres."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the capital of New Zealand?","acceptedAnswer":{"@type":"Answer","text":"Wellington — Explanation: Wellington is the capital of New Zealand. In the 2023 census figures reported by EHINZ, Auckland was the largest city by population."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which ocean is the smallest?","acceptedAnswer":{"@type":"Answer","text":"Arctic / the Arctic / Arctic Ocean / the Arctic Ocean — Explanation: The Arctic Ocean is the smallest of the five oceans and the shallowest by average depth."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Which desert is the largest hot desert in the world?","acceptedAnswer":{"@type":"Answer","text":"Sahara / the Sahara / Sahara Desert / the Sahara Desert — Explanation: The Sahara is the world's largest hot desert. ESA describes its area as about 9 million square kilometres."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the capital of Canada?","acceptedAnswer":{"@type":"Answer","text":"Ottawa — Explanation: Ottawa is the capital; Toronto is the largest city."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Name the highest mountain in the world above sea level.","acceptedAnswer":{"@type":"Answer","text":"Everest / Mount Everest / Mt Everest — Explanation: Everest reaches 8,849 metres above sea level."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"What is the capital of Brazil?","acceptedAnswer":{"@type":"Answer","text":"Brasilia / Brasília — Explanation: Brasília was built inland and became the capital in 1960."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">File format (Korean)</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/?lang=en">← All sets</a>
   <span class="cat-badge">Geography</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">If the app is installed, ‘Open in the app’ opens this set directly.</p>
     <div class="tf-line">
       <span>Don’t have the app yet?</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">Get it on App Store</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.en.geography.world-geo">Get it on App Store</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>43 more cards are in the app. If you have it, the button below opens this set; after installing, come back to this page and tap it again.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.en.geography.world-geo">Open this set in the app</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">Get it on App Store</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.en.geography.world-geo">Get it on App Store</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">Looks like the app isn&#x27;t installed. Get it on App Store, then come back and tap again.</p>
     </div>
-    <p class="lock">Answers &amp; explanations are not in this page; they load only when you answer. View the full content in the app or download files.</p>
+    <p class="lock">Every card&#x27;s answer and explanation is under &#x27;All cards&#x27; below. The same content is in the download files, which open in the app.</p>
     <p class="dl-line">Files:
       <a href="seed.en.geography.world-geo.swiq" download="seed.en.geography.world-geo.swiq">Download .swiq</a> ·
       <a href="seed.en.geography.world-geo.json" download="seed.en.geography.world-geo.json">Download .json</a> ·
       <a href="/format/">Format</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">All 48 cards</h2>
+    <p class="sub">Tap a card to show its answer.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> The capital of France is Paris.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Paris is the capital and largest city of France.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Nile is a river in Africa.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The Nile flows through north-eastern Africa and is one of the world&#x27;s longest rivers.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> Australia is the name of a country and is also used for a continent.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Australia refers both to the country and to the continental landmass. These are two geographic uses of the same name; a country is a political unit, while a continent is a geographic division.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Pacific Ocean is the largest ocean on Earth.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The Pacific is the largest and deepest of Earth&#x27;s oceans.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> Mount Everest is the highest mountain above sea level.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> At about 8,849 metres, Everest is the highest mountain above sea level, in the Himalayas.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> Japan is an island country in Asia.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Japan is made up of many islands off the east coast of Asia.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> The capital of the United States is New York City.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The capital of the United States is Washington, D.C. New York is its largest city.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Amazon River is in Europe.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The Amazon River is in South America, not Europe.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> Africa is the smallest continent.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Africa is the second-largest continent by area. Geoscience Australia identifies Australia as the smallest continental landmass.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Sahara Desert is located in South America.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The Sahara Desert is in northern Africa.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> Russia is smaller in area than Italy.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Russia is the largest country in the world by area, far larger than Italy.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Atlantic Ocean is larger than the Pacific Ocean.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The Pacific Ocean is larger than the Atlantic Ocean.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> The capital of Japan is Tokyo.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Tokyo is Japan&#x27;s capital and one of the most populous metropolitan areas in the world.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> The capital of Australia is Sydney.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Australia&#x27;s national capital is Canberra. In the ABS population estimates for 30 June 2025, Greater Sydney had the largest population among Australia&#x27;s Greater Capital City Statistical Areas.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> Brazil is the largest country in South America.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Brazil is the largest country in South America by both area and population. IBGE reports about 8.51 million square kilometres and a 2022 census population of about 203 million, well ahead of Argentina, the next-largest by reported area.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Statue of Liberty is located in London.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The Statue of Liberty stands in New York Harbor in the United States; it was a gift from France.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> The capital of Canada is Toronto.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Canada&#x27;s capital is Ottawa; Toronto is the country&#x27;s largest city.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> The equator divides the Earth into the Northern and Southern Hemispheres.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The equator is an imaginary line around the middle of the Earth that separates the Northern Hemisphere from the Southern Hemisphere.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> Canada shares a land border with the United States.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Canada and the United States share the longest border between two adjoining countries. The International Boundary Commission reports a total of 8,891 km, including both land and water sections.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> The capital of Brazil is Rio de Janeiro.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Brazil&#x27;s capital is Brasília, a planned city that replaced Rio de Janeiro as capital in 1960.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> The capital of Italy is Rome.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Rome is Italy&#x27;s capital and largest city, famous for its long history.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> Mount Kilimanjaro is located in Europe.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Kilimanjaro is in Tanzania and is the highest mountain in Africa.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Arctic Ocean contains the world&#x27;s warmest surface waters.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The Arctic Ocean is cold and has extensive sea ice. NOAA identifies the Indo-Pacific warm pool as the warmest part of the global ocean. Arctic sea ice expands in winter and retreats in summer.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> Antarctica is the coldest continent on Earth.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Antarctica is almost entirely covered by a thick ice sheet. Vostok Station holds the WMO record for the lowest air temperature measured at a weather station: -89.2°C on 21 July 1983.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> Switzerland has a long ocean coastline.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Switzerland is a landlocked country in the Alps with no coastline at all.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> Egypt is a country in Africa.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Egypt lies in the north-east corner of Africa, with a small part of its territory, the Sinai Peninsula, in Asia.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Alps are a mountain range in Europe.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The Alps stretch across several European countries, including France, Switzerland, Italy, and Austria.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> The capital of South Korea is Busan.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> South Korea&#x27;s capital is Seoul. Busan&#x27;s official city overview, using 2025 figures, describes it as the country&#x27;s second-largest city; it is also a major seaport.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> Greenland is the largest island in the world.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> Greenland is the world&#x27;s largest island; Australia is bigger but is counted as a continent.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> England and France are connected by a bridge.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> There is no bridge between them; they are linked by the Channel Tunnel, an undersea rail tunnel beneath the English Channel.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Andes mountain range is in South America.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The Andes run along the western edge of South America and form the longest mountain range on land.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> Madagascar is an island off the coast of India.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> Madagascar lies in the Indian Ocean off the south-east coast of Africa, not near India.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> The shore of the Dead Sea is the highest point on Earth&#x27;s land surface.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> The Dead Sea shore is the lowest point on exposed dry land, more than 400 metres below sea level.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Mediterranean Sea lies between Europe and Africa.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The Mediterranean separates southern Europe from northern Africa and connects to the Atlantic through the Strait of Gibraltar.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> New Zealand is part of the continent of Asia.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> X</p><p class="clist-expl"><b>Explanation</b> New Zealand is an island country in Oceania, in the south-western Pacific Ocean.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> The Great Barrier Reef is located off the coast of Australia.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> O</p><p class="clist-expl"><b>Explanation</b> The Great Barrier Reef, the world&#x27;s largest coral reef system, lies off the north-east coast of Australia.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> According to the USGS list of the world&#x27;s longest rivers, which river is the longest?</p><ol class="clist-choices"><li>The Nile</li><li>The Amazon</li><li>The Yangtze</li><li>The Mississippi</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 1. The Nile</p><p class="clist-expl"><b>Explanation</b> The USGS list gives the Nile a length of roughly 6,650 km. River lengths can vary with the choice of source and measurement method. The Amazon carries the greatest volume of water; discharge and length are different measurements.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which continent contains the Sahara Desert?</p><ol class="clist-choices"><li>South America</li><li>Africa</li><li>Asia</li><li>Australia</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 2. Africa</p><p class="clist-expl"><b>Explanation</b> The Sahara spans northern Africa and is the largest hot desert on Earth.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which ocean lies between Africa and Australia?</p><ol class="clist-choices"><li>The Pacific Ocean</li><li>The Arctic Ocean</li><li>The Indian Ocean</li><li>The Atlantic Ocean</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 3. The Indian Ocean</p><p class="clist-expl"><b>Explanation</b> The Indian Ocean is bounded by Africa to the west and Australia to the east.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> According to UN population estimates, which country became the world&#x27;s most populous country in 2023?</p><ol class="clist-choices"><li>China</li><li>The United States</li><li>Indonesia</li><li>India</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 4. India</p><p class="clist-expl"><b>Explanation</b> UN estimates placed India ahead of China in population in 2023. The timing of the crossover is estimated, rather than established by a census taken on that exact day.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Mount Everest sits on the border between which two countries?</p><ol class="clist-choices"><li>Nepal and China</li><li>India and Nepal</li><li>China and Bhutan</li><li>India and Bhutan</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 1. Nepal and China</p><p class="clist-expl"><b>Explanation</b> Everest straddles the Nepal–Tibet (China) border in the Himalaya.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">Multiple choice</span> Which is the smallest country in the world by area?</p><ol class="clist-choices"><li>Liechtenstein</li><li>Vatican City</li><li>Monaco</li><li>San Marino</li></ol>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> 2. Vatican City</p><p class="clist-expl"><b>Explanation</b> Vatican City is the smallest independent state. Its official geography page gives its area as about 0.44 square kilometres.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the capital of New Zealand?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Wellington</p><p class="clist-expl"><b>Explanation</b> Wellington is the capital of New Zealand. In the 2023 census figures reported by EHINZ, Auckland was the largest city by population.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">Short answer</span> Which ocean is the smallest?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Arctic <span class="also">(also accepted: the Arctic, Arctic Ocean, the Arctic Ocean)</span></p><p class="clist-expl"><b>Explanation</b> The Arctic Ocean is the smallest of the five oceans and the shallowest by average depth.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">Short answer</span> Which desert is the largest hot desert in the world?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Sahara <span class="also">(also accepted: the Sahara, Sahara Desert, the Sahara Desert)</span></p><p class="clist-expl"><b>Explanation</b> The Sahara is the world&#x27;s largest hot desert. ESA describes its area as about 9 million square kilometres.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the capital of Canada?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Ottawa</p><p class="clist-expl"><b>Explanation</b> Ottawa is the capital; Toronto is the largest city.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">Short answer</span> Name the highest mountain in the world above sea level.</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Everest <span class="also">(also accepted: Mount Everest, Mt Everest)</span></p><p class="clist-expl"><b>Explanation</b> Everest reaches 8,849 metres above sea level.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">Short answer</span> What is the capital of Brazil?</p>
+      <details class="clist-ans"><summary>Show answer</summary><p><b>Answer</b> Brasilia <span class="also">(also accepted: Brasília)</span></p><p class="clist-expl"><b>Explanation</b> Brasília was built inland and became the capital in 1960.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="Content review">
     <h2>Content review</h2>

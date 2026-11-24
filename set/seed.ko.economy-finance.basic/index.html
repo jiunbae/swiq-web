@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>경제 상식 기초 퀴즈 | Swiq</title>
-<meta name="description" content="생활 속 경제 개념의 기초. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="생활 속 경제 개념의 기초. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="경제 상식 기초 퀴즈 | Swiq">
-<meta property="og:description" content="생활 속 경제 개념의 기초. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="생활 속 경제 개념의 기초. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.economy-finance.basic/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.economy-finance.basic.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="경제 상식 기초 퀴즈 | Swiq">
-<meta name="twitter:description" content="생활 속 경제 개념의 기초. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="생활 속 경제 개념의 기초. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.economy-finance.basic.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"경제 상식 기초","description":"생활 속 경제 개념의 기초. 전체 48문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.economy-finance.basic/","inLanguage":"ko","about":{"@type":"Thing","name":"경제·금융"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"수요가 늘고 공급이 그대로면 일반적으로 가격이 오른다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 사려는 사람이 많아지면 값이 오르는 것이 일반적입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인플레이션은 물가가 지속적으로 하락하는 현상이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 인플레이션은 물가가 지속적으로 오르는 현상입니다. 하락은 디플레이션입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"금리가 오르면 예금 이자도 오르는 경향이 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 기준금리가 오르면 예금 이자율도 함께 오르는 경향이 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"주식을 사는 사람은 그 회사에 돈을 빌려준 채권자다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 주식을 사면 회사의 지분을 가진 주주가 됩니다. 회사채를 사서 발행 회사에 돈을 빌려주는 채권 투자자와 구별됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원/달러 환율이 오르면 원화 가치는 상대적으로 떨어진 것이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 환율이 오르면 같은 달러를 사는 데 더 많은 원이 들어 원화 가치가 낮아진 것입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"수입보다 지출이 많은 상태를 흑자라고 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 수입보다 지출이 많으면 적자입니다. 흑자는 수입이 지출보다 많은 상태입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"은행은 예금을 받고 대출을 해주는 금융기관이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 은행은 예금을 모아 필요한 곳에 대출해 주는 금융기관입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"GDP는 한 나라의 인구 수를 나타내는 지표다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: GDP(국내총생산)는 일정 기간 한 나라의 국내에서 생산된 최종 재화와 서비스의 가치를 나타냅니다. 인구 수를 나타내는 지표가 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"저축은 소득 중 소비하지 않고 남긴 부분이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 저축은 번 돈에서 쓰고 남은 부분을 모아 두는 것입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세금은 개인이 자유롭게 낼지 말지 선택하는 기부금이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 세금은 법에 따라 반드시 내야 하는 의무이며, 기부와 다릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"화폐는 물건을 사고팔 때 교환의 매개 수단으로 쓰인다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 화폐는 거래를 편하게 하는 교환의 매개 수단입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"물가가 오르면 같은 돈으로 살 수 있는 물건의 양이 늘어난다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 물가가 오르면 같은 돈으로 살 수 있는 양은 오히려 줄어듭니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"예금이나 적금으로 받는 이자에는 세금이 전혀 붙지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 이자소득에도 세금이 붙어, 보통 세금을 뗀 금액이 통장에 들어옵니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"부가가치세는 보통 상품 가격에 포함되어 있어 소비자가 물건을 살 때 함께 부담한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 과세되는 상품·서비스의 부가가치세는 보통 가격에 포함되어 최종 소비자가 부담하고 사업자가 납부합니다. 법에 따라 부가가치세가 면제되는 거래도 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"체크카드는 일반적으로 결제할 때 연결된 은행 계좌에서 돈이 빠져나가는 방식이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 체크카드는 보통 계좌 잔액에서 바로 결제됩니다. 다만 후불교통·소액신용 결제나 일부 해외 거래는 나중에 출금될 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"최저임금은 법으로 정한 것이 아니라 기업이 자율적으로 지키는 권장 사항이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 최저임금은 법에 따른 임금의 최저 수준입니다. 사용자는 최저임금 적용 대상 근로자에게 적용되는 최저임금액 이상의 임금을 지급해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"한국은행은 우리나라의 중앙은행이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 한국은행은 화폐를 발행하고 기준금리를 정하는 우리나라의 중앙은행입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정기예금과 정액적립식 적금은 이름만 다를 뿐 돈을 넣는 방식이 완전히 같다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 정기예금은 보통 목돈을 한 번에 맡기고, 정액적립식 적금은 약정한 금액을 정기적으로 나누어 넣습니다. 자유롭게 납입하는 적금도 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"신용카드 결제는 물건을 먼저 받고 대금은 나중에 갚는 일종의 외상 거래다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 신용카드는 카드회사가 먼저 값을 치르고 내가 결제일에 갚는 방식이라 사실상 빚입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"은행의 예금 금리와 대출 금리는 항상 똑같다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 대출 금리는 보통 예금 금리보다 높으며, 그 차이가 은행 수익의 원천이 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"해외여행 전에 원화를 그 나라 화폐로 바꾸는 것을 환전이라고 한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 환전은 한 나라의 화폐를 다른 나라의 화폐로 바꾸는 것입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"월급에서 세금과 보험료를 떼기 전의 금액을 실수령액이라고 한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 실수령액은 세금·보험료 등을 떼고 실제로 통장에 들어오는 금액입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"보험은 미리 보험료를 내고 사고나 질병 같은 위험에 대비하는 제도다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 보험은 보험료를 바탕으로 위험을 나누고, 약관에서 정한 사고나 질병 등이 발생하면 정해진 조건과 보장 범위에 따라 보험금을 지급하는 제도입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"은행에서 이자를 내기로 약정한 대출을 받아도 원금만 갚으면 되고 이자는 낼 필요가 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 이자 지급을 약정한 대출은 원금뿐 아니라 약정에 따른 이자도 지급해야 합니다. 이자율과 상환 방식은 대출 조건에 따라 다릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"물물교환은 화폐를 매개로 하지 않고 재화나 서비스를 직접 맞바꾸는 거래 방식이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 물건끼리뿐 아니라 수리 서비스와 식품처럼 서비스와 물건을 직접 교환하는 것도 물물교환입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"수요가 변하지 않는 일반적인 경쟁시장에서 공급이 줄면 가격이 내려가는 경향이 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 수요가 같다면 공급 감소는 균형가격을 올리는 방향으로 작용합니다. 수요도 함께 변하거나 가격 규제가 있으면 실제 결과는 달라질 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"예산을 미리 세우면 수입 범위 안에서 지출을 계획하는 데 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 예산은 수입과 지출을 미리 계획하는 것으로, 과소비를 막는 데 도움이 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"주식에 투자하면 원금을 잃을 위험 없이 항상 이익을 얻는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 주식은 가격이 내릴 수 있어 원금 손실 위험이 있는 투자 상품입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정액적립식 적금은 약정한 기간 동안 일정 금액을 정기적으로 넣는 저축 상품이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 정액적립식 적금은 약정한 금액을 정기적으로 납입하는 방식입니다. 적금 중에는 납입액이나 시기를 범위 안에서 자유롭게 정하는 자유적립식 상품도 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"중고 물건을 사고파는 것은 경제 활동에 포함되지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 중고 거래도 물건과 돈을 주고받는 엄연한 경제 활동입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"가계부를 쓰면 수입과 지출의 흐름을 파악하는 데 도움이 된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 가계부는 들어오고 나가는 돈을 기록해 소비 습관을 점검하도록 도와줍니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"바겐세일 기간에는 물건 값이 평소보다 오르는 것이 일반적이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 세일은 정해진 가격보다 할인하여 판매하는 것입니다. 재고 처분만을 목적으로 하는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"일한 대가로 받는 돈뿐 아니라 예금 이자나 집세로 받는 돈도 소득에 포함된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 일한 대가 외에도 예금 이자나 임대료로 얻는 소득이 있습니다. 통계의 세부 분류에서는 주택 임대소득을 사업소득으로 분류하기도 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"용돈이나 세뱃돈은 소득이 아니어서 저축할 수 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 용돈이나 세뱃돈처럼 대가 없이 받은 돈도 쓰고 남기면 얼마든지 저축할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"전기 요금이나 수도 요금도 일상적으로 공과금이라고 부른다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 공과금에는 세금뿐 아니라 넓은 의미에서 전기·수도·가스 요금 등도 포함됩니다. 공과금이 모두 공공 서비스 이용료인 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"우리나라에서 모든 물건의 가격은 정부가 하나하나 정한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 시장 가격은 수요와 공급 등의 영향을 받아 정해집니다. 정부가 가격상한제나 가격하한제 등으로 관여하기도 하지만, 모든 물건의 가격을 하나하나 정하지는 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"물가가 지속적으로 오르는 현상을 무엇이라 하나요? (1) 스태그네이션 (2) 리세션 (3) 인플레이션 (4) 디플레이션","acceptedAnswer":{"@type":"Answer","text":"3. 인플레이션 — 해설: 전반적인 물가가 오르면 같은 금액으로 살 수 있는 재화·서비스가 줄어 화폐의 구매력이 낮아집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"한 나라의 국내에서 일정 기간 생산한 최종 재화·서비스의 시장 가치를 뜻하는 지표는? (1) 소비자물가지수 (2) 무역수지 (3) 국가채무 (4) 국내총생산","acceptedAnswer":{"@type":"Answer","text":"4. 국내총생산 — 해설: 국내총생산(GDP)은 일정 기간 국내에서 생산한 최종 재화·서비스의 가치를 합한 것입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"공급이 그대로인데 수요가 늘면 가격은 보통 어떻게 될까요? (1) 오른다 (2) 내린다 (3) 그대로다 (4) 0이 된다","acceptedAnswer":{"@type":"Answer","text":"1. 오른다 — 해설: 초과 수요가 가격을 밀어 올립니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"중앙은행이 물가를 잡기 위해 주로 올리는 것은? (1) 최저임금 (2) 기준금리 (3) 세율 (4) 관세","acceptedAnswer":{"@type":"Answer","text":"2. 기준금리 — 해설: 기준금리 인상은 대출 비용을 높여 소비·투자 수요와 물가 상승 압력을 낮추는 방향으로 작용합니다. 효과의 크기와 시점은 경제 상황에 따라 달라집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"투자에서 여러 자산에 나누어 담아 위험을 줄이는 것을? (1) 공매도 (2) 차익거래 (3) 분산투자 (4) 레버리지","acceptedAnswer":{"@type":"Answer","text":"3. 분산투자 — 해설: 분산투자는 여러 자산에 나누어 투자해 한 자산의 손실이 전체 투자에 미치는 영향을 줄이려는 방법입니다. 모든 손실을 막아 주는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"우리나라의 중앙은행 이름은? (1) 산업은행 (2) 수출입은행 (3) 기업은행 (4) 한국은행","acceptedAnswer":{"@type":"Answer","text":"4. 한국은행 — 해설: 한국은행이 통화 정책을 담당합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"국내총생산을 뜻하는 세 글자 영어 약자는?","acceptedAnswer":{"@type":"Answer","text":"GDP — 해설: Gross Domestic Product입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"물가가 지속적으로 내려가는 현상을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"디플레이션 — 해설: 디플레이션은 소비를 미루게 해 경기를 위축시킬 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"미국의 화폐 단위는?","acceptedAnswer":{"@type":"Answer","text":"달러 / 미국 달러 / USD — 해설: 달러(USD)입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"일본의 화폐 단위는?","acceptedAnswer":{"@type":"Answer","text":"엔 / 엔화 / JPY — 해설: 엔(JPY)입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"기업이 처음으로 주식을 일반에 공개하는 것을 뜻하는 영어 약자는?","acceptedAnswer":{"@type":"Answer","text":"IPO — 해설: Initial Public Offering입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"개별 시장과 소비자 선택을 다루는 경제학 분야의 이름은?","acceptedAnswer":{"@type":"Answer","text":"미시경제학 / 미시 경제학 — 해설: 전체 경제를 다루는 것은 거시경제학입니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">경제·금융</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.economy-finance.basic">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,213 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 43문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.economy-finance.basic">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.economy-finance.basic">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.economy-finance.basic.swiq" download="seed.ko.economy-finance.basic.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.economy-finance.basic.json" download="seed.ko.economy-finance.basic.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 48문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 수요가 늘고 공급이 그대로면 일반적으로 가격이 오른다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 사려는 사람이 많아지면 값이 오르는 것이 일반적입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 인플레이션은 물가가 지속적으로 하락하는 현상이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 인플레이션은 물가가 지속적으로 오르는 현상입니다. 하락은 디플레이션입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 금리가 오르면 예금 이자도 오르는 경향이 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 기준금리가 오르면 예금 이자율도 함께 오르는 경향이 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 주식을 사는 사람은 그 회사에 돈을 빌려준 채권자다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 주식을 사면 회사의 지분을 가진 주주가 됩니다. 회사채를 사서 발행 회사에 돈을 빌려주는 채권 투자자와 구별됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 원/달러 환율이 오르면 원화 가치는 상대적으로 떨어진 것이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 환율이 오르면 같은 달러를 사는 데 더 많은 원이 들어 원화 가치가 낮아진 것입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 수입보다 지출이 많은 상태를 흑자라고 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 수입보다 지출이 많으면 적자입니다. 흑자는 수입이 지출보다 많은 상태입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 은행은 예금을 받고 대출을 해주는 금융기관이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 은행은 예금을 모아 필요한 곳에 대출해 주는 금융기관입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> GDP는 한 나라의 인구 수를 나타내는 지표다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> GDP(국내총생산)는 일정 기간 한 나라의 국내에서 생산된 최종 재화와 서비스의 가치를 나타냅니다. 인구 수를 나타내는 지표가 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 저축은 소득 중 소비하지 않고 남긴 부분이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 저축은 번 돈에서 쓰고 남은 부분을 모아 두는 것입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 세금은 개인이 자유롭게 낼지 말지 선택하는 기부금이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 세금은 법에 따라 반드시 내야 하는 의무이며, 기부와 다릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 화폐는 물건을 사고팔 때 교환의 매개 수단으로 쓰인다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 화폐는 거래를 편하게 하는 교환의 매개 수단입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 물가가 오르면 같은 돈으로 살 수 있는 물건의 양이 늘어난다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 물가가 오르면 같은 돈으로 살 수 있는 양은 오히려 줄어듭니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 예금이나 적금으로 받는 이자에는 세금이 전혀 붙지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 이자소득에도 세금이 붙어, 보통 세금을 뗀 금액이 통장에 들어옵니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 부가가치세는 보통 상품 가격에 포함되어 있어 소비자가 물건을 살 때 함께 부담한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 과세되는 상품·서비스의 부가가치세는 보통 가격에 포함되어 최종 소비자가 부담하고 사업자가 납부합니다. 법에 따라 부가가치세가 면제되는 거래도 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 체크카드는 일반적으로 결제할 때 연결된 은행 계좌에서 돈이 빠져나가는 방식이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 체크카드는 보통 계좌 잔액에서 바로 결제됩니다. 다만 후불교통·소액신용 결제나 일부 해외 거래는 나중에 출금될 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 최저임금은 법으로 정한 것이 아니라 기업이 자율적으로 지키는 권장 사항이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 최저임금은 법에 따른 임금의 최저 수준입니다. 사용자는 최저임금 적용 대상 근로자에게 적용되는 최저임금액 이상의 임금을 지급해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 한국은행은 우리나라의 중앙은행이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 한국은행은 화폐를 발행하고 기준금리를 정하는 우리나라의 중앙은행입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정기예금과 정액적립식 적금은 이름만 다를 뿐 돈을 넣는 방식이 완전히 같다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 정기예금은 보통 목돈을 한 번에 맡기고, 정액적립식 적금은 약정한 금액을 정기적으로 나누어 넣습니다. 자유롭게 납입하는 적금도 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 신용카드 결제는 물건을 먼저 받고 대금은 나중에 갚는 일종의 외상 거래다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 신용카드는 카드회사가 먼저 값을 치르고 내가 결제일에 갚는 방식이라 사실상 빚입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 은행의 예금 금리와 대출 금리는 항상 똑같다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 대출 금리는 보통 예금 금리보다 높으며, 그 차이가 은행 수익의 원천이 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 해외여행 전에 원화를 그 나라 화폐로 바꾸는 것을 환전이라고 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 환전은 한 나라의 화폐를 다른 나라의 화폐로 바꾸는 것입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> 월급에서 세금과 보험료를 떼기 전의 금액을 실수령액이라고 한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 실수령액은 세금·보험료 등을 떼고 실제로 통장에 들어오는 금액입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 보험은 미리 보험료를 내고 사고나 질병 같은 위험에 대비하는 제도다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 보험은 보험료를 바탕으로 위험을 나누고, 약관에서 정한 사고나 질병 등이 발생하면 정해진 조건과 보장 범위에 따라 보험금을 지급하는 제도입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 은행에서 이자를 내기로 약정한 대출을 받아도 원금만 갚으면 되고 이자는 낼 필요가 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 이자 지급을 약정한 대출은 원금뿐 아니라 약정에 따른 이자도 지급해야 합니다. 이자율과 상환 방식은 대출 조건에 따라 다릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 물물교환은 화폐를 매개로 하지 않고 재화나 서비스를 직접 맞바꾸는 거래 방식이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 물건끼리뿐 아니라 수리 서비스와 식품처럼 서비스와 물건을 직접 교환하는 것도 물물교환입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 수요가 변하지 않는 일반적인 경쟁시장에서 공급이 줄면 가격이 내려가는 경향이 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 수요가 같다면 공급 감소는 균형가격을 올리는 방향으로 작용합니다. 수요도 함께 변하거나 가격 규제가 있으면 실제 결과는 달라질 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 예산을 미리 세우면 수입 범위 안에서 지출을 계획하는 데 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 예산은 수입과 지출을 미리 계획하는 것으로, 과소비를 막는 데 도움이 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 주식에 투자하면 원금을 잃을 위험 없이 항상 이익을 얻는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 주식은 가격이 내릴 수 있어 원금 손실 위험이 있는 투자 상품입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정액적립식 적금은 약정한 기간 동안 일정 금액을 정기적으로 넣는 저축 상품이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 정액적립식 적금은 약정한 금액을 정기적으로 납입하는 방식입니다. 적금 중에는 납입액이나 시기를 범위 안에서 자유롭게 정하는 자유적립식 상품도 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 중고 물건을 사고파는 것은 경제 활동에 포함되지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 중고 거래도 물건과 돈을 주고받는 엄연한 경제 활동입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">O/X</span> 가계부를 쓰면 수입과 지출의 흐름을 파악하는 데 도움이 된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 가계부는 들어오고 나가는 돈을 기록해 소비 습관을 점검하도록 도와줍니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 바겐세일 기간에는 물건 값이 평소보다 오르는 것이 일반적이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 세일은 정해진 가격보다 할인하여 판매하는 것입니다. 재고 처분만을 목적으로 하는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 일한 대가로 받는 돈뿐 아니라 예금 이자나 집세로 받는 돈도 소득에 포함된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 일한 대가 외에도 예금 이자나 임대료로 얻는 소득이 있습니다. 통계의 세부 분류에서는 주택 임대소득을 사업소득으로 분류하기도 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">O/X</span> 용돈이나 세뱃돈은 소득이 아니어서 저축할 수 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 용돈이나 세뱃돈처럼 대가 없이 받은 돈도 쓰고 남기면 얼마든지 저축할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 전기 요금이나 수도 요금도 일상적으로 공과금이라고 부른다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 공과금에는 세금뿐 아니라 넓은 의미에서 전기·수도·가스 요금 등도 포함됩니다. 공과금이 모두 공공 서비스 이용료인 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 우리나라에서 모든 물건의 가격은 정부가 하나하나 정한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 시장 가격은 수요와 공급 등의 영향을 받아 정해집니다. 정부가 가격상한제나 가격하한제 등으로 관여하기도 하지만, 모든 물건의 가격을 하나하나 정하지는 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q37">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 물가가 지속적으로 오르는 현상을 무엇이라 하나요?</p><ol class="clist-choices"><li>스태그네이션</li><li>리세션</li><li>인플레이션</li><li>디플레이션</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 인플레이션</p><p class="clist-expl"><b>해설</b> 전반적인 물가가 오르면 같은 금액으로 살 수 있는 재화·서비스가 줄어 화폐의 구매력이 낮아집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q38">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 한 나라의 국내에서 일정 기간 생산한 최종 재화·서비스의 시장 가치를 뜻하는 지표는?</p><ol class="clist-choices"><li>소비자물가지수</li><li>무역수지</li><li>국가채무</li><li>국내총생산</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 국내총생산</p><p class="clist-expl"><b>해설</b> 국내총생산(GDP)은 일정 기간 국내에서 생산한 최종 재화·서비스의 가치를 합한 것입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q39">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 공급이 그대로인데 수요가 늘면 가격은 보통 어떻게 될까요?</p><ol class="clist-choices"><li>오른다</li><li>내린다</li><li>그대로다</li><li>0이 된다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 오른다</p><p class="clist-expl"><b>해설</b> 초과 수요가 가격을 밀어 올립니다.</p></details>
+    </li>
+    <li class="clist-item" id="q40">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 중앙은행이 물가를 잡기 위해 주로 올리는 것은?</p><ol class="clist-choices"><li>최저임금</li><li>기준금리</li><li>세율</li><li>관세</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 기준금리</p><p class="clist-expl"><b>해설</b> 기준금리 인상은 대출 비용을 높여 소비·투자 수요와 물가 상승 압력을 낮추는 방향으로 작용합니다. 효과의 크기와 시점은 경제 상황에 따라 달라집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q41">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 투자에서 여러 자산에 나누어 담아 위험을 줄이는 것을?</p><ol class="clist-choices"><li>공매도</li><li>차익거래</li><li>분산투자</li><li>레버리지</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 분산투자</p><p class="clist-expl"><b>해설</b> 분산투자는 여러 자산에 나누어 투자해 한 자산의 손실이 전체 투자에 미치는 영향을 줄이려는 방법입니다. 모든 손실을 막아 주는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q42">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 우리나라의 중앙은행 이름은?</p><ol class="clist-choices"><li>산업은행</li><li>수출입은행</li><li>기업은행</li><li>한국은행</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 한국은행</p><p class="clist-expl"><b>해설</b> 한국은행이 통화 정책을 담당합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q43">
+      <p class="clist-q"><span class="clist-type">주관식</span> 국내총생산을 뜻하는 세 글자 영어 약자는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> GDP</p><p class="clist-expl"><b>해설</b> Gross Domestic Product입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q44">
+      <p class="clist-q"><span class="clist-type">주관식</span> 물가가 지속적으로 내려가는 현상을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 디플레이션</p><p class="clist-expl"><b>해설</b> 디플레이션은 소비를 미루게 해 경기를 위축시킬 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q45">
+      <p class="clist-q"><span class="clist-type">주관식</span> 미국의 화폐 단위는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 달러 <span class="also">(함께 인정: 미국 달러, USD)</span></p><p class="clist-expl"><b>해설</b> 달러(USD)입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q46">
+      <p class="clist-q"><span class="clist-type">주관식</span> 일본의 화폐 단위는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 엔 <span class="also">(함께 인정: 엔화, JPY)</span></p><p class="clist-expl"><b>해설</b> 엔(JPY)입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q47">
+      <p class="clist-q"><span class="clist-type">주관식</span> 기업이 처음으로 주식을 일반에 공개하는 것을 뜻하는 영어 약자는?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> IPO</p><p class="clist-expl"><b>해설</b> Initial Public Offering입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q48">
+      <p class="clist-q"><span class="clist-type">주관식</span> 개별 시장과 소비자 선택을 다루는 경제학 분야의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 미시경제학 <span class="also">(함께 인정: 미시 경제학)</span></p><p class="clist-expl"><b>해설</b> 전체 경제를 다루는 것은 거시경제학입니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

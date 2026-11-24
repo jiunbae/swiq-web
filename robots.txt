@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /go/app-store/
 Sitemap: https://swiq.jiun.dev/sitemap.xml

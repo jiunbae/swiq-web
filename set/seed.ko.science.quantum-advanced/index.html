@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>양자·현대물리 심화 퀴즈 | Swiq</title>
-<meta name="description" content="양자역학과 현대물리의 핵심 개념. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="양자역학과 현대물리의 핵심 개념. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="양자·현대물리 심화 퀴즈 | Swiq">
-<meta property="og:description" content="양자역학과 현대물리의 핵심 개념. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="양자역학과 현대물리의 핵심 개념. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.science.quantum-advanced/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.science.quantum-advanced.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="양자·현대물리 심화 퀴즈 | Swiq">
-<meta name="twitter:description" content="양자역학과 현대물리의 핵심 개념. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="양자역학과 현대물리의 핵심 개념. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.science.quantum-advanced.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"양자·현대물리 심화","description":"양자역학과 현대물리의 핵심 개념. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.science.quantum-advanced/","inLanguage":"ko","about":{"@type":"Thing","name":"과학"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"양자 상태에서 같은 방향의 위치와 운동량의 불확정성을 동시에 임의로 작게 만들 수는 없다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 같은 방향의 위치와 운동량 분포의 표준편차를 곱한 값에는 하한 ħ/2가 있습니다. 이는 측정기의 정밀도 부족 때문이 아니라 양자 상태 자체의 성질입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"빛의 에너지가 연속적으로 전달된다는 고전적 파동 모형만으로는 광전효과의 주요 관측 결과를 설명하기 어렵다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 아인슈타인은 1905년 빛이 광자 단위로 에너지를 전달한다고 설명했습니다. 광전효과 법칙에 대한 공로는 1921년도 노벨 물리학상 수상의 핵심 이유였으며, 실제 수상 결정은 1922년에 이루어졌습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"파울리 배타 원리에 따르면 동일한 종류의 두 페르미온은 같은 양자 상태를 동시에 점유할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 동일한 종류의 페르미온 두 개는 같은 양자 상태를 동시에 점유할 수 없습니다. 예를 들어 원자 안의 두 전자는 모든 양자수가 같을 수 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"절대영도(0켈빈)에서 모든 분자 운동은 완전히 멈추며, 이는 실험적으로 도달 가능한 온도이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 절대영도는 열역학적 하한이지만 실제로 도달할 수는 없고, 양자적 영점 에너지 때문에 운동이 완전히 사라지지도 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"전자기파 스펙트럼에서 감마선은 가시광선보다 파장이 짧고 진동수가 높다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 감마선은 스펙트럼에서 가장 파장이 짧고 진동수와 에너지가 높은 영역에 속합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"초전도체는 온도·자기장·전류가 적절한 조건을 만족할 때 전기저항이 0인 초전도 상태가 될 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 초전도 상태의 유지에는 임계온도뿐 아니라 자기장과 전류의 제한도 중요합니다. 마이스너 상태에서는 자기장이 내부에서 밀려나지만, 제2종 초전도체의 혼합 상태에는 자기선속이 일부 침투할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"표준모형에서 쿼크는 항상 홀로 존재하며 자유 상태로 쉽게 관측된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 보통의 물질에서는 색가둠 때문에 쿼크가 강입자 안에 묶여 있으며, 홀로 분리된 쿼크는 관측되지 않았습니다. 극한 고온의 쿼크–글루온 플라스마에서는 쿼크가 개별 강입자에 묶이지 않은 상태가 될 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"도플러 효과는 파원과 관측자의 상대 운동에 따라 관측되는 진동수가 달라지는 현상이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 파원과 관측자가 서로를 향해 일직선으로 다가올 때 관측 진동수는 높아지고, 멀어질 때는 낮아집니다. 빛에서는 각각 청색편이와 적색편이로 나타납니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원자핵을 구성하는 핵자에 해당하는 것은? (1) 전자 (2) 중성미자 (3) 양성자 (4) 광자","acceptedAnswer":{"@type":"Answer","text":"3. 양성자 — 해설: 양성자와 중성자를 핵자라고 합니다. 전자의 원자 내 상태는 핵 주위의 확률분포로 설명하며, 고전적인 행성 궤도처럼 정해진 경로를 도는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"진공에서 빛의 속도에 가장 가까운 값은? (1) 약 3천 km/s (2) 약 30만 km/s (3) 약 3만 km/s (4) 약 300만 km/s","acceptedAnswer":{"@type":"Answer","text":"2. 약 30만 km/s — 해설: 진공에서 빛의 속도는 약 299,792 km/s로, 약 30만 km/s입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"특정 물질을 이루는 원자의 종류를 결정하는, 원자핵 속 양성자의 수를 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"원자번호 / 원자 번호 / atomic number — 해설: 원자번호는 원자핵 속 양성자 수이며 원소의 종류를 결정합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"양전자·반양성자처럼 보통 물질 입자의 짝인 입자, 또는 이들로 이루어진 물질을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"반물질 / 반입자 / antimatter / 반 물질 — 해설: 양전자와 반양성자는 각각 전자와 양성자의 반입자이며, 반입자로 이루어진 물질을 반물질이라 합니다. 이 예들은 대응 입자와 질량이 같고 전하 부호가 반대이며, 대응 입자와 쌍소멸할 수 있습니다. 반수소처럼 전기적으로 중성인 반물질도 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"경로를 구별할 정보가 없고 간섭 조건이 유지되는 이중슬릿 실험에서는 전자를 하나씩 보내도 검출 위치를 누적하면 간섭무늬가 나타난다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 두 슬릿을 통과하는 경로에 대한 확률진폭이 합쳐져 간섭합니다. 어느 슬릿을 지났는지 완전히 구별할 수 있는 정보가 남으면 이 간섭무늬는 사라집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"슈뢰딩거 방정식은 입자의 미래 위치를 확정된 하나의 값으로 정확히 알려준다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 슈뢰딩거 방정식이 주는 것은 확률 진폭(파동함수)이며, 위치는 확률 분포로만 예측됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"위치에 대한 정규화된 파동함수의 절댓값을 제곱한 값이 나타내는 것은? (1) 입자의 질량 (2) 입자의 전하량 (3) 입자를 발견할 확률밀도 (4) 입자의 정확한 위치","acceptedAnswer":{"@type":"Answer","text":"3. 입자를 발견할 확률밀도 — 해설: 보른 규칙에 따르면 파동함수 절댓값의 제곱은 특정 위치에서 입자를 발견할 확률밀도를 나타냅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"광자는 정지질량이 커서 빛보다 느리게 움직인다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 광자의 정지질량은 0이며, 진공에서 항상 빛의 속도로 이동합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"플랑크는 흑체복사를 설명할 때 물질의 진동자가 에너지를 불연속적인 값으로 가진다고 가정했다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 플랑크는 1900년 진동자의 에너지가 hν 단위로 양자화된다고 가정해 흑체복사 스펙트럼을 설명했습니다. 이는 양자론의 출발점이 되었습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"빛이나 물질이 파동의 성질과 입자의 성질을 함께 갖는다는 개념을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"파동-입자 이중성 / 파동입자 이중성 / 파동과 입자의 이중성 / 이중성 / wave-particle duality — 해설: 파동-입자 이중성은 빛과 물질이 상황에 따라 파동처럼 혹은 입자처럼 행동함을 뜻하며, 드브로이가 물질파로 확장했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"방사성 핵종의 반감기는 일반적인 온도·압력 변화에 거의 영향을 받지 않는다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 반감기는 원소 전체에 하나로 정해진 값이 아니라 핵종과 핵의 상태에 따라 달라집니다. 일반적인 온도·압력 변화가 핵붕괴 속도에 주는 영향은 대체로 매우 작습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"보어의 원자 모형에서 원자핵에 속박된 전자는 어떤 에너지값이든 연속적으로 가질 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 보어 모형의 속박된 전자는 불연속적인 에너지 준위만 가집니다. 충분한 에너지를 받아 원자에서 벗어난 자유 전자는 이 속박 준위 설명의 대상이 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"터널링 효과 덕분에 입자는 고전적으로 넘을 수 없는 에너지 장벽을 통과할 확률이 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 양자 터널링은 파동함수가 장벽 너머까지 이어져 생기며, 태양의 핵융합이나 주사터널현미경(STM)의 원리가 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다음 중 표준모형에서 기본 힘을 매개하는 게이지 보손이 아닌 것은? (1) 광자 (2) 글루온 (3) W 보손 (4) 전자","acceptedAnswer":{"@type":"Answer","text":"4. 전자 — 해설: 광자·글루온·W 보손은 각각 전자기력·강력·약력을 매개하는 게이지 보손입니다. 전자는 물질을 이루는 페르미온(렙톤)입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"중성미자는 큰 전하를 띠고 있어 전기장 속에서 크게 휘어진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 중성미자는 전기적으로 중성이라 전기장에 휘지 않고, 물질과 거의 상호작용하지 않아 검출이 매우 어렵습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"극저온의 보손 원자 기체에서는 많은 원자가 같은 양자 상태를 점유하는 보스-아인슈타인 응축이 일어날 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 희박한 보손 원자 기체를 충분히 냉각하면 많은 원자가 최저 에너지 상태를 점유해 거시적인 양자 현상을 보입니다. 모든 종류의 보스-아인슈타인 응축에 절대영도에 가까운 온도가 필요한 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"양자 상태가 선택한 여러 기준 상태의 선형결합으로 표현되는 것을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"중첩 / 양자 중첩 / 중첩 상태 / superposition — 해설: 양자 중첩은 여러 기준 상태가 확률진폭을 가진 조합으로 표현되는 것입니다. 측정 결과의 확률은 상태와 측정 방식에 따라 정해지며, 단순히 관측 전인지 여부만으로 중첩을 정의하지는 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"자연의 네 가지 기본 힘 중 강한 상호작용(강력)이 가장 약하다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 원자핵 규모에서 강한 상호작용은 핵자들을 결합시키는 데 중요한 역할을 하며, 중력보다 훨씬 강합니다. 힘의 효과를 비교할 때는 거리와 대상 입자도 고려해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"전자의 스핀 양자수는 1/2이며, 전자는 페르미온에 속한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 스핀이 반정수인 입자는 페르미온이라 파울리 배타 원리를 따릅니다. 전자는 대표적인 스핀 1/2 페르미온입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원자에서 전자가 빛을 내며 낮은 에너지 준위로 전이할 때 에너지를 흡수한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 빛을 방출하는 전이에서는 준위 사이의 에너지 차이가 광자의 에너지로 나갑니다. 반대로 빛을 흡수하는 전이에서는 더 높은 준위로 올라갑니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원자 내 전자의 속박된 에너지 준위 사이 전이에서 방출·흡수되는 빛이 선 스펙트럼을 이루는 이유는? (1) 전자의 에너지 준위가 양자화되어 있어서 (2) 원자핵이 빠르게 회전해서 (3) 전자가 순간적으로 소멸해서 (4) 빛이 오직 파동이기 때문에","acceptedAnswer":{"@type":"Answer","text":"1. 전자의 에너지 준위가 양자화되어 있어서 — 해설: 속박된 전자의 에너지 준위가 불연속적이므로, 그 사이 전이에 대응하는 빛은 특정 에너지와 파장을 갖습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원자의 이산적인 에너지 준위 사이 전이에서 생기는 선 스펙트럼은 원소를 식별하는 데 쓰일 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 스펙트럼선의 파장은 전이하는 에너지 준위 차이와 관련됩니다. 관측된 선의 위치는 원자의 운동에 따른 도플러 효과나 외부 자기장 등의 영향도 받을 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"원자핵이 불안정해 스스로 입자나 에너지를 방출하며 붕괴하는 성질을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"방사능 / 방사성 / 방사성 붕괴 / radioactivity — 해설: 방사능은 불안정한 원자핵이 알파·베타·감마선 등을 내며 붕괴하는 성질로, 이 과정에서 다른 원소로 바뀌기도 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"반도체의 전기 전도도는 온도를 아무리 바꾸어도 전혀 변하지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 온도가 변하면 전류를 운반할 수 있는 전자와 정공의 수가 달라져 반도체의 전도도가 변할 수 있습니다. 예를 들어 열에 의해 전자가 전도띠로 들뜨며 전도에 참여합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정지한 자유 전자에 광자가 부딪혀 진행 방향이 바뀌는 콤프턴 산란에서는 광자의 파장이 길어진다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 이 조건에서는 광자가 전자에 에너지와 운동량을 전달해 파장이 길어집니다. 파장 변화는 산란각에 따라 달라지며, 진행 방향이 바뀌지 않는 0도에서는 변화가 0입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다음 중 페르미온이 아니라 보손에 해당하는 입자는? (1) 중성자 (2) 광자 (3) 전자 (4) 양성자","acceptedAnswer":{"@type":"Answer","text":"2. 광자 — 해설: 광자는 스핀이 정수인 보손이라 여러 개가 같은 상태에 모일 수 있습니다. 전자·양성자·중성자는 페르미온입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"방사성 붕괴에서 나오는 알파 입자는 전자와 완전히 같은 것이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 알파 입자는 양성자 2개와 중성자 2개로 된 헬륨 원자핵입니다. 전자와 같은 것은 베타(마이너스) 붕괴에서 나오는 베타 입자입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"두 입자가 멀리 떨어져 있어도 상태가 서로 강하게 연결되어 나타나는 양자 현상을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"양자 얽힘 / 얽힘 / 양자얽힘 / quantum entanglement / entanglement — 해설: 양자 얽힘에서는 여러 입자의 공동 상태가 각 입자의 독립적인 상태만으로 설명되지 않으며, 측정 결과 사이에 양자적 상관관계가 나타납니다. 얽힘만으로 정보를 빛보다 빠르게 보낼 수는 없습니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">과학</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.science.quantum-advanced">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.science.quantum-advanced">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.science.quantum-advanced">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.science.quantum-advanced.swiq" download="seed.ko.science.quantum-advanced.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.science.quantum-advanced.json" download="seed.ko.science.quantum-advanced.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 양자 상태에서 같은 방향의 위치와 운동량의 불확정성을 동시에 임의로 작게 만들 수는 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 같은 방향의 위치와 운동량 분포의 표준편차를 곱한 값에는 하한 ħ/2가 있습니다. 이는 측정기의 정밀도 부족 때문이 아니라 양자 상태 자체의 성질입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 빛의 에너지가 연속적으로 전달된다는 고전적 파동 모형만으로는 광전효과의 주요 관측 결과를 설명하기 어렵다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 아인슈타인은 1905년 빛이 광자 단위로 에너지를 전달한다고 설명했습니다. 광전효과 법칙에 대한 공로는 1921년도 노벨 물리학상 수상의 핵심 이유였으며, 실제 수상 결정은 1922년에 이루어졌습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 파울리 배타 원리에 따르면 동일한 종류의 두 페르미온은 같은 양자 상태를 동시에 점유할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 동일한 종류의 페르미온 두 개는 같은 양자 상태를 동시에 점유할 수 없습니다. 예를 들어 원자 안의 두 전자는 모든 양자수가 같을 수 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 절대영도(0켈빈)에서 모든 분자 운동은 완전히 멈추며, 이는 실험적으로 도달 가능한 온도이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 절대영도는 열역학적 하한이지만 실제로 도달할 수는 없고, 양자적 영점 에너지 때문에 운동이 완전히 사라지지도 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 전자기파 스펙트럼에서 감마선은 가시광선보다 파장이 짧고 진동수가 높다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 감마선은 스펙트럼에서 가장 파장이 짧고 진동수와 에너지가 높은 영역에 속합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 초전도체는 온도·자기장·전류가 적절한 조건을 만족할 때 전기저항이 0인 초전도 상태가 될 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 초전도 상태의 유지에는 임계온도뿐 아니라 자기장과 전류의 제한도 중요합니다. 마이스너 상태에서는 자기장이 내부에서 밀려나지만, 제2종 초전도체의 혼합 상태에는 자기선속이 일부 침투할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 표준모형에서 쿼크는 항상 홀로 존재하며 자유 상태로 쉽게 관측된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 보통의 물질에서는 색가둠 때문에 쿼크가 강입자 안에 묶여 있으며, 홀로 분리된 쿼크는 관측되지 않았습니다. 극한 고온의 쿼크–글루온 플라스마에서는 쿼크가 개별 강입자에 묶이지 않은 상태가 될 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 도플러 효과는 파원과 관측자의 상대 운동에 따라 관측되는 진동수가 달라지는 현상이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 파원과 관측자가 서로를 향해 일직선으로 다가올 때 관측 진동수는 높아지고, 멀어질 때는 낮아집니다. 빛에서는 각각 청색편이와 적색편이로 나타납니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 원자핵을 구성하는 핵자에 해당하는 것은?</p><ol class="clist-choices"><li>전자</li><li>중성미자</li><li>양성자</li><li>광자</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 양성자</p><p class="clist-expl"><b>해설</b> 양성자와 중성자를 핵자라고 합니다. 전자의 원자 내 상태는 핵 주위의 확률분포로 설명하며, 고전적인 행성 궤도처럼 정해진 경로를 도는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 진공에서 빛의 속도에 가장 가까운 값은?</p><ol class="clist-choices"><li>약 3천 km/s</li><li>약 30만 km/s</li><li>약 3만 km/s</li><li>약 300만 km/s</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 약 30만 km/s</p><p class="clist-expl"><b>해설</b> 진공에서 빛의 속도는 약 299,792 km/s로, 약 30만 km/s입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">주관식</span> 특정 물질을 이루는 원자의 종류를 결정하는, 원자핵 속 양성자의 수를 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 원자번호 <span class="also">(함께 인정: 원자 번호, atomic number)</span></p><p class="clist-expl"><b>해설</b> 원자번호는 원자핵 속 양성자 수이며 원소의 종류를 결정합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">주관식</span> 양전자·반양성자처럼 보통 물질 입자의 짝인 입자, 또는 이들로 이루어진 물질을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 반물질 <span class="also">(함께 인정: 반입자, antimatter, 반 물질)</span></p><p class="clist-expl"><b>해설</b> 양전자와 반양성자는 각각 전자와 양성자의 반입자이며, 반입자로 이루어진 물질을 반물질이라 합니다. 이 예들은 대응 입자와 질량이 같고 전하 부호가 반대이며, 대응 입자와 쌍소멸할 수 있습니다. 반수소처럼 전기적으로 중성인 반물질도 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 경로를 구별할 정보가 없고 간섭 조건이 유지되는 이중슬릿 실험에서는 전자를 하나씩 보내도 검출 위치를 누적하면 간섭무늬가 나타난다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 두 슬릿을 통과하는 경로에 대한 확률진폭이 합쳐져 간섭합니다. 어느 슬릿을 지났는지 완전히 구별할 수 있는 정보가 남으면 이 간섭무늬는 사라집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 슈뢰딩거 방정식은 입자의 미래 위치를 확정된 하나의 값으로 정확히 알려준다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 슈뢰딩거 방정식이 주는 것은 확률 진폭(파동함수)이며, 위치는 확률 분포로만 예측됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 위치에 대한 정규화된 파동함수의 절댓값을 제곱한 값이 나타내는 것은?</p><ol class="clist-choices"><li>입자의 질량</li><li>입자의 전하량</li><li>입자를 발견할 확률밀도</li><li>입자의 정확한 위치</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 입자를 발견할 확률밀도</p><p class="clist-expl"><b>해설</b> 보른 규칙에 따르면 파동함수 절댓값의 제곱은 특정 위치에서 입자를 발견할 확률밀도를 나타냅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 광자는 정지질량이 커서 빛보다 느리게 움직인다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 광자의 정지질량은 0이며, 진공에서 항상 빛의 속도로 이동합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 플랑크는 흑체복사를 설명할 때 물질의 진동자가 에너지를 불연속적인 값으로 가진다고 가정했다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 플랑크는 1900년 진동자의 에너지가 hν 단위로 양자화된다고 가정해 흑체복사 스펙트럼을 설명했습니다. 이는 양자론의 출발점이 되었습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">주관식</span> 빛이나 물질이 파동의 성질과 입자의 성질을 함께 갖는다는 개념을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 파동-입자 이중성 <span class="also">(함께 인정: 파동입자 이중성, 파동과 입자의 이중성, 이중성, wave-particle duality)</span></p><p class="clist-expl"><b>해설</b> 파동-입자 이중성은 빛과 물질이 상황에 따라 파동처럼 혹은 입자처럼 행동함을 뜻하며, 드브로이가 물질파로 확장했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 방사성 핵종의 반감기는 일반적인 온도·압력 변화에 거의 영향을 받지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 반감기는 원소 전체에 하나로 정해진 값이 아니라 핵종과 핵의 상태에 따라 달라집니다. 일반적인 온도·압력 변화가 핵붕괴 속도에 주는 영향은 대체로 매우 작습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 보어의 원자 모형에서 원자핵에 속박된 전자는 어떤 에너지값이든 연속적으로 가질 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 보어 모형의 속박된 전자는 불연속적인 에너지 준위만 가집니다. 충분한 에너지를 받아 원자에서 벗어난 자유 전자는 이 속박 준위 설명의 대상이 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 터널링 효과 덕분에 입자는 고전적으로 넘을 수 없는 에너지 장벽을 통과할 확률이 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 양자 터널링은 파동함수가 장벽 너머까지 이어져 생기며, 태양의 핵융합이나 주사터널현미경(STM)의 원리가 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 다음 중 표준모형에서 기본 힘을 매개하는 게이지 보손이 아닌 것은?</p><ol class="clist-choices"><li>광자</li><li>글루온</li><li>W 보손</li><li>전자</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 전자</p><p class="clist-expl"><b>해설</b> 광자·글루온·W 보손은 각각 전자기력·강력·약력을 매개하는 게이지 보손입니다. 전자는 물질을 이루는 페르미온(렙톤)입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 중성미자는 큰 전하를 띠고 있어 전기장 속에서 크게 휘어진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 중성미자는 전기적으로 중성이라 전기장에 휘지 않고, 물질과 거의 상호작용하지 않아 검출이 매우 어렵습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 극저온의 보손 원자 기체에서는 많은 원자가 같은 양자 상태를 점유하는 보스-아인슈타인 응축이 일어날 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 희박한 보손 원자 기체를 충분히 냉각하면 많은 원자가 최저 에너지 상태를 점유해 거시적인 양자 현상을 보입니다. 모든 종류의 보스-아인슈타인 응축에 절대영도에 가까운 온도가 필요한 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">주관식</span> 양자 상태가 선택한 여러 기준 상태의 선형결합으로 표현되는 것을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 중첩 <span class="also">(함께 인정: 양자 중첩, 중첩 상태, superposition)</span></p><p class="clist-expl"><b>해설</b> 양자 중첩은 여러 기준 상태가 확률진폭을 가진 조합으로 표현되는 것입니다. 측정 결과의 확률은 상태와 측정 방식에 따라 정해지며, 단순히 관측 전인지 여부만으로 중첩을 정의하지는 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 자연의 네 가지 기본 힘 중 강한 상호작용(강력)이 가장 약하다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 원자핵 규모에서 강한 상호작용은 핵자들을 결합시키는 데 중요한 역할을 하며, 중력보다 훨씬 강합니다. 힘의 효과를 비교할 때는 거리와 대상 입자도 고려해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> 전자의 스핀 양자수는 1/2이며, 전자는 페르미온에 속한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 스핀이 반정수인 입자는 페르미온이라 파울리 배타 원리를 따릅니다. 전자는 대표적인 스핀 1/2 페르미온입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 원자에서 전자가 빛을 내며 낮은 에너지 준위로 전이할 때 에너지를 흡수한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 빛을 방출하는 전이에서는 준위 사이의 에너지 차이가 광자의 에너지로 나갑니다. 반대로 빛을 흡수하는 전이에서는 더 높은 준위로 올라갑니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 원자 내 전자의 속박된 에너지 준위 사이 전이에서 방출·흡수되는 빛이 선 스펙트럼을 이루는 이유는?</p><ol class="clist-choices"><li>전자의 에너지 준위가 양자화되어 있어서</li><li>원자핵이 빠르게 회전해서</li><li>전자가 순간적으로 소멸해서</li><li>빛이 오직 파동이기 때문에</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 전자의 에너지 준위가 양자화되어 있어서</p><p class="clist-expl"><b>해설</b> 속박된 전자의 에너지 준위가 불연속적이므로, 그 사이 전이에 대응하는 빛은 특정 에너지와 파장을 갖습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 원자의 이산적인 에너지 준위 사이 전이에서 생기는 선 스펙트럼은 원소를 식별하는 데 쓰일 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 스펙트럼선의 파장은 전이하는 에너지 준위 차이와 관련됩니다. 관측된 선의 위치는 원자의 운동에 따른 도플러 효과나 외부 자기장 등의 영향도 받을 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">주관식</span> 원자핵이 불안정해 스스로 입자나 에너지를 방출하며 붕괴하는 성질을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 방사능 <span class="also">(함께 인정: 방사성, 방사성 붕괴, radioactivity)</span></p><p class="clist-expl"><b>해설</b> 방사능은 불안정한 원자핵이 알파·베타·감마선 등을 내며 붕괴하는 성질로, 이 과정에서 다른 원소로 바뀌기도 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 반도체의 전기 전도도는 온도를 아무리 바꾸어도 전혀 변하지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 온도가 변하면 전류를 운반할 수 있는 전자와 정공의 수가 달라져 반도체의 전도도가 변할 수 있습니다. 예를 들어 열에 의해 전자가 전도띠로 들뜨며 전도에 참여합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정지한 자유 전자에 광자가 부딪혀 진행 방향이 바뀌는 콤프턴 산란에서는 광자의 파장이 길어진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 이 조건에서는 광자가 전자에 에너지와 운동량을 전달해 파장이 길어집니다. 파장 변화는 산란각에 따라 달라지며, 진행 방향이 바뀌지 않는 0도에서는 변화가 0입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 다음 중 페르미온이 아니라 보손에 해당하는 입자는?</p><ol class="clist-choices"><li>중성자</li><li>광자</li><li>전자</li><li>양성자</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 광자</p><p class="clist-expl"><b>해설</b> 광자는 스핀이 정수인 보손이라 여러 개가 같은 상태에 모일 수 있습니다. 전자·양성자·중성자는 페르미온입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 방사성 붕괴에서 나오는 알파 입자는 전자와 완전히 같은 것이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 알파 입자는 양성자 2개와 중성자 2개로 된 헬륨 원자핵입니다. 전자와 같은 것은 베타(마이너스) 붕괴에서 나오는 베타 입자입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">주관식</span> 두 입자가 멀리 떨어져 있어도 상태가 서로 강하게 연결되어 나타나는 양자 현상을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 양자 얽힘 <span class="also">(함께 인정: 얽힘, 양자얽힘, quantum entanglement, entanglement)</span></p><p class="clist-expl"><b>해설</b> 양자 얽힘에서는 여러 입자의 공동 상태가 각 입자의 독립적인 상태만으로 설명되지 않으며, 측정 결과 사이에 양자적 상관관계가 나타납니다. 얽힘만으로 정보를 빛보다 빠르게 보낼 수는 없습니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

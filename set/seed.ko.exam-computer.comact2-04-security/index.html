@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>컴활 2급 필기 4 — 정보 보안과 컴퓨터 범죄 문제 | 컴활 필기 개념 점검 · Swiq</title>
-<meta name="description" content="정보 윤리와 저작권·개인정보 보호, 컴퓨터 범죄 유형과 예방, 악성 코드의 종류, 방화벽과 Windows 보안 기능을 정리합니다. 개념 점검 36문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta name="description" content="정보 윤리와 저작권·개인정보 보호, 컴퓨터 범죄 유형과 예방, 악성 코드의 종류, 방화벽과 Windows 보안 기능을 정리합니다. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="컴활 2급 필기 4 — 정보 보안과 컴퓨터 범죄 문제 | 컴활 필기 개념 점검 · Swiq">
-<meta property="og:description" content="정보 윤리와 저작권·개인정보 보호, 컴퓨터 범죄 유형과 예방, 악성 코드의 종류, 방화벽과 Windows 보안 기능을 정리합니다. 개념 점검 36문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta property="og:description" content="정보 윤리와 저작권·개인정보 보호, 컴퓨터 범죄 유형과 예방, 악성 코드의 종류, 방화벽과 Windows 보안 기능을 정리합니다. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.exam-computer.comact2-04-security/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.exam-computer.comact2-04-security.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="컴활 2급 필기 4 — 정보 보안과 컴퓨터 범죄 문제 | 컴활 필기 개념 점검 · Swiq">
-<meta name="twitter:description" content="정보 윤리와 저작권·개인정보 보호, 컴퓨터 범죄 유형과 예방, 악성 코드의 종류, 방화벽과 Windows 보안 기능을 정리합니다. 개념 점검 36문항, 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 연습하세요.">
+<meta name="twitter:description" content="정보 윤리와 저작권·개인정보 보호, 컴퓨터 범죄 유형과 예방, 악성 코드의 종류, 방화벽과 Windows 보안 기능을 정리합니다. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.exam-computer.comact2-04-security.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"컴활 2급 필기 4 — 정보 보안과 컴퓨터 범죄","description":"정보 윤리와 저작권·개인정보 보호, 컴퓨터 범죄 유형과 예방, 악성 코드의 종류, 방화벽과 Windows 보안 기능을 정리합니다. 개념 점검 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 연습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.exam-computer.comact2-04-security/","inLanguage":"ko","about":{"@type":"Thing","name":"컴퓨터 자격증"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"저작권법상 저작물은 인간의 사상 또는 감정을 표현한 창작물로, 소설·음악·영상뿐 아니라 컴퓨터 프로그램 저작물도 저작물에 포함됩니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: TTA 정보통신용어사전은 저작물을 \"인간의 사상 또는 감정을 표현한 창작물\"로 정의하고, 어문·음악·연극·미술·건축·영상·도형 저작물과 함께 \"컴퓨터 프로그램 저작물 등이 모두 포함된다\"고 설명합니다. 따라서 소프트웨어를 무단으로 복제하거나 배포하는 행위도 일반적으로 저작권 침해 문제로 다루어집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"저작권은 저작물을 창작한 뒤 관청에 등록을 마쳐야 비로소 발생합니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: TTA 정보통신용어사전(저작권 보호 기간)은 \"저작권은 창작과 동시에 발생한다\"고 설명합니다. 즉 등록이나 별도의 절차 없이 창작한 시점에 권리가 생기며, 등록은 권리 발생 요건이 아니라 권리 관계를 분명히 하는 보조적 수단으로 이해하는 것이 일반적입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"우리나라 저작권법에서 저작재산권의 보호 기간은 원칙적으로 저작자가 생존하는 동안과 사망한 후 70년간입니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: TTA 정보통신용어사전은 \"저작권 보호 기간은 저작자가 생존하는 동안과 사망한 후 70년간 존속한다\"고 설명하며, 종전 50년에서 한미 FTA 체결 이후 2013년 7월 1일부터 70년으로 연장되었다고 덧붙입니다. 시험에서는 '사후 70년'이라는 숫자를 정확히 기억해 두는 것이 좋습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"공정 이용(fair use)에 해당하는 경우에도 공표된 저작물을 사용하려면 반드시 저작권자의 허락을 받아야 합니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: TTA 정보통신용어사전은 공정 이용을 \"저작권 침해가 되지 않는 기준과 범위 내의 이용\"으로 정의하고, 저작권법이 \"공표된 저작물을 저작권자의 허락 없이 복제하거나 사용해도 저작권 침해가 되지 않는 정당한 이용이 되는 기준과 범위를 규정\"한다고 설명합니다. 즉 공정 이용의 핵심은 허락 없이도 침해가 되지 않는다는 점이며, 재판·교육·학술 연구·시사 보도 등의 목적이 대표적인 예로 제시됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"개인정보 보호법상 개인정보는 살아 있는 개인에 관한 정보이므로, 법인이나 단체에 관한 정보는 개인정보에 해당하지 않습니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: TTA 정보통신용어사전은 개인정보를 \"성명, 주민등록번호, 영상 등을 통하여 알아볼 수 있는 살아있는 개인에 대한 정보\"로 정의하고, 개인정보보호위원회 해설서를 인용해 \"개인정보의 주체는 자연인이어야 하며, 법인 또는 단체에 관한 정보는 개인정보에 해당하지 않는다\"고 설명합니다. 사망한 사람의 정보도 개인정보로 보지 않는다는 점과 함께 기억해 두시면 좋습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"추가 정보 없이는 특정 개인을 알아볼 수 없는 가명정보는 개인정보 보호법상 개인정보에 포함되지 않습니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: TTA 정보통신용어사전은 \"추가 정보의 사용·결합 없이는 특정 개인을 알아볼 수 없는 정보인 가명정보도 개인정보에 해당한다\"고 설명하며, 2020년 개인정보 보호법 개정으로 가명정보가 개인정보에 포함되었다고 밝힙니다. 다만 통계 작성·공익적 기록 보존·과학적 연구 목적 등에는 정보 주체의 동의 없이 가명정보를 이용할 수 있게 되었다는 점이 개정의 취지입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"스미싱(SMishing)은 SMS와 피싱(Phishing)의 결합어로, 문자 메시지를 이용해 피싱하는 수법입니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: TTA 정보통신용어사전은 스미싱을 \"SMS 와 Phishing의 결합어로 문자메시지를 이용 피싱하는 방법\"으로 정의합니다. 공격자는 웹사이트 링크가 포함된 문자를 보내고, 사용자가 접속하면 트로이 목마를 주입해 휴대폰을 통제할 수 있게 된다고 설명합니다. 이메일 기반의 피싱, 도메인·DNS를 속이는 파밍과 구분해 두시면 좋습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"파밍(pharming)은 금융 기관을 사칭한 이메일의 링크로 사용자를 유도하는 수법이며, 도메인이나 DNS를 속이는 것과는 관계가 없습니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: TTA 정보통신용어사전은 파밍을 \"사용자의 도메인을 탈취하거나 도메인 네임 시스템(DNS) 이름을 속여 사용자들이 진짜 사이트로 오인하도록 유도하여 개인 정보를 훔치는\" 수법으로 정의합니다. 이메일로 위장해 링크를 유도하는 것은 기존 피싱의 방식이고, 파밍은 \"아예 해당 사이트가 공식적으로 운영하고 있던 도메인 자체를 탈취\"한다는 점이 다릅니다. 따라서 문제의 설명은 피싱과 파밍을 뒤바꾼 것입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"랜섬웨어(ransomware)는 사용자의 파일을 암호화한 뒤 이를 볼모로 금전을 요구하는 악성 코드입니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: TTA 정보통신용어사전은 랜섬웨어를 \"컴퓨터 사용자의 파일들을 암호화하여 금전을 요구하는 악성코드\"로 정의하며, \"사용자 자료를 볼모로 돈을 요구하여 '랜섬(ransom)'이란 수식어가 붙었다\"고 설명합니다. 문서·스프레드시트·그림 파일 등을 열지 못하게 만든 뒤 해독용 열쇠를 대가로 금품을 요구하는 방식이므로, 정기적인 백업이 가장 실질적인 대비책으로 꼽힙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"분산 서비스 거부 공격(DDoS)은 단일 위치에 있는 장비 하나만으로 대상 시스템을 공격하는 방식입니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: TTA 정보통신용어사전은 DDoS를 \"다수의 컴퓨터 또는 장치로 대량의 트래픽을 발생시켜\" 서비스 자원 고갈을 유도하는 공격으로 정의하고, \"분산 서비스 거부 공격은 원격에 있는 다수의 봇넷(botnet)을 이용하는 반면 서비스 거부 공격은 단일 위치의 장비 하나를 이용하여 공격한다\"고 비교합니다. 즉 단일 장비 공격은 DoS이고, DDoS는 분산된 다수 장치를 이용하므로 규모가 크고 대응이 어렵습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"스니핑(sniffing)은 네트워크에서 오가는 패킷을 도청하는 행위이며, 암호화나 SSL 같은 기법이 대응 수단으로 꼽힙니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: TTA 정보통신용어사전은 스니핑을 \"송신자와 수신자 사이 네트워크에서 패킷 정보를 도청하는 행위\"로 정의하고, 대응 보안 기법으로 \"암호화, 보안 소켓 계층(SSL), 다목적 인터넷 전자우편 보안(S/MIME), VPN 등\"을 듭니다. 전송 내용을 암호화하면 패킷을 가로채더라도 내용을 읽기 어렵기 때문입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"스푸핑(spoofing)은 데이터를 위변조하지 않고 오가는 패킷을 몰래 엿보기만 하는 공격을 가리킵니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: TTA 정보통신용어사전은 스푸핑을 \"공격자가 네트워크, 웹사이트 등의 데이터 위변조를 통해 정상 시스템인 것처럼 위장하여 일반 사용자를 속이는 해킹 기법\"으로 정의합니다. IP 주소나 DNS, 전자우편 발신자 주소를 위조하는 것이 대표적입니다. 패킷을 엿보기만 하는 행위는 스니핑이며, 스푸핑은 '위장'이 핵심이라는 점에서 구분됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"웜(worm)은 컴퓨터 바이러스와 달리 다른 프로그램을 감염시키지 않고 스스로를 복제하면서 통신망을 통해 퍼집니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: TTA 정보통신용어사전은 웜 바이러스에 대해 \"컴퓨터 바이러스와 달리 다른 프로그램을 감염시키지 않고 자기 자신을 복제하면서 통신망 등을 통해서 널리 퍼진다\"고 설명합니다. 다른 프로그램(숙주)에 기생해 감염시키는 바이러스와 달리, 웜은 독립적으로 자기 복제하며 네트워크로 확산되는 것이 특징입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"트로이 목마(Trojan horse)는 겉으로 드러난 유용한 기능만 있고, 숨겨진 악의적 기능은 갖지 않는 프로그램입니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: NIST 용어집은 트로이 목마를 \"유용한 기능을 가진 것처럼 보이지만, 보안 메커니즘을 회피하는 숨겨진 잠재적 악의적 기능도 가진 컴퓨터 프로그램\"으로 정의합니다. 즉 유용해 보이는 겉모습 뒤에 숨은 악성 기능이 있다는 점이 본질이며, 문제의 설명은 이를 반대로 서술한 것입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"스파이웨어(spyware)는 사용자의 동의 없이 또는 사용자를 속여 설치되어 정보를 수집하거나 개인 정보를 빼가는 악의적 소프트웨어입니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: TTA 정보통신용어사전은 스파이웨어를 \"사용자의 동의 없이 또는 사용자를 속여 설치되어 광고나 마케팅용 정보를 수집하거나 중요한 개인 정보를 빼가는 악의적 소프트웨어\"로 정의합니다. 브라우저 설정 변경, 보안 설정 약화, 심한 경우 키보드 입력 내용 전송까지 이루어질 수 있으므로 주기적으로 탐지 프로그램으로 제거하는 것이 바람직하다고 설명합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"애드웨어(adware)에서 광고를 보여 주는 행위 자체는 그 성격상 불법 행위로 분류됩니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: TTA 정보통신용어사전은 애드웨어를 프리웨어·셰어웨어 등에서 \"광고 보는 것을 전제로 사용이 허용되는 프로그램\"으로 설명하며, \"광고성 자체는 정당한 행위에 속하나\" 무분별한 팝업 광고나 브라우저 시작 페이지 고정으로 이용을 불편하게 하거나 스파이웨어가 포함될 수 있어 주의가 필요하다고 설명합니다. 즉 광고 자체는 정당하되, 사용을 방해하거나 정보를 빼가는 경우가 문제입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다중 인증(MFA, 2단계 인증)은 서로 다른 두 가지 이상의 인증 요소를 함께 사용하는 인증 방식입니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: NIST 용어집은 다중 인증을 \"서로 다른 두 가지 이상의 요소를 사용하여 인증하는 것\"으로 정의하고, 요소로 알고 있는 것(PIN, 비밀번호), 가지고 있는 것(암호 식별 장치, 토큰), 자신인 것(생체 정보)을 듭니다. 비밀번호가 유출되더라도 다른 요소가 없으면 로그인이 어렵기 때문에 컴퓨터 범죄 예방 대책으로 널리 권장됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Windows 보안 앱에서 Microsoft Defender 바이러스 백신의 실시간 보호를 끄면, 사용자가 다시 켜기 전까지 영구히 꺼진 상태로 유지됩니다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: Microsoft 지원 문서는 실시간 보호가 꺼져 있는 동안에는 열거나 다운로드하는 파일이 검사되지 않지만, \"실시간 보호는 곧 자동으로 다시 켜져 장치를 보호한다\"고 설명합니다. 즉 일시적으로만 끌 수 있으며 영구히 꺼진 채 유지되지 않습니다. 실시간 감시는 파일을 열거나 내려받는 순간 검사하는 기능이므로 상시 켜 두는 것이 권장됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"저작권법에서 말하는 '2차적 저작물'에 해당하는 것은 무엇입니까? (1) 원저작물을 번역·편곡·각색 등의 방법으로 새로 작성한 것 (2) 저작자가 사망한 뒤 처음 공개된 원본 원고 (3) 저작권을 포기하여 누구나 쓸 수 있게 된 자료 (4) 저작권 등록을 두 번 이상 한 저작물","acceptedAnswer":{"@type":"Answer","text":"1. 원저작물을 번역·편곡·각색 등의 방법으로 새로 작성한 것 — 해설: TTA 정보통신용어사전은 \"원저작물을 번역·편곡·각색·영화 제작 및 그 밖의 방법으로 작성한 '2차적 저작물'\"과 소재의 선택·배열에 창작성이 있는 편집 저작물도 저작물로 간주되어 저작권법의 보호를 받는다고 설명합니다. 즉 2차적 저작물은 원저작물을 바탕으로 새롭게 작성한 창작물을 뜻하며, 나머지 보기는 이 개념과 관계가 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"2020년 개인정보 보호법 개정으로 개인정보의 범위에 새로 포함된 것은 무엇입니까? (1) 법인의 사업자등록번호 (2) 추가 정보 없이는 개인을 알아볼 수 없는 가명정보 (3) 사망한 사람에 관한 정보 (4) 단체의 대표 연락처","acceptedAnswer":{"@type":"Answer","text":"2. 추가 정보 없이는 개인을 알아볼 수 없는 가명정보 — 해설: TTA 정보통신용어사전은 \"2020년에 「개인정보 보호법」이 개정되면서 가명정보가 개인정보에 포함되었다\"고 설명합니다. 가명정보는 추가 정보의 사용·결합 없이는 특정 개인을 알아볼 수 없는 정보입니다. 반면 법인·단체에 관한 정보와 사망한 사람의 정보는 개인정보로 보지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"파밍(pharming)의 핵심 수법으로 가장 알맞은 것은 무엇입니까? (1) 문자 메시지에 악성 링크를 넣어 전송 (2) 대량 트래픽으로 서버를 마비 (3) 사용자의 도메인을 탈취하거나 DNS 이름을 속여 가짜 사이트로 유도 (4) 네트워크 패킷을 몰래 엿보기","acceptedAnswer":{"@type":"Answer","text":"3. 사용자의 도메인을 탈취하거나 DNS 이름을 속여 가짜 사이트로 유도 — 해설: TTA 정보통신용어사전은 파밍을 \"합법적으로 소유하고 있던 사용자의 도메인을 탈취하거나 도메인 네임 시스템(DNS) 이름을 속여 사용자들이 진짜 사이트로 오인하도록 유도하여 개인 정보를 훔치는\" 수법으로 정의합니다. 문자 메시지 링크는 스미싱, 대량 트래픽은 DDoS, 패킷 엿보기는 스니핑에 해당합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"DDoS 공격 기법 중 대상 시스템에 TCP SYN 패킷만 보내 연결을 대기 상태로 만들어 정상 서비스를 방해하는 것은 무엇입니까? (1) 핑 플러딩 (2) UDP 플러딩 (3) DNS 증폭 공격 (4) 신(SYN) 플러딩","acceptedAnswer":{"@type":"Answer","text":"4. 신(SYN) 플러딩 — 해설: TTA 정보통신용어사전은 \"공격 대상 시스템으로 TCP syn 패킷만을 발생시켜 대상 시스템의 커넥션이 대기 상태로 전환되어 정상적인 서비스를 하지 못하도록 하는 신 플러딩(syn flooding)\"을 설명합니다. 같은 항목에서 핑 플러딩은 매우 큰 패킷으로 장비 자원을 고갈시키고, UDP 플러딩은 대량의 UDP 패킷으로 대역폭을 고갈시키며, DNS 증폭 공격은 출발지 IP를 피해자로 조작해 DNS 응답을 쏟아붓는 방식으로 구분합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"스니핑(패킷 도청)에 대응하는 보안 기법으로 TTA 용어사전이 대표적으로 드는 것은 무엇입니까? (1) 암호화와 SSL, S/MIME, VPN 등으로 전송 내용 보호 (2) 방화벽을 끄고 모든 포트 개방 (3) 비밀번호를 평문으로 전송 (4) 패킷 크기를 줄여 전송","acceptedAnswer":{"@type":"Answer","text":"1. 암호화와 SSL, S/MIME, VPN 등으로 전송 내용 보호 — 해설: TTA 정보통신용어사전은 \"스니핑에 대응할 수 있는 보안 기법으로 암호화, 보안 소켓 계층(SSL), 다목적 인터넷 전자우편 보안(S/MIME), VPN 등이 대표적\"이라고 설명합니다. 도청 자체를 완전히 막기 어렵더라도 내용을 암호화하면 가로챈 패킷을 해독하기 어렵기 때문입니다. 나머지 보기는 오히려 보안을 약화시키는 행위입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"NIST 용어집에 따르면 디지털 서명이 검증 수단을 제공하는 세 가지는 무엇입니까? (1) 기밀성·가용성·확장성 (2) 출처 인증·데이터 무결성·서명자의 부인 방지 (3) 압축률·전송 속도·저장 용량 (4) 익명성·가명성·비식별성","acceptedAnswer":{"@type":"Answer","text":"2. 출처 인증·데이터 무결성·서명자의 부인 방지 — 해설: NIST 용어집은 디지털 서명을 \"올바르게 구현되었을 때 출처 인증(origin authentication), 데이터 무결성(data integrity), 서명자의 부인 방지(non-repudiation)를 검증하는 메커니즘을 제공하는 데이터의 암호학적 변환 결과\"로 정의합니다. 즉 누가 보냈는지, 변조되지 않았는지, 나중에 서명 사실을 부인할 수 없는지를 확인하는 데 쓰입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Windows의 BitLocker에 대한 설명으로 가장 알맞은 것은 무엇입니까? (1) 웹 사이트의 피싱 여부를 판별하는 브라우저 필터 (2) 네트워크 트래픽을 검사해 차단하는 방화벽 (3) 볼륨 전체를 암호화해 분실·도난 장치의 데이터 유출을 막는 기능 (4) 바이러스 정의 파일을 자동 갱신하는 서비스","acceptedAnswer":{"@type":"Answer","text":"3. 볼륨 전체를 암호화해 분실·도난 장치의 데이터 유출을 막는 기능 — 해설: Microsoft Learn 문서는 BitLocker를 \"볼륨 전체에 대한 암호화를 제공하여 분실·도난되거나 부적절하게 폐기된 장치로부터의 데이터 도난·노출 위협에 대응하는 Windows 보안 기능\"으로 설명합니다. 또한 TPM(신뢰 플랫폼 모듈)과 함께 사용할 때 최대의 보호를 제공한다고 덧붙입니다. 피싱 사이트 판별, 방화벽, 정의 파일 갱신은 각각 다른 보안 기능의 역할입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"NIST의 다중 인증(MFA) 요소 분류에서 지문·얼굴 같은 생체 정보는 어느 요소에 해당합니까? (1) 알고 있는 것(PIN, 비밀번호) (2) 가지고 있는 것(토큰, 암호 식별 장치) (3) 접속한 장소 (4) 자신인 것(생체 정보)","acceptedAnswer":{"@type":"Answer","text":"4. 자신인 것(생체 정보) — 해설: NIST 용어집은 다중 인증의 요소를 \"알고 있는 것(예: PIN, 비밀번호), 가지고 있는 것(예: 암호 식별 장치, 토큰), 자신인 것(예: 생체 정보)\"으로 분류합니다. 생체 정보는 사용자 본인 그 자체에 해당하므로 '자신인 것(something you are)' 요소입니다. 서로 다른 두 요소 이상을 결합해야 다중 인증이 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"Windows 보안 앱에 포함된 방화벽 기능의 역할로 알맞은 것은 무엇입니까? (1) 들어오고 나가는 네트워크 트래픽을 감시하여 의심스러운 활동을 차단 (2) 디스크 볼륨 전체를 암호화 (3) 저작권 보호 기간을 계산 (4) 문자 메시지의 스미싱 여부를 판정","acceptedAnswer":{"@type":"Answer","text":"1. 들어오고 나가는 네트워크 트래픽을 감시하여 의심스러운 활동을 차단 — 해설: Microsoft 지원 문서는 Windows 보안 앱이 Microsoft Defender 바이러스 백신, Windows 방화벽, Smart App Control 등을 포함한다고 소개하면서, \"방화벽 기능은 들어오고 나가는 네트워크 트래픽을 감시하고 의심스러운 활동을 차단하여 데이터와 개인 정보를 보호한다\"고 설명합니다. 볼륨 암호화는 BitLocker의 역할이며, 나머지 보기는 방화벽과 관계가 없습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"SMS와 피싱(Phishing)의 결합어로, 웹사이트 링크가 담긴 문자 메시지를 보내 사용자를 속이는 수법을 무엇이라고 합니까?","acceptedAnswer":{"@type":"Answer","text":"스미싱 / smishing / SMS 피싱 / SMS피싱 / 문자 피싱 — 해설: TTA 정보통신용어사전은 스미싱(SMishing)을 \"SMS 와 Phishing의 결합어로 문자메시지를 이용 피싱하는 방법\"으로 정의합니다. 링크가 포함된 문자를 받은 사용자가 웹사이트에 접속하면 트로이 목마가 주입되어 휴대폰이 통제될 수 있다고 설명합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"컴퓨터 사용자의 파일들을 암호화한 뒤 자료를 볼모로 금전을 요구하는 악성 코드를 무엇이라고 합니까?","acceptedAnswer":{"@type":"Answer","text":"랜섬웨어 / ransomware / 랜섬 웨어 — 해설: TTA 정보통신용어사전은 랜섬웨어(ransomware)를 \"컴퓨터 사용자의 파일들을 암호화하여 금전을 요구하는 악성코드\"로 정의하며, 자료를 볼모(ransom)로 삼는다는 데서 이름이 붙었다고 설명합니다. 해독 열쇠를 대가로 금품을 요구하므로 백업이 중요한 대비책입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사용자의 동의 없이 또는 사용자를 속여 설치되어 광고·마케팅용 정보를 수집하거나 중요한 개인 정보를 빼가는 악의적 소프트웨어를 무엇이라고 합니까?","acceptedAnswer":{"@type":"Answer","text":"스파이웨어 / spyware / 스파이 웨어 — 해설: TTA 정보통신용어사전은 스파이웨어(spyware)를 \"사용자의 동의 없이 또는 사용자를 속여 설치되어 광고나 마케팅용 정보를 수집하거나 중요한 개인 정보를 빼가는 악의적 소프트웨어\"로 정의합니다. 대개 무료 소프트웨어를 내려받을 때 함께 설치되며, 주기적으로 탐지 프로그램으로 제거하는 것이 바람직하다고 설명합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"프리웨어나 셰어웨어 등에서 광고를 보는 것을 전제로 사용이 허용되는 프로그램을 무엇이라고 합니까?","acceptedAnswer":{"@type":"Answer","text":"애드웨어 / adware / 애드 웨어 — 해설: TTA 정보통신용어사전은 애드웨어(adware)를 프리웨어·셰어웨어 등에서 \"광고 보는 것을 전제로 사용이 허용되는 프로그램\"으로 설명합니다. 광고 자체는 정당하지만, 무분별한 팝업이나 시작 페이지 고정으로 이용을 방해하거나 스파이웨어가 섞일 수 있어 주의가 필요하다고 덧붙입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"컴퓨터 바이러스와 달리 다른 프로그램을 감염시키지 않고 자기 자신을 복제하면서 통신망을 통해 널리 퍼지는 악성 프로그램을 무엇이라고 합니까?","acceptedAnswer":{"@type":"Answer","text":"웜 / worm / 웜 바이러스 / 웜바이러스 / worm virus — 해설: TTA 정보통신용어사전은 웜 바이러스(worm)에 대해 \"컴퓨터 바이러스와 달리 다른 프로그램을 감염시키지 않고 자기 자신을 복제하면서 통신망 등을 통해서 널리 퍼진다\"고 설명합니다. 숙주 프로그램에 기생하는 바이러스와 달리 독립적으로 증식하는 점이 특징입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"유용한 기능을 가진 것처럼 보이지만 보안 메커니즘을 회피하는 숨겨진 악의적 기능을 함께 가진 프로그램을 무엇이라고 합니까?","acceptedAnswer":{"@type":"Answer","text":"트로이 목마 / 트로이목마 / trojan horse / trojan / 트로이 목마 바이러스 / 트로이 — 해설: NIST 용어집은 트로이 목마(Trojan horse)를 \"유용한 기능을 가진 것처럼 보이지만, 보안 메커니즘을 회피하는 숨겨진 잠재적 악의적 기능도 가진 컴퓨터 프로그램\"으로 정의합니다. 정상 프로그램으로 위장해 사용자가 스스로 설치하게 만든다는 점이 핵심입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"공표된 저작물을 저작권자의 허락 없이 복제하거나 사용해도 저작권 침해가 되지 않는 기준과 범위 내의 이용을 무엇이라고 합니까?","acceptedAnswer":{"@type":"Answer","text":"공정 이용 / 공정이용 / fair use / 공정 사용 / 공정사용 — 해설: TTA 정보통신용어사전은 공정 이용(fair use)을 \"저작권 침해가 되지 않는 기준과 범위 내의 이용\"으로 정의하고, 저작권법이 \"공표된 저작물을 저작권자의 허락 없이 복제하거나 사용해도 저작권 침해가 되지 않는 정당한 이용이 되는 기준과 범위\"를 규정한다고 설명합니다. 재판, 교육, 학술 연구, 시사 보도 등의 목적이 일반적인 예입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다수의 컴퓨터나 장치(봇넷)로 대량의 트래픽을 발생시켜 대상 시스템의 자원을 고갈시키고 서비스 불능 상태로 만드는 공격을 무엇이라고 합니까? (영문 약어 가능)","acceptedAnswer":{"@type":"Answer","text":"DDoS / 디도스 / 분산 서비스 거부 공격 / 분산서비스거부공격 / 분산 서비스 거부 / 분산형 서비스 거부 공격 / distributed denial of service / DDoS 공격 / DDoS attack / 디도스 공격 — 해설: TTA 정보통신용어사전은 분산형 서비스 거부 공격(DDoS attack)을 \"다수의 컴퓨터 또는 장치로 대량의 트래픽을 발생시켜 네트워크 대역폭 또는 시스템 중앙 처리 장치(CPU) 등의 서비스 자원 고갈을 유도하는 방식으로 특정 또는 다수의 시스템을 서비스 불능 상태로 만드는 공격\"으로 정의합니다. 원격의 다수 봇넷을 이용한다는 점에서 단일 장비를 쓰는 DoS와 구분됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"볼륨 전체를 암호화하여 분실·도난된 장치의 데이터 유출을 막는 Windows의 보안 기능은 무엇입니까?","acceptedAnswer":{"@type":"Answer","text":"BitLocker / 비트로커 / 비트락커 / 비트로커 드라이브 암호화 / BitLocker 드라이브 암호화 — 해설: Microsoft Learn 문서는 BitLocker를 \"볼륨 전체에 대한 암호화를 제공하여 분실·도난되거나 부적절하게 폐기된 장치로부터의 데이터 도난·노출 위협에 대응하는 Windows 보안 기능\"으로 설명합니다. TPM(신뢰 플랫폼 모듈)과 함께 사용할 때 최대의 보호를 제공하며, 시스템이 오프라인일 때 변조되지 않았는지도 확인한다고 덧붙입니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">컴퓨터 자격증</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.exam-computer.comact2-04-security">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.exam-computer.comact2-04-security">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.exam-computer.comact2-04-security">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.exam-computer.comact2-04-security.swiq" download="seed.ko.exam-computer.comact2-04-security.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.exam-computer.comact2-04-security.json" download="seed.ko.exam-computer.comact2-04-security.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 저작권법상 저작물은 인간의 사상 또는 감정을 표현한 창작물로, 소설·음악·영상뿐 아니라 컴퓨터 프로그램 저작물도 저작물에 포함됩니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 저작물을 &quot;인간의 사상 또는 감정을 표현한 창작물&quot;로 정의하고, 어문·음악·연극·미술·건축·영상·도형 저작물과 함께 &quot;컴퓨터 프로그램 저작물 등이 모두 포함된다&quot;고 설명합니다. 따라서 소프트웨어를 무단으로 복제하거나 배포하는 행위도 일반적으로 저작권 침해 문제로 다루어집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 저작권은 저작물을 창작한 뒤 관청에 등록을 마쳐야 비로소 발생합니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전(저작권 보호 기간)은 &quot;저작권은 창작과 동시에 발생한다&quot;고 설명합니다. 즉 등록이나 별도의 절차 없이 창작한 시점에 권리가 생기며, 등록은 권리 발생 요건이 아니라 권리 관계를 분명히 하는 보조적 수단으로 이해하는 것이 일반적입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 우리나라 저작권법에서 저작재산권의 보호 기간은 원칙적으로 저작자가 생존하는 동안과 사망한 후 70년간입니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 &quot;저작권 보호 기간은 저작자가 생존하는 동안과 사망한 후 70년간 존속한다&quot;고 설명하며, 종전 50년에서 한미 FTA 체결 이후 2013년 7월 1일부터 70년으로 연장되었다고 덧붙입니다. 시험에서는 &#x27;사후 70년&#x27;이라는 숫자를 정확히 기억해 두는 것이 좋습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 공정 이용(fair use)에 해당하는 경우에도 공표된 저작물을 사용하려면 반드시 저작권자의 허락을 받아야 합니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 공정 이용을 &quot;저작권 침해가 되지 않는 기준과 범위 내의 이용&quot;으로 정의하고, 저작권법이 &quot;공표된 저작물을 저작권자의 허락 없이 복제하거나 사용해도 저작권 침해가 되지 않는 정당한 이용이 되는 기준과 범위를 규정&quot;한다고 설명합니다. 즉 공정 이용의 핵심은 허락 없이도 침해가 되지 않는다는 점이며, 재판·교육·학술 연구·시사 보도 등의 목적이 대표적인 예로 제시됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 개인정보 보호법상 개인정보는 살아 있는 개인에 관한 정보이므로, 법인이나 단체에 관한 정보는 개인정보에 해당하지 않습니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 개인정보를 &quot;성명, 주민등록번호, 영상 등을 통하여 알아볼 수 있는 살아있는 개인에 대한 정보&quot;로 정의하고, 개인정보보호위원회 해설서를 인용해 &quot;개인정보의 주체는 자연인이어야 하며, 법인 또는 단체에 관한 정보는 개인정보에 해당하지 않는다&quot;고 설명합니다. 사망한 사람의 정보도 개인정보로 보지 않는다는 점과 함께 기억해 두시면 좋습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 추가 정보 없이는 특정 개인을 알아볼 수 없는 가명정보는 개인정보 보호법상 개인정보에 포함되지 않습니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 &quot;추가 정보의 사용·결합 없이는 특정 개인을 알아볼 수 없는 정보인 가명정보도 개인정보에 해당한다&quot;고 설명하며, 2020년 개인정보 보호법 개정으로 가명정보가 개인정보에 포함되었다고 밝힙니다. 다만 통계 작성·공익적 기록 보존·과학적 연구 목적 등에는 정보 주체의 동의 없이 가명정보를 이용할 수 있게 되었다는 점이 개정의 취지입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 스미싱(SMishing)은 SMS와 피싱(Phishing)의 결합어로, 문자 메시지를 이용해 피싱하는 수법입니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 스미싱을 &quot;SMS 와 Phishing의 결합어로 문자메시지를 이용 피싱하는 방법&quot;으로 정의합니다. 공격자는 웹사이트 링크가 포함된 문자를 보내고, 사용자가 접속하면 트로이 목마를 주입해 휴대폰을 통제할 수 있게 된다고 설명합니다. 이메일 기반의 피싱, 도메인·DNS를 속이는 파밍과 구분해 두시면 좋습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 파밍(pharming)은 금융 기관을 사칭한 이메일의 링크로 사용자를 유도하는 수법이며, 도메인이나 DNS를 속이는 것과는 관계가 없습니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 파밍을 &quot;사용자의 도메인을 탈취하거나 도메인 네임 시스템(DNS) 이름을 속여 사용자들이 진짜 사이트로 오인하도록 유도하여 개인 정보를 훔치는&quot; 수법으로 정의합니다. 이메일로 위장해 링크를 유도하는 것은 기존 피싱의 방식이고, 파밍은 &quot;아예 해당 사이트가 공식적으로 운영하고 있던 도메인 자체를 탈취&quot;한다는 점이 다릅니다. 따라서 문제의 설명은 피싱과 파밍을 뒤바꾼 것입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 랜섬웨어(ransomware)는 사용자의 파일을 암호화한 뒤 이를 볼모로 금전을 요구하는 악성 코드입니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 랜섬웨어를 &quot;컴퓨터 사용자의 파일들을 암호화하여 금전을 요구하는 악성코드&quot;로 정의하며, &quot;사용자 자료를 볼모로 돈을 요구하여 &#x27;랜섬(ransom)&#x27;이란 수식어가 붙었다&quot;고 설명합니다. 문서·스프레드시트·그림 파일 등을 열지 못하게 만든 뒤 해독용 열쇠를 대가로 금품을 요구하는 방식이므로, 정기적인 백업이 가장 실질적인 대비책으로 꼽힙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 분산 서비스 거부 공격(DDoS)은 단일 위치에 있는 장비 하나만으로 대상 시스템을 공격하는 방식입니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 DDoS를 &quot;다수의 컴퓨터 또는 장치로 대량의 트래픽을 발생시켜&quot; 서비스 자원 고갈을 유도하는 공격으로 정의하고, &quot;분산 서비스 거부 공격은 원격에 있는 다수의 봇넷(botnet)을 이용하는 반면 서비스 거부 공격은 단일 위치의 장비 하나를 이용하여 공격한다&quot;고 비교합니다. 즉 단일 장비 공격은 DoS이고, DDoS는 분산된 다수 장치를 이용하므로 규모가 크고 대응이 어렵습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 스니핑(sniffing)은 네트워크에서 오가는 패킷을 도청하는 행위이며, 암호화나 SSL 같은 기법이 대응 수단으로 꼽힙니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 스니핑을 &quot;송신자와 수신자 사이 네트워크에서 패킷 정보를 도청하는 행위&quot;로 정의하고, 대응 보안 기법으로 &quot;암호화, 보안 소켓 계층(SSL), 다목적 인터넷 전자우편 보안(S/MIME), VPN 등&quot;을 듭니다. 전송 내용을 암호화하면 패킷을 가로채더라도 내용을 읽기 어렵기 때문입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 스푸핑(spoofing)은 데이터를 위변조하지 않고 오가는 패킷을 몰래 엿보기만 하는 공격을 가리킵니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 스푸핑을 &quot;공격자가 네트워크, 웹사이트 등의 데이터 위변조를 통해 정상 시스템인 것처럼 위장하여 일반 사용자를 속이는 해킹 기법&quot;으로 정의합니다. IP 주소나 DNS, 전자우편 발신자 주소를 위조하는 것이 대표적입니다. 패킷을 엿보기만 하는 행위는 스니핑이며, 스푸핑은 &#x27;위장&#x27;이 핵심이라는 점에서 구분됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 웜(worm)은 컴퓨터 바이러스와 달리 다른 프로그램을 감염시키지 않고 스스로를 복제하면서 통신망을 통해 퍼집니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 웜 바이러스에 대해 &quot;컴퓨터 바이러스와 달리 다른 프로그램을 감염시키지 않고 자기 자신을 복제하면서 통신망 등을 통해서 널리 퍼진다&quot;고 설명합니다. 다른 프로그램(숙주)에 기생해 감염시키는 바이러스와 달리, 웜은 독립적으로 자기 복제하며 네트워크로 확산되는 것이 특징입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 트로이 목마(Trojan horse)는 겉으로 드러난 유용한 기능만 있고, 숨겨진 악의적 기능은 갖지 않는 프로그램입니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> NIST 용어집은 트로이 목마를 &quot;유용한 기능을 가진 것처럼 보이지만, 보안 메커니즘을 회피하는 숨겨진 잠재적 악의적 기능도 가진 컴퓨터 프로그램&quot;으로 정의합니다. 즉 유용해 보이는 겉모습 뒤에 숨은 악성 기능이 있다는 점이 본질이며, 문제의 설명은 이를 반대로 서술한 것입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">O/X</span> 스파이웨어(spyware)는 사용자의 동의 없이 또는 사용자를 속여 설치되어 정보를 수집하거나 개인 정보를 빼가는 악의적 소프트웨어입니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 스파이웨어를 &quot;사용자의 동의 없이 또는 사용자를 속여 설치되어 광고나 마케팅용 정보를 수집하거나 중요한 개인 정보를 빼가는 악의적 소프트웨어&quot;로 정의합니다. 브라우저 설정 변경, 보안 설정 약화, 심한 경우 키보드 입력 내용 전송까지 이루어질 수 있으므로 주기적으로 탐지 프로그램으로 제거하는 것이 바람직하다고 설명합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 애드웨어(adware)에서 광고를 보여 주는 행위 자체는 그 성격상 불법 행위로 분류됩니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 애드웨어를 프리웨어·셰어웨어 등에서 &quot;광고 보는 것을 전제로 사용이 허용되는 프로그램&quot;으로 설명하며, &quot;광고성 자체는 정당한 행위에 속하나&quot; 무분별한 팝업 광고나 브라우저 시작 페이지 고정으로 이용을 불편하게 하거나 스파이웨어가 포함될 수 있어 주의가 필요하다고 설명합니다. 즉 광고 자체는 정당하되, 사용을 방해하거나 정보를 빼가는 경우가 문제입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 다중 인증(MFA, 2단계 인증)은 서로 다른 두 가지 이상의 인증 요소를 함께 사용하는 인증 방식입니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> NIST 용어집은 다중 인증을 &quot;서로 다른 두 가지 이상의 요소를 사용하여 인증하는 것&quot;으로 정의하고, 요소로 알고 있는 것(PIN, 비밀번호), 가지고 있는 것(암호 식별 장치, 토큰), 자신인 것(생체 정보)을 듭니다. 비밀번호가 유출되더라도 다른 요소가 없으면 로그인이 어렵기 때문에 컴퓨터 범죄 예방 대책으로 널리 권장됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">O/X</span> Windows 보안 앱에서 Microsoft Defender 바이러스 백신의 실시간 보호를 끄면, 사용자가 다시 켜기 전까지 영구히 꺼진 상태로 유지됩니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 실시간 보호가 꺼져 있는 동안에는 열거나 다운로드하는 파일이 검사되지 않지만, &quot;실시간 보호는 곧 자동으로 다시 켜져 장치를 보호한다&quot;고 설명합니다. 즉 일시적으로만 끌 수 있으며 영구히 꺼진 채 유지되지 않습니다. 실시간 감시는 파일을 열거나 내려받는 순간 검사하는 기능이므로 상시 켜 두는 것이 권장됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 저작권법에서 말하는 &#x27;2차적 저작물&#x27;에 해당하는 것은 무엇입니까?</p><ol class="clist-choices"><li>원저작물을 번역·편곡·각색 등의 방법으로 새로 작성한 것</li><li>저작자가 사망한 뒤 처음 공개된 원본 원고</li><li>저작권을 포기하여 누구나 쓸 수 있게 된 자료</li><li>저작권 등록을 두 번 이상 한 저작물</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 원저작물을 번역·편곡·각색 등의 방법으로 새로 작성한 것</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 &quot;원저작물을 번역·편곡·각색·영화 제작 및 그 밖의 방법으로 작성한 &#x27;2차적 저작물&#x27;&quot;과 소재의 선택·배열에 창작성이 있는 편집 저작물도 저작물로 간주되어 저작권법의 보호를 받는다고 설명합니다. 즉 2차적 저작물은 원저작물을 바탕으로 새롭게 작성한 창작물을 뜻하며, 나머지 보기는 이 개념과 관계가 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 2020년 개인정보 보호법 개정으로 개인정보의 범위에 새로 포함된 것은 무엇입니까?</p><ol class="clist-choices"><li>법인의 사업자등록번호</li><li>추가 정보 없이는 개인을 알아볼 수 없는 가명정보</li><li>사망한 사람에 관한 정보</li><li>단체의 대표 연락처</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 추가 정보 없이는 개인을 알아볼 수 없는 가명정보</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 &quot;2020년에 「개인정보 보호법」이 개정되면서 가명정보가 개인정보에 포함되었다&quot;고 설명합니다. 가명정보는 추가 정보의 사용·결합 없이는 특정 개인을 알아볼 수 없는 정보입니다. 반면 법인·단체에 관한 정보와 사망한 사람의 정보는 개인정보로 보지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 파밍(pharming)의 핵심 수법으로 가장 알맞은 것은 무엇입니까?</p><ol class="clist-choices"><li>문자 메시지에 악성 링크를 넣어 전송</li><li>대량 트래픽으로 서버를 마비</li><li>사용자의 도메인을 탈취하거나 DNS 이름을 속여 가짜 사이트로 유도</li><li>네트워크 패킷을 몰래 엿보기</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 사용자의 도메인을 탈취하거나 DNS 이름을 속여 가짜 사이트로 유도</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 파밍을 &quot;합법적으로 소유하고 있던 사용자의 도메인을 탈취하거나 도메인 네임 시스템(DNS) 이름을 속여 사용자들이 진짜 사이트로 오인하도록 유도하여 개인 정보를 훔치는&quot; 수법으로 정의합니다. 문자 메시지 링크는 스미싱, 대량 트래픽은 DDoS, 패킷 엿보기는 스니핑에 해당합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">4지선다</span> DDoS 공격 기법 중 대상 시스템에 TCP SYN 패킷만 보내 연결을 대기 상태로 만들어 정상 서비스를 방해하는 것은 무엇입니까?</p><ol class="clist-choices"><li>핑 플러딩</li><li>UDP 플러딩</li><li>DNS 증폭 공격</li><li>신(SYN) 플러딩</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 신(SYN) 플러딩</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 &quot;공격 대상 시스템으로 TCP syn 패킷만을 발생시켜 대상 시스템의 커넥션이 대기 상태로 전환되어 정상적인 서비스를 하지 못하도록 하는 신 플러딩(syn flooding)&quot;을 설명합니다. 같은 항목에서 핑 플러딩은 매우 큰 패킷으로 장비 자원을 고갈시키고, UDP 플러딩은 대량의 UDP 패킷으로 대역폭을 고갈시키며, DNS 증폭 공격은 출발지 IP를 피해자로 조작해 DNS 응답을 쏟아붓는 방식으로 구분합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 스니핑(패킷 도청)에 대응하는 보안 기법으로 TTA 용어사전이 대표적으로 드는 것은 무엇입니까?</p><ol class="clist-choices"><li>암호화와 SSL, S/MIME, VPN 등으로 전송 내용 보호</li><li>방화벽을 끄고 모든 포트 개방</li><li>비밀번호를 평문으로 전송</li><li>패킷 크기를 줄여 전송</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 암호화와 SSL, S/MIME, VPN 등으로 전송 내용 보호</p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 &quot;스니핑에 대응할 수 있는 보안 기법으로 암호화, 보안 소켓 계층(SSL), 다목적 인터넷 전자우편 보안(S/MIME), VPN 등이 대표적&quot;이라고 설명합니다. 도청 자체를 완전히 막기 어렵더라도 내용을 암호화하면 가로챈 패킷을 해독하기 어렵기 때문입니다. 나머지 보기는 오히려 보안을 약화시키는 행위입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">4지선다</span> NIST 용어집에 따르면 디지털 서명이 검증 수단을 제공하는 세 가지는 무엇입니까?</p><ol class="clist-choices"><li>기밀성·가용성·확장성</li><li>출처 인증·데이터 무결성·서명자의 부인 방지</li><li>압축률·전송 속도·저장 용량</li><li>익명성·가명성·비식별성</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 출처 인증·데이터 무결성·서명자의 부인 방지</p><p class="clist-expl"><b>해설</b> NIST 용어집은 디지털 서명을 &quot;올바르게 구현되었을 때 출처 인증(origin authentication), 데이터 무결성(data integrity), 서명자의 부인 방지(non-repudiation)를 검증하는 메커니즘을 제공하는 데이터의 암호학적 변환 결과&quot;로 정의합니다. 즉 누가 보냈는지, 변조되지 않았는지, 나중에 서명 사실을 부인할 수 없는지를 확인하는 데 쓰입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">4지선다</span> Windows의 BitLocker에 대한 설명으로 가장 알맞은 것은 무엇입니까?</p><ol class="clist-choices"><li>웹 사이트의 피싱 여부를 판별하는 브라우저 필터</li><li>네트워크 트래픽을 검사해 차단하는 방화벽</li><li>볼륨 전체를 암호화해 분실·도난 장치의 데이터 유출을 막는 기능</li><li>바이러스 정의 파일을 자동 갱신하는 서비스</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 볼륨 전체를 암호화해 분실·도난 장치의 데이터 유출을 막는 기능</p><p class="clist-expl"><b>해설</b> Microsoft Learn 문서는 BitLocker를 &quot;볼륨 전체에 대한 암호화를 제공하여 분실·도난되거나 부적절하게 폐기된 장치로부터의 데이터 도난·노출 위협에 대응하는 Windows 보안 기능&quot;으로 설명합니다. 또한 TPM(신뢰 플랫폼 모듈)과 함께 사용할 때 최대의 보호를 제공한다고 덧붙입니다. 피싱 사이트 판별, 방화벽, 정의 파일 갱신은 각각 다른 보안 기능의 역할입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">4지선다</span> NIST의 다중 인증(MFA) 요소 분류에서 지문·얼굴 같은 생체 정보는 어느 요소에 해당합니까?</p><ol class="clist-choices"><li>알고 있는 것(PIN, 비밀번호)</li><li>가지고 있는 것(토큰, 암호 식별 장치)</li><li>접속한 장소</li><li>자신인 것(생체 정보)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 자신인 것(생체 정보)</p><p class="clist-expl"><b>해설</b> NIST 용어집은 다중 인증의 요소를 &quot;알고 있는 것(예: PIN, 비밀번호), 가지고 있는 것(예: 암호 식별 장치, 토큰), 자신인 것(예: 생체 정보)&quot;으로 분류합니다. 생체 정보는 사용자 본인 그 자체에 해당하므로 &#x27;자신인 것(something you are)&#x27; 요소입니다. 서로 다른 두 요소 이상을 결합해야 다중 인증이 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">4지선다</span> Windows 보안 앱에 포함된 방화벽 기능의 역할로 알맞은 것은 무엇입니까?</p><ol class="clist-choices"><li>들어오고 나가는 네트워크 트래픽을 감시하여 의심스러운 활동을 차단</li><li>디스크 볼륨 전체를 암호화</li><li>저작권 보호 기간을 계산</li><li>문자 메시지의 스미싱 여부를 판정</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 들어오고 나가는 네트워크 트래픽을 감시하여 의심스러운 활동을 차단</p><p class="clist-expl"><b>해설</b> Microsoft 지원 문서는 Windows 보안 앱이 Microsoft Defender 바이러스 백신, Windows 방화벽, Smart App Control 등을 포함한다고 소개하면서, &quot;방화벽 기능은 들어오고 나가는 네트워크 트래픽을 감시하고 의심스러운 활동을 차단하여 데이터와 개인 정보를 보호한다&quot;고 설명합니다. 볼륨 암호화는 BitLocker의 역할이며, 나머지 보기는 방화벽과 관계가 없습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">주관식</span> SMS와 피싱(Phishing)의 결합어로, 웹사이트 링크가 담긴 문자 메시지를 보내 사용자를 속이는 수법을 무엇이라고 합니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 스미싱 <span class="also">(함께 인정: smishing, SMS 피싱, SMS피싱, 문자 피싱)</span></p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 스미싱(SMishing)을 &quot;SMS 와 Phishing의 결합어로 문자메시지를 이용 피싱하는 방법&quot;으로 정의합니다. 링크가 포함된 문자를 받은 사용자가 웹사이트에 접속하면 트로이 목마가 주입되어 휴대폰이 통제될 수 있다고 설명합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">주관식</span> 컴퓨터 사용자의 파일들을 암호화한 뒤 자료를 볼모로 금전을 요구하는 악성 코드를 무엇이라고 합니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 랜섬웨어 <span class="also">(함께 인정: ransomware, 랜섬 웨어)</span></p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 랜섬웨어(ransomware)를 &quot;컴퓨터 사용자의 파일들을 암호화하여 금전을 요구하는 악성코드&quot;로 정의하며, 자료를 볼모(ransom)로 삼는다는 데서 이름이 붙었다고 설명합니다. 해독 열쇠를 대가로 금품을 요구하므로 백업이 중요한 대비책입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">주관식</span> 사용자의 동의 없이 또는 사용자를 속여 설치되어 광고·마케팅용 정보를 수집하거나 중요한 개인 정보를 빼가는 악의적 소프트웨어를 무엇이라고 합니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 스파이웨어 <span class="also">(함께 인정: spyware, 스파이 웨어)</span></p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 스파이웨어(spyware)를 &quot;사용자의 동의 없이 또는 사용자를 속여 설치되어 광고나 마케팅용 정보를 수집하거나 중요한 개인 정보를 빼가는 악의적 소프트웨어&quot;로 정의합니다. 대개 무료 소프트웨어를 내려받을 때 함께 설치되며, 주기적으로 탐지 프로그램으로 제거하는 것이 바람직하다고 설명합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">주관식</span> 프리웨어나 셰어웨어 등에서 광고를 보는 것을 전제로 사용이 허용되는 프로그램을 무엇이라고 합니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 애드웨어 <span class="also">(함께 인정: adware, 애드 웨어)</span></p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 애드웨어(adware)를 프리웨어·셰어웨어 등에서 &quot;광고 보는 것을 전제로 사용이 허용되는 프로그램&quot;으로 설명합니다. 광고 자체는 정당하지만, 무분별한 팝업이나 시작 페이지 고정으로 이용을 방해하거나 스파이웨어가 섞일 수 있어 주의가 필요하다고 덧붙입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">주관식</span> 컴퓨터 바이러스와 달리 다른 프로그램을 감염시키지 않고 자기 자신을 복제하면서 통신망을 통해 널리 퍼지는 악성 프로그램을 무엇이라고 합니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 웜 <span class="also">(함께 인정: worm, 웜 바이러스, 웜바이러스, worm virus)</span></p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 웜 바이러스(worm)에 대해 &quot;컴퓨터 바이러스와 달리 다른 프로그램을 감염시키지 않고 자기 자신을 복제하면서 통신망 등을 통해서 널리 퍼진다&quot;고 설명합니다. 숙주 프로그램에 기생하는 바이러스와 달리 독립적으로 증식하는 점이 특징입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">주관식</span> 유용한 기능을 가진 것처럼 보이지만 보안 메커니즘을 회피하는 숨겨진 악의적 기능을 함께 가진 프로그램을 무엇이라고 합니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 트로이 목마 <span class="also">(함께 인정: 트로이목마, trojan horse, trojan, 트로이 목마 바이러스, 트로이)</span></p><p class="clist-expl"><b>해설</b> NIST 용어집은 트로이 목마(Trojan horse)를 &quot;유용한 기능을 가진 것처럼 보이지만, 보안 메커니즘을 회피하는 숨겨진 잠재적 악의적 기능도 가진 컴퓨터 프로그램&quot;으로 정의합니다. 정상 프로그램으로 위장해 사용자가 스스로 설치하게 만든다는 점이 핵심입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">주관식</span> 공표된 저작물을 저작권자의 허락 없이 복제하거나 사용해도 저작권 침해가 되지 않는 기준과 범위 내의 이용을 무엇이라고 합니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 공정 이용 <span class="also">(함께 인정: 공정이용, fair use, 공정 사용, 공정사용)</span></p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 공정 이용(fair use)을 &quot;저작권 침해가 되지 않는 기준과 범위 내의 이용&quot;으로 정의하고, 저작권법이 &quot;공표된 저작물을 저작권자의 허락 없이 복제하거나 사용해도 저작권 침해가 되지 않는 정당한 이용이 되는 기준과 범위&quot;를 규정한다고 설명합니다. 재판, 교육, 학술 연구, 시사 보도 등의 목적이 일반적인 예입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">주관식</span> 다수의 컴퓨터나 장치(봇넷)로 대량의 트래픽을 발생시켜 대상 시스템의 자원을 고갈시키고 서비스 불능 상태로 만드는 공격을 무엇이라고 합니까? (영문 약어 가능)</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> DDoS <span class="also">(함께 인정: 디도스, 분산 서비스 거부 공격, 분산서비스거부공격, 분산 서비스 거부, 분산형 서비스 거부 공격, distributed denial of service, DDoS 공격, DDoS attack, 디도스 공격)</span></p><p class="clist-expl"><b>해설</b> TTA 정보통신용어사전은 분산형 서비스 거부 공격(DDoS attack)을 &quot;다수의 컴퓨터 또는 장치로 대량의 트래픽을 발생시켜 네트워크 대역폭 또는 시스템 중앙 처리 장치(CPU) 등의 서비스 자원 고갈을 유도하는 방식으로 특정 또는 다수의 시스템을 서비스 불능 상태로 만드는 공격&quot;으로 정의합니다. 원격의 다수 봇넷을 이용한다는 점에서 단일 장비를 쓰는 DoS와 구분됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">주관식</span> 볼륨 전체를 암호화하여 분실·도난된 장치의 데이터 유출을 막는 Windows의 보안 기능은 무엇입니까?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> BitLocker <span class="also">(함께 인정: 비트로커, 비트락커, 비트로커 드라이브 암호화, BitLocker 드라이브 암호화)</span></p><p class="clist-expl"><b>해설</b> Microsoft Learn 문서는 BitLocker를 &quot;볼륨 전체에 대한 암호화를 제공하여 분실·도난되거나 부적절하게 폐기된 장치로부터의 데이터 도난·노출 위협에 대응하는 Windows 보안 기능&quot;으로 설명합니다. TPM(신뢰 플랫폼 모듈)과 함께 사용할 때 최대의 보호를 제공하며, 시스템이 오프라인일 때 변조되지 않았는지도 확인한다고 덧붙입니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

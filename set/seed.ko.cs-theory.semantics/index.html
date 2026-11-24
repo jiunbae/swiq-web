@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>언어 의미론: 정적 vs 실행 퀴즈 | Swiq</title>
-<meta name="description" content="정적 의미론과 실행(동적) 의미론을 가르고, 작동적·표시적·공리적 의미론을 정리합니다. &#x27;그냥 의미론&#x27;이라 뭉뚱그릴 때 생기는 함정도 함께. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="정적 의미론과 실행(동적) 의미론을 가르고, 작동적·표시적·공리적 의미론을 정리합니다. &#x27;그냥 의미론&#x27;이라 뭉뚱그릴 때 생기는 함정도 함께. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="언어 의미론: 정적 vs 실행 퀴즈 | Swiq">
-<meta property="og:description" content="정적 의미론과 실행(동적) 의미론을 가르고, 작동적·표시적·공리적 의미론을 정리합니다. &#x27;그냥 의미론&#x27;이라 뭉뚱그릴 때 생기는 함정도 함께. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="정적 의미론과 실행(동적) 의미론을 가르고, 작동적·표시적·공리적 의미론을 정리합니다. &#x27;그냥 의미론&#x27;이라 뭉뚱그릴 때 생기는 함정도 함께. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.cs-theory.semantics/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.cs-theory.semantics.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="언어 의미론: 정적 vs 실행 퀴즈 | Swiq">
-<meta name="twitter:description" content="정적 의미론과 실행(동적) 의미론을 가르고, 작동적·표시적·공리적 의미론을 정리합니다. &#x27;그냥 의미론&#x27;이라 뭉뚱그릴 때 생기는 함정도 함께. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="정적 의미론과 실행(동적) 의미론을 가르고, 작동적·표시적·공리적 의미론을 정리합니다. &#x27;그냥 의미론&#x27;이라 뭉뚱그릴 때 생기는 함정도 함께. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.cs-theory.semantics.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"언어 의미론: 정적 vs 실행","description":"정적 의미론과 실행(동적) 의미론을 가르고, 작동적·표시적·공리적 의미론을 정리합니다. '그냥 의미론'이라 뭉뚱그릴 때 생기는 함정도 함께. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.cs-theory.semantics/","inLanguage":"ko","about":{"@type":"Thing","name":"CS 이론"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"정적 의미론(static semantics)은 프로그램을 실행하지 않고 검사하는 타입·스코프 등의 규칙을 다룬다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 정적 의미론은 프로그램의 타입이나 이름 사용 등이 규칙에 맞는지 규정합니다. 검사는 컴파일러뿐 아니라 별도의 정적 분석 도구가 수행할 수도 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"실행 의미론(동적 의미론)은 프로그램이 실제 실행될 때의 동작(계산 결과·상태 변화 등)을 규정한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 실행 의미론은 '프로그램이 돌 때 무슨 일이 일어나는가'를 정의합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"프로그램의 의미를 '추상 기계의 상태 전이(step)'로 정의하는 의미론은? (1) 공리적 의미론(axiomatic) (2) 정적 의미론 (3) 작동적 의미론(operational) (4) 표시적 의미론(denotational)","acceptedAnswer":{"@type":"Answer","text":"3. 작동적 의미론(operational) — 해설: 작동적 의미론입니다. 특히 small-step 방식은 추상 기계의 상태나 식이 한 단계씩 어떻게 바뀌는지 규정합니다. big-step 방식은 시작 상태와 최종 결과 사이의 평가 관계를 규정합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"프로그램을 수학적 대상(예: 함수)으로 사상하여 의미를 부여하는 방식은? (1) 작동적 의미론 (2) 공리적 의미론 (3) 어휘 분석 (4) 표시적 의미론(denotational)","acceptedAnswer":{"@type":"Answer","text":"4. 표시적 의미론(denotational) — 해설: 표시적 의미론은 각 구문을 수학적 값/함수에 대응시킵니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사전조건/사후조건과 호어 논리(Hoare logic)로 프로그램의 성질을 다루는 의미론은? (1) 공리적 의미론(axiomatic) (2) 작동적 의미론 (3) 표시적 의미론 (4) 정적 타이핑","acceptedAnswer":{"@type":"Answer","text":"1. 공리적 의미론(axiomatic) — 해설: 공리적 의미론은 {P} C {Q} 형태의 논리로 프로그램의 성질을 증명합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"프로그램의 의미를 상태 전이 규칙으로 정의하는 의미론을 무엇이라 하는가?","acceptedAnswer":{"@type":"Answer","text":"작동적 의미론 / 작동적 / operational semantics / operational / 연산적 의미론 — 해설: 작동적(operational) 의미론입니다. small-step은 개별 계산 단계를, big-step은 시작 상태와 최종 결과 사이의 평가 관계를 규정하는 대표적인 방식입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"small-step(구조적 작동) 의미론과 big-step(자연) 의미론은 모두 작동적 의미론의 형태다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: small-step은 한 걸음씩, big-step은 최종 결과로의 평가 관계로 의미를 줍니다. 둘 다 작동적입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"작동적·표시적·공리적 의미론은 서로 배타적이어서 한 언어에는 하나만 적용할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 세 방식은 같은 언어에 함께 적용할 수 있습니다. 예를 들어 작동적 의미론과 표시적 의미론의 실행 결과 대응을 증명하거나, 작동적 의미론을 바탕으로 공리적 의미론의 추론 규칙을 정당화할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정적 의미론의 타입 추론은 제약을 만족하는 타입 대입이 존재하는지 묻는 문제로 정식화할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 제약 기반 타입 추론은 미지의 타입에 대한 방정식을 만들고, 이를 만족시키는 대입을 찾습니다. 여기서의 존재 조건(∃)은 프로그램을 실행하는 방식이 아니라 정적 타입 분석에 관한 것입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정적 타입 추론이 제약을 만족하는 해를 찾는다고 해서, 그 언어의 실행 방식이 선언형으로만 정해지는 것은 아니다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 예를 들어 OCaml은 타입 추론을 지원하면서도 참조 값의 갱신과 반복문 같은 명령형 기능을 제공합니다. 정적 분석의 제약 해결과 실행 중 계산 방식은 구분해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정적 의미론과 실행 의미론을 구분하지 않으면 선언형/명령형 논의가 부정확해질 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 타입 추론의 제약 해결 여부만으로 프로그램의 선언형·명령형 성격을 정할 수는 없습니다. 정적 검사와 실행 중의 상태 변경·제어 흐름 등을 구분하고, 어떤 언어 기능이나 프로그램 작성 방식을 논하는지 명확히 해야 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정적 타입 검사는 프로그램을 실제로 실행해야만 결과를 알 수 있으므로 실행 의미론에 속한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 정적 타입 검사는 프로그램을 실행하지 않고 타입 규칙을 확인합니다. 실행 중 값의 타입을 검사하는 동적 검사와 구별해야 하며, 모든 타입 검사가 컴파일 시점에 수행되는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"타입 안전성(type soundness)은 보통 진행(progress)과 보존(preservation) 두 정리를 합쳐 증명한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 전형적인 식 언어에서 진행은 잘-타입된 닫힌 식이 값이거나 한 걸음 계산할 수 있다는 뜻이고, 보존은 계산 후에도 타입이 유지된다는 뜻입니다. 두 정리가 성립하면 그런 식은 계산 중 막힌 상태에 빠지지 않습니다. 예외나 저장소가 있는 언어에서는 그 의미론에 맞게 정리의 형태를 조정합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"종료한 결과만 귀납적으로 정의하는 기본 big-step 의미론은 무한히 도는 프로그램과 오류로 막힌 프로그램을 자연스럽게 구별해준다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 이 기본 방식에서는 두 경우 모두 최종 결과에 대한 평가 도출이 없습니다. small-step은 무한 계산과 더 진행할 수 없는 막힘을 구분하기에 편리합니다. 다만 별도의 발산 판단이나 공귀납적 규칙을 추가한 big-step 의미론은 발산도 표현할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"표시적 의미론에서 재귀적으로 정의된 프로그램(while 루프·재귀 함수)에 의미를 부여하는 표준 도구는? (1) 꼬리 호출 최적화 (2) 최소 고정점(least fixed point) (3) 어휘 분석 (4) 레지스터 할당","acceptedAnswer":{"@type":"Answer","text":"2. 최소 고정점(least fixed point) — 해설: 재귀 정의는 어떤 함수의 방정식으로 표현되고, 그 해를 순서 구조 위의 최소 고정점으로 잡습니다. 이것이 표시적 의미론의 고전적 기법입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"표시적 의미론은 합성성(compositionality)을 원칙으로 삼아, 복합 구문의 의미를 그 구문의 구성 방식과 부분 구문들의 의미로 정한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 같은 타입과 변수 환경에서 의미가 같은 부분식을 적절한 구문 문맥 안에서 바꾸면 전체 의미도 같습니다. 이런 합성성은 등식 추론과 최적화 정당화에 쓰입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"호어 삼중 {P} C {Q}의 부분 정확성(partial correctness) 해석은 C가 반드시 종료한다는 것까지 보장한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 부분 정확성은 P를 만족하는 상태에서 C를 시작했을 때, C가 종료한다면 최종 상태에서 Q가 성립한다는 뜻입니다. 종료성까지 요구하는 것은 총 정확성(total correctness)입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"호어 논리로 반복문을 증명할 때, 반복 진입 전과 매 반복 후에 항상 성립하도록 잡는 성질을 무엇이라 하는가?","acceptedAnswer":{"@type":"Answer","text":"루프 불변식 / 불변식 / 반복 불변식 / loop invariant / invariant — 해설: 루프 불변식(loop invariant)입니다. 불변식이 유지되고 반복 조건이 거짓이 되면, 둘을 합쳐 사후조건을 이끌어냅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"보존(preservation, subject reduction) 정리는 잘-타입된 식이 한 걸음 계산된 뒤에도 같은 타입을 유지한다는 주장이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 보존은 계산이 진행돼도 타입 판정이 무너지지 않음을 보장합니다. 그래서 귀납적으로 계산 전 구간에 걸쳐 타입이 유지됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"진행(progress) 정리가 말하는 내용으로 옳은 것은? (1) 모든 식은 유일한 타입을 가진다 (2) 계산 결과의 타입은 계산 전보다 항상 구체적이 된다 (3) 잘-타입된 닫힌 식은 값이거나 한 걸음 더 계산할 수 있다 (4) 잘-타입된 식은 반드시 유한 걸음 안에 종료한다","acceptedAnswer":{"@type":"Answer","text":"3. 잘-타입된 닫힌 식은 값이거나 한 걸음 더 계산할 수 있다 — 해설: 진행은 '잘-타입된 닫힌 식은 이미 값이거나, 아직 한 걸음 더 계산할 수 있다'입니다. 즉 값도 아니면서 멈춰버리는 상태가 없다는 뜻입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"타입 안전성이 증명된 언어에서는 0으로 나누기 같은 실행 시 오류가 전부 사라진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 타입 안전성이 배제하는 것은 의미론이 정의하지 않는 '막힌' 상태입니다. 0 나누기처럼 의미론이 예외로 정의해 둔 동작은 여전히 실행 중에 일어날 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"small-step 의미론에서 평가 문맥(evaluation context)은 식의 어느 위치에서 다음 축약이 일어나는지를 지정하는 장치다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 평가 문맥은 '구멍이 하나 뚫린 식'으로, 계산 순서를 규칙 하나로 깔끔하게 규정합니다. 값 호출·이름 호출 같은 전략 차이도 문맥 정의로 표현됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"종료성까지 요구하는 다익스트라의 최약 사전조건 wp(C, Q)의 정의로 옳은 것은? (1) C가 종료하지 않을 필요충분조건 (2) C를 실행한 뒤 반드시 거짓이 되는 가장 강한 조건 (3) Q를 만족하는 상태의 개수 (4) C를 실행하면 Q가 성립하도록 보장하는 가장 약한 사전조건","acceptedAnswer":{"@type":"Answer","text":"4. C를 실행하면 Q가 성립하도록 보장하는 가장 약한 사전조건 — 해설: wp(C, Q)는 C가 종료하여 Q를 만족하도록 보장하는 사전조건 중 가장 약한 것입니다. 종료할 경우에만 Q를 요구하는 최약 자유 사전조건(wlp)과는 구별합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"공리적 의미론의 목적은 프로그램의 최종 출력값을 계산해 주는 알고리즘을 제공하는 것이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 공리적 의미론은 프로그램이 만족하는 성질을 논리 규칙으로 표현하고 증명하는 데 초점을 둡니다. 특정 출력값을 사후조건으로 증명할 수도 있지만, 그 목적이 모든 프로그램의 최종 출력값을 계산하는 알고리즘을 제공하는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"같은 언어에 작동적 의미론과 표시적 의미론을 각각 정의한 뒤, 두 의미가 서로 맞아떨어짐(적정성, adequacy)을 정리로 증명하는 연구가 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 예를 들어 PCF의 적정성 정리는 닫힌 자연수·불리언 타입 프로그램의 표시적 의미가 어떤 값의 의미와 같으면, 실제 평가도 그 값에 도달함을 보입니다. 반대 방향인 건전성과 함께 두 의미론의 결과 대응을 설명합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"정적 의미론의 규칙은 모두 문맥 자유 문법(CFG)으로 표현할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 길이 제한 없는 식별자의 선언과 사용이 일치해야 한다는 조건 등은 일반적으로 CFG만으로 처리할 수 없습니다. 컴파일러는 심벌 테이블과 타입·스코프 검사 등을 함께 사용합니다. 이런 검사는 파싱 중에 수행하거나 별도 단계로 나눌 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"타입·스코프·인자 개수 검사를 정적으로 수행하는 언어를 생각하자. 다음 중 실행 중 인덱스 값과 배열 길이를 비교하는 동적 검사에 해당하는 것은? (1) 배열 인덱스가 실제 길이를 벗어났는지 확인 (2) 함수 호출의 인자 개수가 선언과 일치하는지 검사 (3) 식별자가 어느 선언을 가리키는지 결정하는 스코프 규칙 (4) 덧셈 피연산자가 수치 타입인지 검사","acceptedAnswer":{"@type":"Answer","text":"1. 배열 인덱스가 실제 길이를 벗어났는지 확인 — 해설: 실행 중 얻은 인덱스와 배열 길이를 비교해 범위 초과 여부를 확인하는 검사입니다. 나머지 검사는 이 문항의 가정에서 정적으로 수행합니다. 배열 경계도 경우에 따라 정적 분석으로 증명할 수 있으므로, 검사 대상만으로 모든 언어의 검사 시점을 단정해서는 안 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"문법적으로 올바르게 파싱되는 프로그램이라도 정적 의미론 규칙을 어기면 컴파일에 실패할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 구문(syntax)과 정적 의미론은 별개의 관문입니다. 파싱은 통과하지만 타입이 맞지 않아 거부되는 코드가 그 예입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"호어 삼중 {P} C {Q}에서 명령 C를 실행하기 전에 성립해야 하는 P를 무엇이라 하는가?","acceptedAnswer":{"@type":"Answer","text":"사전조건 / 선행조건 / precondition / pre-condition — 해설: 사전조건(precondition)입니다. 실행 후에 성립해야 하는 Q는 사후조건(postcondition)이라 부릅니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"표시적 의미론은 종료하는 프로그램만 다룰 수 있고, 비종료(발산)에는 의미를 줄 수 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 발산은 보통 최소 원소 ⊥(bottom)으로 나타냅니다. 예를 들어 결과 값의 영역에 ⊥를 추가하면, 결과를 내지 않는 입력도 ⊥에 대응시켜 부분 함수와 비종료를 다룰 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"small-step 의미론과 big-step 의미론의 차이를 가장 정확히 말한 것은? (1) small-step은 인터프리터용, big-step은 컴파일러용이라는 구현상의 구분이다 (2) small-step은 한 걸음 축약 관계를, big-step은 식에서 최종 값으로의 평가 관계를 정의한다 (3) small-step은 타입을 다루고 big-step은 값을 다룬다 (4) small-step은 정적 의미론, big-step은 실행 의미론이다","acceptedAnswer":{"@type":"Answer","text":"2. small-step은 한 걸음 축약 관계를, big-step은 식에서 최종 값으로의 평가 관계를 정의한다 — 해설: small-step은 '한 걸음 축약' 관계를 정의하고 그것을 반복해 결과에 이릅니다. big-step은 식에서 최종 값으로 가는 평가 관계를 한 번에 정의합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"총 정확성(total correctness)은 부분 정확성에 종료성 증명을 더한 것이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 총 정확성은 부분 정확성과 종료성을 함께 요구합니다. 반복문에서는 자연수처럼 무한히 엄격하게 감소할 수 없는 순서 위의 척도가 매 반복마다 감소함을 보이는 방식으로 종료를 증명할 수 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"호어 논리의 대입 규칙은 {P} x := E {P[E/x]} 형태로, 사후조건 쪽에 대입을 수행한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 올바른 형태는 {Q[E/x]} x := E {Q}로, 대입은 사전조건 쪽에서 뒤로 계산됩니다. 그래서 호어 논리의 증명은 사후조건에서 앞으로 거슬러 올라가는 방식이 자연스럽습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"표시적 의미론의 값 영역에 두는 ⊥(bottom)이 뜻하는 것은? (1) 정수 0에 해당하는 기본값 (2) 타입 오류가 난 식의 타입 (3) 비종료하거나 정의되지 않은 계산 (4) 가장 많은 정보를 가진 최대 원소","acceptedAnswer":{"@type":"Answer","text":"3. 비종료하거나 정의되지 않은 계산 — 해설: ⊥는 '결과 없음', 즉 비종료하거나 정의되지 않은 계산을 나타내는 최소 원소입니다. 정보량 순서에서 가장 아래에 놓입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"진행·보존 정리는 정적 타입 규칙과 실행 의미론을 함께 놓아야 비로소 진술할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 두 정리는 '타입 판정'과 '한 걸음 계산'을 잇는 주장이므로, 정적 의미론과 실행 의미론이 모두 형식적으로 정의되어 있어야 합니다. 타입 안전성이 두 층위를 연결하는 다리인 셈입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"일반적인 프로그래밍 언어에서 타입 검사를 통과했다면 그 프로그램의 종료도 보장된다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 일반 재귀를 허용하는 언어에서는 타입이 맞아도 종료하지 않는 프로그램을 만들 수 있습니다. 반면 일반 재귀를 추가하지 않은 단순 타입 람다 계산처럼 종료성이 성립하는 체계도 있습니다. 재귀나 반복의 존재만으로 판단하지 않고, 해당 체계의 제약과 종료성 정리를 확인해야 합니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">CS 이론</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.cs-theory.semantics">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.cs-theory.semantics">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.cs-theory.semantics">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.cs-theory.semantics.swiq" download="seed.ko.cs-theory.semantics.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.cs-theory.semantics.json" download="seed.ko.cs-theory.semantics.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정적 의미론(static semantics)은 프로그램을 실행하지 않고 검사하는 타입·스코프 등의 규칙을 다룬다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 정적 의미론은 프로그램의 타입이나 이름 사용 등이 규칙에 맞는지 규정합니다. 검사는 컴파일러뿐 아니라 별도의 정적 분석 도구가 수행할 수도 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> 실행 의미론(동적 의미론)은 프로그램이 실제 실행될 때의 동작(계산 결과·상태 변화 등)을 규정한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 실행 의미론은 &#x27;프로그램이 돌 때 무슨 일이 일어나는가&#x27;를 정의합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 프로그램의 의미를 &#x27;추상 기계의 상태 전이(step)&#x27;로 정의하는 의미론은?</p><ol class="clist-choices"><li>공리적 의미론(axiomatic)</li><li>정적 의미론</li><li>작동적 의미론(operational)</li><li>표시적 의미론(denotational)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 작동적 의미론(operational)</p><p class="clist-expl"><b>해설</b> 작동적 의미론입니다. 특히 small-step 방식은 추상 기계의 상태나 식이 한 단계씩 어떻게 바뀌는지 규정합니다. big-step 방식은 시작 상태와 최종 결과 사이의 평가 관계를 규정합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 프로그램을 수학적 대상(예: 함수)으로 사상하여 의미를 부여하는 방식은?</p><ol class="clist-choices"><li>작동적 의미론</li><li>공리적 의미론</li><li>어휘 분석</li><li>표시적 의미론(denotational)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 표시적 의미론(denotational)</p><p class="clist-expl"><b>해설</b> 표시적 의미론은 각 구문을 수학적 값/함수에 대응시킵니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 사전조건/사후조건과 호어 논리(Hoare logic)로 프로그램의 성질을 다루는 의미론은?</p><ol class="clist-choices"><li>공리적 의미론(axiomatic)</li><li>작동적 의미론</li><li>표시적 의미론</li><li>정적 타이핑</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 공리적 의미론(axiomatic)</p><p class="clist-expl"><b>해설</b> 공리적 의미론은 {P} C {Q} 형태의 논리로 프로그램의 성질을 증명합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">주관식</span> 프로그램의 의미를 상태 전이 규칙으로 정의하는 의미론을 무엇이라 하는가?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 작동적 의미론 <span class="also">(함께 인정: 작동적, operational semantics, operational, 연산적 의미론)</span></p><p class="clist-expl"><b>해설</b> 작동적(operational) 의미론입니다. small-step은 개별 계산 단계를, big-step은 시작 상태와 최종 결과 사이의 평가 관계를 규정하는 대표적인 방식입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> small-step(구조적 작동) 의미론과 big-step(자연) 의미론은 모두 작동적 의미론의 형태다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> small-step은 한 걸음씩, big-step은 최종 결과로의 평가 관계로 의미를 줍니다. 둘 다 작동적입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> 작동적·표시적·공리적 의미론은 서로 배타적이어서 한 언어에는 하나만 적용할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 세 방식은 같은 언어에 함께 적용할 수 있습니다. 예를 들어 작동적 의미론과 표시적 의미론의 실행 결과 대응을 증명하거나, 작동적 의미론을 바탕으로 공리적 의미론의 추론 규칙을 정당화할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정적 의미론의 타입 추론은 제약을 만족하는 타입 대입이 존재하는지 묻는 문제로 정식화할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 제약 기반 타입 추론은 미지의 타입에 대한 방정식을 만들고, 이를 만족시키는 대입을 찾습니다. 여기서의 존재 조건(∃)은 프로그램을 실행하는 방식이 아니라 정적 타입 분석에 관한 것입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정적 타입 추론이 제약을 만족하는 해를 찾는다고 해서, 그 언어의 실행 방식이 선언형으로만 정해지는 것은 아니다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 예를 들어 OCaml은 타입 추론을 지원하면서도 참조 값의 갱신과 반복문 같은 명령형 기능을 제공합니다. 정적 분석의 제약 해결과 실행 중 계산 방식은 구분해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정적 의미론과 실행 의미론을 구분하지 않으면 선언형/명령형 논의가 부정확해질 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 타입 추론의 제약 해결 여부만으로 프로그램의 선언형·명령형 성격을 정할 수는 없습니다. 정적 검사와 실행 중의 상태 변경·제어 흐름 등을 구분하고, 어떤 언어 기능이나 프로그램 작성 방식을 논하는지 명확히 해야 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정적 타입 검사는 프로그램을 실제로 실행해야만 결과를 알 수 있으므로 실행 의미론에 속한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 정적 타입 검사는 프로그램을 실행하지 않고 타입 규칙을 확인합니다. 실행 중 값의 타입을 검사하는 동적 검사와 구별해야 하며, 모든 타입 검사가 컴파일 시점에 수행되는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> 타입 안전성(type soundness)은 보통 진행(progress)과 보존(preservation) 두 정리를 합쳐 증명한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 전형적인 식 언어에서 진행은 잘-타입된 닫힌 식이 값이거나 한 걸음 계산할 수 있다는 뜻이고, 보존은 계산 후에도 타입이 유지된다는 뜻입니다. 두 정리가 성립하면 그런 식은 계산 중 막힌 상태에 빠지지 않습니다. 예외나 저장소가 있는 언어에서는 그 의미론에 맞게 정리의 형태를 조정합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 종료한 결과만 귀납적으로 정의하는 기본 big-step 의미론은 무한히 도는 프로그램과 오류로 막힌 프로그램을 자연스럽게 구별해준다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 이 기본 방식에서는 두 경우 모두 최종 결과에 대한 평가 도출이 없습니다. small-step은 무한 계산과 더 진행할 수 없는 막힘을 구분하기에 편리합니다. 다만 별도의 발산 판단이나 공귀납적 규칙을 추가한 big-step 의미론은 발산도 표현할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 표시적 의미론에서 재귀적으로 정의된 프로그램(while 루프·재귀 함수)에 의미를 부여하는 표준 도구는?</p><ol class="clist-choices"><li>꼬리 호출 최적화</li><li>최소 고정점(least fixed point)</li><li>어휘 분석</li><li>레지스터 할당</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 최소 고정점(least fixed point)</p><p class="clist-expl"><b>해설</b> 재귀 정의는 어떤 함수의 방정식으로 표현되고, 그 해를 순서 구조 위의 최소 고정점으로 잡습니다. 이것이 표시적 의미론의 고전적 기법입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> 표시적 의미론은 합성성(compositionality)을 원칙으로 삼아, 복합 구문의 의미를 그 구문의 구성 방식과 부분 구문들의 의미로 정한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 같은 타입과 변수 환경에서 의미가 같은 부분식을 적절한 구문 문맥 안에서 바꾸면 전체 의미도 같습니다. 이런 합성성은 등식 추론과 최적화 정당화에 쓰입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 호어 삼중 {P} C {Q}의 부분 정확성(partial correctness) 해석은 C가 반드시 종료한다는 것까지 보장한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 부분 정확성은 P를 만족하는 상태에서 C를 시작했을 때, C가 종료한다면 최종 상태에서 Q가 성립한다는 뜻입니다. 종료성까지 요구하는 것은 총 정확성(total correctness)입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">주관식</span> 호어 논리로 반복문을 증명할 때, 반복 진입 전과 매 반복 후에 항상 성립하도록 잡는 성질을 무엇이라 하는가?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 루프 불변식 <span class="also">(함께 인정: 불변식, 반복 불변식, loop invariant, invariant)</span></p><p class="clist-expl"><b>해설</b> 루프 불변식(loop invariant)입니다. 불변식이 유지되고 반복 조건이 거짓이 되면, 둘을 합쳐 사후조건을 이끌어냅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 보존(preservation, subject reduction) 정리는 잘-타입된 식이 한 걸음 계산된 뒤에도 같은 타입을 유지한다는 주장이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 보존은 계산이 진행돼도 타입 판정이 무너지지 않음을 보장합니다. 그래서 귀납적으로 계산 전 구간에 걸쳐 타입이 유지됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 진행(progress) 정리가 말하는 내용으로 옳은 것은?</p><ol class="clist-choices"><li>모든 식은 유일한 타입을 가진다</li><li>계산 결과의 타입은 계산 전보다 항상 구체적이 된다</li><li>잘-타입된 닫힌 식은 값이거나 한 걸음 더 계산할 수 있다</li><li>잘-타입된 식은 반드시 유한 걸음 안에 종료한다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 잘-타입된 닫힌 식은 값이거나 한 걸음 더 계산할 수 있다</p><p class="clist-expl"><b>해설</b> 진행은 &#x27;잘-타입된 닫힌 식은 이미 값이거나, 아직 한 걸음 더 계산할 수 있다&#x27;입니다. 즉 값도 아니면서 멈춰버리는 상태가 없다는 뜻입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 타입 안전성이 증명된 언어에서는 0으로 나누기 같은 실행 시 오류가 전부 사라진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 타입 안전성이 배제하는 것은 의미론이 정의하지 않는 &#x27;막힌&#x27; 상태입니다. 0 나누기처럼 의미론이 예외로 정의해 둔 동작은 여전히 실행 중에 일어날 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">O/X</span> small-step 의미론에서 평가 문맥(evaluation context)은 식의 어느 위치에서 다음 축약이 일어나는지를 지정하는 장치다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 평가 문맥은 &#x27;구멍이 하나 뚫린 식&#x27;으로, 계산 순서를 규칙 하나로 깔끔하게 규정합니다. 값 호출·이름 호출 같은 전략 차이도 문맥 정의로 표현됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 종료성까지 요구하는 다익스트라의 최약 사전조건 wp(C, Q)의 정의로 옳은 것은?</p><ol class="clist-choices"><li>C가 종료하지 않을 필요충분조건</li><li>C를 실행한 뒤 반드시 거짓이 되는 가장 강한 조건</li><li>Q를 만족하는 상태의 개수</li><li>C를 실행하면 Q가 성립하도록 보장하는 가장 약한 사전조건</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. C를 실행하면 Q가 성립하도록 보장하는 가장 약한 사전조건</p><p class="clist-expl"><b>해설</b> wp(C, Q)는 C가 종료하여 Q를 만족하도록 보장하는 사전조건 중 가장 약한 것입니다. 종료할 경우에만 Q를 요구하는 최약 자유 사전조건(wlp)과는 구별합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 공리적 의미론의 목적은 프로그램의 최종 출력값을 계산해 주는 알고리즘을 제공하는 것이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 공리적 의미론은 프로그램이 만족하는 성질을 논리 규칙으로 표현하고 증명하는 데 초점을 둡니다. 특정 출력값을 사후조건으로 증명할 수도 있지만, 그 목적이 모든 프로그램의 최종 출력값을 계산하는 알고리즘을 제공하는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">O/X</span> 같은 언어에 작동적 의미론과 표시적 의미론을 각각 정의한 뒤, 두 의미가 서로 맞아떨어짐(적정성, adequacy)을 정리로 증명하는 연구가 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 예를 들어 PCF의 적정성 정리는 닫힌 자연수·불리언 타입 프로그램의 표시적 의미가 어떤 값의 의미와 같으면, 실제 평가도 그 값에 도달함을 보입니다. 반대 방향인 건전성과 함께 두 의미론의 결과 대응을 설명합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> 정적 의미론의 규칙은 모두 문맥 자유 문법(CFG)으로 표현할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 길이 제한 없는 식별자의 선언과 사용이 일치해야 한다는 조건 등은 일반적으로 CFG만으로 처리할 수 없습니다. 컴파일러는 심벌 테이블과 타입·스코프 검사 등을 함께 사용합니다. 이런 검사는 파싱 중에 수행하거나 별도 단계로 나눌 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 타입·스코프·인자 개수 검사를 정적으로 수행하는 언어를 생각하자. 다음 중 실행 중 인덱스 값과 배열 길이를 비교하는 동적 검사에 해당하는 것은?</p><ol class="clist-choices"><li>배열 인덱스가 실제 길이를 벗어났는지 확인</li><li>함수 호출의 인자 개수가 선언과 일치하는지 검사</li><li>식별자가 어느 선언을 가리키는지 결정하는 스코프 규칙</li><li>덧셈 피연산자가 수치 타입인지 검사</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 배열 인덱스가 실제 길이를 벗어났는지 확인</p><p class="clist-expl"><b>해설</b> 실행 중 얻은 인덱스와 배열 길이를 비교해 범위 초과 여부를 확인하는 검사입니다. 나머지 검사는 이 문항의 가정에서 정적으로 수행합니다. 배열 경계도 경우에 따라 정적 분석으로 증명할 수 있으므로, 검사 대상만으로 모든 언어의 검사 시점을 단정해서는 안 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> 문법적으로 올바르게 파싱되는 프로그램이라도 정적 의미론 규칙을 어기면 컴파일에 실패할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 구문(syntax)과 정적 의미론은 별개의 관문입니다. 파싱은 통과하지만 타입이 맞지 않아 거부되는 코드가 그 예입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">주관식</span> 호어 삼중 {P} C {Q}에서 명령 C를 실행하기 전에 성립해야 하는 P를 무엇이라 하는가?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 사전조건 <span class="also">(함께 인정: 선행조건, precondition, pre-condition)</span></p><p class="clist-expl"><b>해설</b> 사전조건(precondition)입니다. 실행 후에 성립해야 하는 Q는 사후조건(postcondition)이라 부릅니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 표시적 의미론은 종료하는 프로그램만 다룰 수 있고, 비종료(발산)에는 의미를 줄 수 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 발산은 보통 최소 원소 ⊥(bottom)으로 나타냅니다. 예를 들어 결과 값의 영역에 ⊥를 추가하면, 결과를 내지 않는 입력도 ⊥에 대응시켜 부분 함수와 비종료를 다룰 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">4지선다</span> small-step 의미론과 big-step 의미론의 차이를 가장 정확히 말한 것은?</p><ol class="clist-choices"><li>small-step은 인터프리터용, big-step은 컴파일러용이라는 구현상의 구분이다</li><li>small-step은 한 걸음 축약 관계를, big-step은 식에서 최종 값으로의 평가 관계를 정의한다</li><li>small-step은 타입을 다루고 big-step은 값을 다룬다</li><li>small-step은 정적 의미론, big-step은 실행 의미론이다</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. small-step은 한 걸음 축약 관계를, big-step은 식에서 최종 값으로의 평가 관계를 정의한다</p><p class="clist-expl"><b>해설</b> small-step은 &#x27;한 걸음 축약&#x27; 관계를 정의하고 그것을 반복해 결과에 이릅니다. big-step은 식에서 최종 값으로 가는 평가 관계를 한 번에 정의합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 총 정확성(total correctness)은 부분 정확성에 종료성 증명을 더한 것이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 총 정확성은 부분 정확성과 종료성을 함께 요구합니다. 반복문에서는 자연수처럼 무한히 엄격하게 감소할 수 없는 순서 위의 척도가 매 반복마다 감소함을 보이는 방식으로 종료를 증명할 수 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 호어 논리의 대입 규칙은 {P} x := E {P[E/x]} 형태로, 사후조건 쪽에 대입을 수행한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 올바른 형태는 {Q[E/x]} x := E {Q}로, 대입은 사전조건 쪽에서 뒤로 계산됩니다. 그래서 호어 논리의 증명은 사후조건에서 앞으로 거슬러 올라가는 방식이 자연스럽습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 표시적 의미론의 값 영역에 두는 ⊥(bottom)이 뜻하는 것은?</p><ol class="clist-choices"><li>정수 0에 해당하는 기본값</li><li>타입 오류가 난 식의 타입</li><li>비종료하거나 정의되지 않은 계산</li><li>가장 많은 정보를 가진 최대 원소</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 비종료하거나 정의되지 않은 계산</p><p class="clist-expl"><b>해설</b> ⊥는 &#x27;결과 없음&#x27;, 즉 비종료하거나 정의되지 않은 계산을 나타내는 최소 원소입니다. 정보량 순서에서 가장 아래에 놓입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 진행·보존 정리는 정적 타입 규칙과 실행 의미론을 함께 놓아야 비로소 진술할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 두 정리는 &#x27;타입 판정&#x27;과 &#x27;한 걸음 계산&#x27;을 잇는 주장이므로, 정적 의미론과 실행 의미론이 모두 형식적으로 정의되어 있어야 합니다. 타입 안전성이 두 층위를 연결하는 다리인 셈입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">O/X</span> 일반적인 프로그래밍 언어에서 타입 검사를 통과했다면 그 프로그램의 종료도 보장된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 일반 재귀를 허용하는 언어에서는 타입이 맞아도 종료하지 않는 프로그램을 만들 수 있습니다. 반면 일반 재귀를 추가하지 않은 단순 타입 람다 계산처럼 종료성이 성립하는 체계도 있습니다. 재귀나 반복의 존재만으로 판단하지 않고, 해당 체계의 제약과 종료성 정리를 확인해야 합니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>

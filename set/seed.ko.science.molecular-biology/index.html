@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>분자생물학 심화 퀴즈 | Swiq</title>
-<meta name="description" content="DNA·단백질·세포의 원리. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="description" content="DNA·단백질·세포의 원리. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="naver-site-verification" content="32c84ce56c3905c45e939b63ffa9a0be71332e37">
 <meta name="google-site-verification" content="FfsF-kqtNl0jX3XUKsZXaFRfrCRid8UudBbTWny1BkA">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F7F4">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Swiq">
 <meta property="og:title" content="분자생물학 심화 퀴즈 | Swiq">
-<meta property="og:description" content="DNA·단백질·세포의 원리. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta property="og:description" content="DNA·단백질·세포의 원리. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta property="og:url" content="https://swiq.jiun.dev/set/seed.ko.science.molecular-biology/">
 <meta property="og:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.science.molecular-biology.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="분자생물학 심화 퀴즈 | Swiq">
-<meta name="twitter:description" content="DNA·단백질·세포의 원리. 웹에서 5문제를 바로 풀어보고 앱에서 Daily 10으로 복습하세요.">
+<meta name="twitter:description" content="DNA·단백질·세포의 원리. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.">
 <meta name="twitter:image" content="https://swiq-api.jiun.dev/v1/og/seed.ko.science.molecular-biology.png">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -229,6 +229,23 @@ footer a:hover{color:var(--text)}
 .dl-line a{text-decoration:underline;text-underline-offset:2px}
 .qcard .ox{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--faint);
   border:1px solid var(--border);border-radius:6px;padding:2px 7px;align-self:center}
+.clist{margin-top:28px}
+.clist h2{font-size:16px;font-weight:800;margin:0 0 3px;letter-spacing:-.01em}
+.clist .sub{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.clist-items{list-style:none;margin:0;padding:0;counter-reset:q}
+.clist-item{counter-increment:q;border-top:1px solid var(--border);padding:12px 0 12px 34px;position:relative}
+.clist-item::before{content:counter(q);position:absolute;left:0;top:13px;width:24px;text-align:center;
+  font-size:11px;font-weight:750;color:var(--faint)}
+.clist-q{margin:0;font-size:14px;line-height:1.55}
+.clist-type{display:inline-block;font-size:11px;font-weight:800;color:var(--faint);
+  border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-right:4px;vertical-align:1px}
+.clist-choices{margin:6px 0 0;padding-left:22px;font-size:13.5px;color:var(--muted);line-height:1.6}
+.clist-ans{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.clist-ans summary{cursor:pointer;color:var(--indigo);font-weight:700;width:max-content;max-width:100%}
+.clist-ans summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.clist-ans p{margin:6px 0 0}
+.clist-ans b{color:var(--text);margin-right:4px}
+.clist-ans .also{color:var(--faint)}
 .lock{margin:16px 0 0;font-size:13px;color:var(--muted);text-align:left;
   background:transparent;border-top:1px solid var(--border);border-radius:0;padding:14px 0}
 
@@ -346,9 +363,10 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
   footer .wrap{align-items:flex-start;flex-direction:column}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"분자생물학 심화","description":"DNA·단백질·세포의 원리. 전체 36문항과 정답·해설을 보고, 웹에서 5문제를 바로 풀어보세요. 앱에서는 Daily 10으로 복습합니다.","url":"https://swiq.jiun.dev/set/seed.ko.science.molecular-biology/","inLanguage":"ko","about":{"@type":"Thing","name":"과학"},"hasPart":[{"@type":"Question","eduQuestionType":"Flashcard","text":"DNA의 이중나선에서 아데닌(A)은 티민(T)과, 구아닌(G)은 사이토신(C)과 상보적으로 결합한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 샤가프 법칙과 왓슨-크릭 모형에 따라 A-T, G-C가 상보적 염기쌍을 이룹니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"RNA는 DNA와 달리 티민 대신 우라실(U)을 염기로 사용한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: RNA에서는 티민(T) 자리에 우라실(U)이 쓰이고, 당은 리보스입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"단백질 합성에서 전사(transcription)는 DNA를 주형으로 mRNA를 만드는 과정이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 전사는 DNA 정보를 mRNA로 옮기는 과정이고, 이후 번역에서 mRNA가 단백질로 해독됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"리보솜은 mRNA의 코돈을 읽어 아미노산을 연결함으로써 단백질을 합성한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 리보솜은 tRNA가 운반한 아미노산을 코돈 순서대로 이어 폴리펩타이드를 만듭니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사람의 유전 정보를 담은 유전체(게놈)는 세포질의 미토콘드리아에만 존재한다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 대부분의 유전 정보는 세포핵의 염색체에 있고, 미토콘드리아에는 소량의 별도 DNA가 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"효소는 반응 전후로 소모되지 않으면서 화학반응의 활성화 에너지를 낮추는 생체 촉매다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 효소는 촉매로서 활성화 에너지를 낮춰 반응 속도를 높이고, 반응 후 재사용됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"모든 유전자 돌연변이는 반드시 형질에 해로운 영향을 준다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 돌연변이는 해롭거나 이롭거나 중립적일 수 있으며, 상당수는 형질에 영향을 주지 않습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"ATP는 세포의 주요 에너지 화폐이며, ATP가 ADP와 무기 인산으로 가수분해되는 전체 반응은 세포 활동에 필요한 에너지를 제공할 수 있다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: ATP 가수분해의 전체 반응에서 자유에너지가 감소하며, 이 반응과 결합된 세포 활동에 에너지를 제공할 수 있습니다. 결합을 끊는 행위 자체가 에너지를 방출하는 것은 아닙니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사람의 전형적인 이배체 체세포 핵에 있는 염색체 수는? (1) 46개 (2) 23개 (3) 48개 (4) 44개","acceptedAnswer":{"@type":"Answer","text":"1. 46개 — 해설: 사람의 전형적인 이배체 체세포 핵에는 23쌍, 총 46개의 염색체가 있습니다. 반수체인 정자와 난자는 23개를 가집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"DNA 이중나선 구조를 1953년에 제안한 두 과학자는? (1) 허블과 아인슈타인 (2) 왓슨과 크릭 (3) 멘델과 다윈 (4) 파스퇴르와 코흐","acceptedAnswer":{"@type":"Answer","text":"2. 왓슨과 크릭 — 해설: 제임스 왓슨과 프랜시스 크릭이 1953년 DNA 이중나선 모형을 제안했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세포호흡을 통해 ATP를 생산하며 '세포의 발전소'라고 불리는 소기관은?","acceptedAnswer":{"@type":"Answer","text":"미토콘드리아 / mitochondria / 미토콘드리온 — 해설: 미토콘드리아는 세포호흡 과정에서 영양소의 화학 에너지를 ATP 합성에 이용하는 소기관입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"mRNA에서 아미노산 하나를 지정하는 세 개의 염기 조합을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"코돈 / codon / 삼중자 / 트리플렛 — 해설: 코돈은 세 개의 염기로 하나의 아미노산(또는 종결 신호)을 지정하는 유전부호 단위입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"DNA 복제는 두 가닥이 갈라져 각각을 주형으로 새 가닥을 만드는 반보존적 방식으로 일어난다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 복제 후 각 DNA는 원래 가닥 하나와 새로 만든 가닥 하나로 이루어집니다. 메셀슨-스탈 실험이 이를 입증했습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"단백질은 뉴클레오타이드가 사슬처럼 이어져 만들어진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 단백질은 아미노산이 펩타이드 결합으로 이어져 만들어집니다. 뉴클레오타이드는 DNA와 RNA를 이루는 단위입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"다음 중 DNA를 구성하는 염기가 아닌 것은? (1) 구아닌(G) (2) 사이토신(C) (3) 우라실(U) (4) 아데닌(A)","acceptedAnswer":{"@type":"Answer","text":"3. 우라실(U) — 해설: DNA의 염기는 아데닌·구아닌·사이토신·티민입니다. 우라실(U)은 DNA가 아니라 RNA에서 티민을 대신하는 염기입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"tRNA는 자신의 안티코돈으로 mRNA의 코돈과 짝을 맞춰 특정 아미노산을 운반한다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 각 tRNA는 코돈에 상보적인 안티코돈을 가지고 대응하는 아미노산을 리보솜으로 실어 날라 단백질 합성을 돕습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사람의 몸을 이루는 세포들은 저마다 완전히 다른 DNA를 가진다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 한 사람의 거의 모든 체세포는 동일한 DNA를 가집니다. 세포마다 다른 것은 어떤 유전자가 켜지고 꺼지는지(발현)입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"DNA를 주형으로 새로운 DNA 가닥을 이어 합성하는 효소의 이름은?","acceptedAnswer":{"@type":"Answer","text":"DNA 중합효소 / DNA중합효소 / DNA 폴리머레이스 / DNA polymerase / 디엔에이 중합효소 — 해설: DNA 중합효소는 복제 과정에서 주형에 상보적인 뉴클레오타이드를 이어 붙여 새 가닥을 만듭니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"유전부호(코돈표)는 세균부터 사람까지 대부분의 생물에서 공통으로 통용된다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 유전부호는 거의 모든 생물에서 동일하게 쓰이는 보편성을 가지며, 이는 모든 생명이 공통 조상에서 유래했다는 근거가 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"인간 유전체는 전부 단백질을 암호화하는 부위로만 이루어져 있다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 단백질의 아미노산 서열을 직접 암호화하는 구간은 인간 유전체의 약 1~2%입니다. 나머지 비암호화 DNA에는 유전자 발현 조절 부위와 인트론 등이 포함됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"사람의 정상적인 정자와 난자는 전형적인 이배체 체세포 핵의 절반인 23개의 염색체를 가진다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 사람에서는 감수분열을 거쳐 반수체인 정자와 난자가 형성됩니다. 각각 23개의 염색체를 가지며, 수정으로 두 세트가 합쳐져 46개가 됩니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"단백질을 이루는 기본 구성단위는? (1) 뉴클레오타이드 (2) 포도당 (3) 지방산 (4) 아미노산","acceptedAnswer":{"@type":"Answer","text":"4. 아미노산 — 해설: 단백질은 아미노산이 이어진 사슬로 이루어집니다. 일반적으로 쓰이는 20종 아미노산의 배열 순서는 단백질의 구조와 기능에 영향을 줍니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"대장균 같은 원핵생물에는 리보솜이 전혀 없다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 대장균 같은 원핵생물에도 리보솜이 있으며, 리보솜에서 mRNA 정보를 읽어 단백질을 합성합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세균 같은 원핵세포에는 핵막으로 둘러싸인 뚜렷한 핵이 없다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 원핵세포의 염색체 DNA는 핵막으로 둘러싸이지 않은 핵양체 영역에 있습니다. 진핵세포의 핵은 핵막으로 둘러싸여 있습니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"유전자를 자르고 붙여 생물의 유전정보를 인위적으로 바꾸는 기술을 통틀어 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"유전자 재조합 / 유전자재조합 / 유전공학 / 유전자 조작 / genetic engineering — 해설: 유전공학은 실험 기술로 생물의 DNA를 바꾸는 분야입니다. DNA 조각을 이어 붙이는 유전자 재조합은 그 방법 중 하나이며, 의약품 생산과 작물 개발 등에 쓰입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"mRNA의 코돈은 아미노산만 지정할 뿐, 번역을 끝내라는 종결 신호는 존재하지 않는다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: UAA·UAG·UGA 같은 종결 코돈은 아미노산을 지정하지 않고 번역을 멈추게 합니다. 개시 코돈(AUG)은 번역의 시작을 알립니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"PCR(중합효소 연쇄반응)은 특정 DNA 구간을 대량으로 증폭하는 기술이다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: PCR은 가열과 냉각을 반복하며 DNA를 지수적으로 늘려, 극소량의 DNA로도 분석·검사가 가능하게 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"DNA와 RNA는 모두 항상 두 가닥의 이중나선 구조를 이룬다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: DNA는 보통 이중나선이지만, RNA는 대개 한 가닥(단일가닥)으로 존재하며 부분적으로 접혀 다양한 구조를 만듭니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세포에서 단백질 합성(번역)이 실제로 일어나는 장소는? (1) 리보솜 (2) 핵 (3) 골지체 (4) 리소좀","acceptedAnswer":{"@type":"Answer","text":"1. 리보솜 — 해설: 리보솜은 mRNA의 코돈을 읽어 아미노산을 이어 붙이는 단백질 합성 공장입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"하나의 아미노산을 지정하는 코돈이 여러 개일 수 있어, 유전부호는 중복성(축퇴성)을 가진다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 예를 들어 류신은 여러 코돈으로 지정됩니다. 이 중복성 덕분에 일부 염기 돌연변이가 아미노산을 바꾸지 않기도 합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"안내 RNA가 Cas9 효소를 표적 DNA 서열로 유도해 절단하도록 하는, 대표적인 '유전자 가위' 기술의 이름은?","acceptedAnswer":{"@type":"Answer","text":"크리스퍼 / CRISPR / 크리스퍼 카스9 / 크리스퍼-카스9 / CRISPR-Cas9 — 해설: CRISPR-Cas9는 안내 RNA와 Cas9 효소를 이용해 표적 DNA를 절단하는 유전자 편집 기술입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"세포막은 어떤 물질도 통과시키지 않는 완전히 막힌 벽이다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 세포막은 선택적 투과성을 가지며, 물질의 성질과 수송 단백질 등에 따라 통과 정도가 달라집니다. 물질 이동의 조절은 세포 내부 환경 유지에 기여합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"진핵세포에서 전사는 주로 핵 안에서, 번역은 세포질의 리보솜에서 일어난다.","acceptedAnswer":{"@type":"Answer","text":"O — 해설: 진핵세포는 핵에서 만든 mRNA가 세포질로 나와 리보솜에서 번역됩니다. 원핵세포는 핵이 없어 전사와 번역이 같은 공간에서 이어집니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"중심원리(central dogma)에서 설명하는, DNA의 단백질 암호화 정보가 발현되는 대표적인 흐름은? (1) DNA → 단백질 → RNA (2) DNA → RNA → 단백질 (3) 단백질 → RNA → DNA (4) RNA → DNA → 단백질","acceptedAnswer":{"@type":"Answer","text":"2. DNA → RNA → 단백질 — 해설: DNA의 정보가 RNA로 전사되고, mRNA의 정보가 단백질로 번역되는 흐름입니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"광합성은 동물 세포의 미토콘드리아에서 일어난다.","acceptedAnswer":{"@type":"Answer","text":"X — 해설: 광합성을 하는 식물·조류의 세포에서는 엽록체가 광합성을 담당합니다. 미토콘드리아는 세포호흡 과정에서 영양소의 화학 에너지를 ATP 합성에 이용합니다."}},{"@type":"Question","eduQuestionType":"Flashcard","text":"DNA에서 특정 형질과 관련된 정보를 담은 기본 단위이자 염기서열 구간을 무엇이라 하나요?","acceptedAnswer":{"@type":"Answer","text":"유전자 / gene / 유전인자 — 해설: 유전자는 단백질이나 기능성 RNA를 만드는 정보를 담은 DNA 구간으로, 유전의 기본 단위입니다. 하나의 유전자에서 서로 다른 RNA나 단백질이 만들어질 수도 있습니다."}}]}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-header&mt=8">App Store</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Swiq home"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8588F8"/><stop offset="1" stop-color="#453FC5"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#b)"/><rect x="10" y="18" width="25" height="37" rx="5" fill="#fff" opacity=".24" transform="rotate(-9 22.5 36.5)"/><g transform="rotate(5 34 32)"><rect x="19" y="12" width="31" height="40" rx="6" fill="#FEFEFF"/><path d="M28 43.5C33.2 41.4 35.2 37.2 33 33.2 30.8 29.2 32.8 25.4 38 23.2" fill="none" stroke="#5351E4" stroke-width="3.4" stroke-linecap="round"/><circle cx="46.6" cy="20.2" r="4.7" fill="none" stroke="#10B981" stroke-width="2.7"/><path d="M21.4 40.6 25.8 45M25.8 40.6 21.4 45" stroke="#F43F5E" stroke-width="2.7" stroke-linecap="round"/></g></svg><span class="word">Swiq</span></a><nav><a class="nav-format" href="/format/">파일 포맷</a><a class="nav-cta" href="/go/app-store/?ct=web-header">App Store</a></nav></div></header>
 <main class="wrap detail">
   <a class="back" href="/">← 모든 세트</a>
   <span class="cat-badge">과학</span>
@@ -381,7 +399,7 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
     <p class="note">앱이 설치돼 있다면 '앱에서 열기'가 이 세트를 바로 열어요.</p>
     <div class="tf-line">
       <span>아직 앱이 없다면</span>
-      <a class="btn btn-tf" id="tf-cta" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-set&mt=8">App Store에서 받기</a>
+      <a class="btn btn-tf" id="tf-cta" href="/go/app-store/?ct=web-set&amp;set=seed.ko.science.molecular-biology">App Store에서 받기</a>
     </div>
   </div>
 
@@ -440,15 +458,165 @@ a.store-badge:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,
       <p>나머지 31문제는 앱에서 풀 수 있어요. 앱이 있으면 아래 버튼으로 이 세트가 바로 열리고, 설치했다면 이 페이지로 돌아와 다시 누르면 됩니다.</p>
       <div class="try-actions">
         <a class="btn btn-primary" id="try-open-app" href="swiq://set/seed.ko.science.molecular-biology">앱에서 이 세트 열기</a>
-        <a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6790717022?pt=128291982&ct=web-try&mt=8">App Store에서 받기</a>
+        <a class="btn btn-ghost" href="/go/app-store/?ct=web-try&amp;set=seed.ko.science.molecular-biology">App Store에서 받기</a>
       </div>
       <p class="fallback" id="try-open-fallback" role="alert">앱이 아직 없는 것 같아요. App Store에서 설치한 뒤 이 페이지로 돌아와 다시 눌러 주세요.</p>
     </div>
-    <p class="lock">정답·해설은 이 페이지 본문에 싣지 않고, 답을 고를 때만 불러옵니다. 전체 내용은 앱이나 다운로드 파일에서 확인하세요.</p>
+    <p class="lock">모든 문항의 정답과 해설은 아래 &#x27;전체 문항&#x27;에서 펼쳐 볼 수 있어요. 같은 내용을 파일로 받아 앱에서 열 수도 있어요.</p>
     <p class="dl-line">파일로 받기:
       <a href="seed.ko.science.molecular-biology.swiq" download="seed.ko.science.molecular-biology.swiq">.swiq 다운로드</a> ·
       <a href="seed.ko.science.molecular-biology.json" download="seed.ko.science.molecular-biology.json">.json 다운로드</a> ·
       <a href="/format/">형식 안내</a></p>
+  </section>
+  <section class="clist" id="all-cards" aria-labelledby="all-cards-title">
+    <h2 id="all-cards-title">전체 36문항 · 정답·해설</h2>
+    <p class="sub">문항마다 &#x27;정답 보기&#x27;를 누르면 정답이 펼쳐져요.</p>
+    <ol class="clist-items">
+    <li class="clist-item" id="q1">
+      <p class="clist-q"><span class="clist-type">O/X</span> DNA의 이중나선에서 아데닌(A)은 티민(T)과, 구아닌(G)은 사이토신(C)과 상보적으로 결합한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 샤가프 법칙과 왓슨-크릭 모형에 따라 A-T, G-C가 상보적 염기쌍을 이룹니다.</p></details>
+    </li>
+    <li class="clist-item" id="q2">
+      <p class="clist-q"><span class="clist-type">O/X</span> RNA는 DNA와 달리 티민 대신 우라실(U)을 염기로 사용한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> RNA에서는 티민(T) 자리에 우라실(U)이 쓰이고, 당은 리보스입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q3">
+      <p class="clist-q"><span class="clist-type">O/X</span> 단백질 합성에서 전사(transcription)는 DNA를 주형으로 mRNA를 만드는 과정이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 전사는 DNA 정보를 mRNA로 옮기는 과정이고, 이후 번역에서 mRNA가 단백질로 해독됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q4">
+      <p class="clist-q"><span class="clist-type">O/X</span> 리보솜은 mRNA의 코돈을 읽어 아미노산을 연결함으로써 단백질을 합성한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 리보솜은 tRNA가 운반한 아미노산을 코돈 순서대로 이어 폴리펩타이드를 만듭니다.</p></details>
+    </li>
+    <li class="clist-item" id="q5">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사람의 유전 정보를 담은 유전체(게놈)는 세포질의 미토콘드리아에만 존재한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 대부분의 유전 정보는 세포핵의 염색체에 있고, 미토콘드리아에는 소량의 별도 DNA가 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q6">
+      <p class="clist-q"><span class="clist-type">O/X</span> 효소는 반응 전후로 소모되지 않으면서 화학반응의 활성화 에너지를 낮추는 생체 촉매다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 효소는 촉매로서 활성화 에너지를 낮춰 반응 속도를 높이고, 반응 후 재사용됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q7">
+      <p class="clist-q"><span class="clist-type">O/X</span> 모든 유전자 돌연변이는 반드시 형질에 해로운 영향을 준다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 돌연변이는 해롭거나 이롭거나 중립적일 수 있으며, 상당수는 형질에 영향을 주지 않습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q8">
+      <p class="clist-q"><span class="clist-type">O/X</span> ATP는 세포의 주요 에너지 화폐이며, ATP가 ADP와 무기 인산으로 가수분해되는 전체 반응은 세포 활동에 필요한 에너지를 제공할 수 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> ATP 가수분해의 전체 반응에서 자유에너지가 감소하며, 이 반응과 결합된 세포 활동에 에너지를 제공할 수 있습니다. 결합을 끊는 행위 자체가 에너지를 방출하는 것은 아닙니다.</p></details>
+    </li>
+    <li class="clist-item" id="q9">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 사람의 전형적인 이배체 체세포 핵에 있는 염색체 수는?</p><ol class="clist-choices"><li>46개</li><li>23개</li><li>48개</li><li>44개</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 46개</p><p class="clist-expl"><b>해설</b> 사람의 전형적인 이배체 체세포 핵에는 23쌍, 총 46개의 염색체가 있습니다. 반수체인 정자와 난자는 23개를 가집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q10">
+      <p class="clist-q"><span class="clist-type">4지선다</span> DNA 이중나선 구조를 1953년에 제안한 두 과학자는?</p><ol class="clist-choices"><li>허블과 아인슈타인</li><li>왓슨과 크릭</li><li>멘델과 다윈</li><li>파스퇴르와 코흐</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. 왓슨과 크릭</p><p class="clist-expl"><b>해설</b> 제임스 왓슨과 프랜시스 크릭이 1953년 DNA 이중나선 모형을 제안했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q11">
+      <p class="clist-q"><span class="clist-type">주관식</span> 세포호흡을 통해 ATP를 생산하며 &#x27;세포의 발전소&#x27;라고 불리는 소기관은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 미토콘드리아 <span class="also">(함께 인정: mitochondria, 미토콘드리온)</span></p><p class="clist-expl"><b>해설</b> 미토콘드리아는 세포호흡 과정에서 영양소의 화학 에너지를 ATP 합성에 이용하는 소기관입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q12">
+      <p class="clist-q"><span class="clist-type">주관식</span> mRNA에서 아미노산 하나를 지정하는 세 개의 염기 조합을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 코돈 <span class="also">(함께 인정: codon, 삼중자, 트리플렛)</span></p><p class="clist-expl"><b>해설</b> 코돈은 세 개의 염기로 하나의 아미노산(또는 종결 신호)을 지정하는 유전부호 단위입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q13">
+      <p class="clist-q"><span class="clist-type">O/X</span> DNA 복제는 두 가닥이 갈라져 각각을 주형으로 새 가닥을 만드는 반보존적 방식으로 일어난다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 복제 후 각 DNA는 원래 가닥 하나와 새로 만든 가닥 하나로 이루어집니다. 메셀슨-스탈 실험이 이를 입증했습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q14">
+      <p class="clist-q"><span class="clist-type">O/X</span> 단백질은 뉴클레오타이드가 사슬처럼 이어져 만들어진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 단백질은 아미노산이 펩타이드 결합으로 이어져 만들어집니다. 뉴클레오타이드는 DNA와 RNA를 이루는 단위입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q15">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 다음 중 DNA를 구성하는 염기가 아닌 것은?</p><ol class="clist-choices"><li>구아닌(G)</li><li>사이토신(C)</li><li>우라실(U)</li><li>아데닌(A)</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 3. 우라실(U)</p><p class="clist-expl"><b>해설</b> DNA의 염기는 아데닌·구아닌·사이토신·티민입니다. 우라실(U)은 DNA가 아니라 RNA에서 티민을 대신하는 염기입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q16">
+      <p class="clist-q"><span class="clist-type">O/X</span> tRNA는 자신의 안티코돈으로 mRNA의 코돈과 짝을 맞춰 특정 아미노산을 운반한다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 각 tRNA는 코돈에 상보적인 안티코돈을 가지고 대응하는 아미노산을 리보솜으로 실어 날라 단백질 합성을 돕습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q17">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사람의 몸을 이루는 세포들은 저마다 완전히 다른 DNA를 가진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 한 사람의 거의 모든 체세포는 동일한 DNA를 가집니다. 세포마다 다른 것은 어떤 유전자가 켜지고 꺼지는지(발현)입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q18">
+      <p class="clist-q"><span class="clist-type">주관식</span> DNA를 주형으로 새로운 DNA 가닥을 이어 합성하는 효소의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> DNA 중합효소 <span class="also">(함께 인정: DNA중합효소, DNA 폴리머레이스, DNA polymerase, 디엔에이 중합효소)</span></p><p class="clist-expl"><b>해설</b> DNA 중합효소는 복제 과정에서 주형에 상보적인 뉴클레오타이드를 이어 붙여 새 가닥을 만듭니다.</p></details>
+    </li>
+    <li class="clist-item" id="q19">
+      <p class="clist-q"><span class="clist-type">O/X</span> 유전부호(코돈표)는 세균부터 사람까지 대부분의 생물에서 공통으로 통용된다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 유전부호는 거의 모든 생물에서 동일하게 쓰이는 보편성을 가지며, 이는 모든 생명이 공통 조상에서 유래했다는 근거가 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q20">
+      <p class="clist-q"><span class="clist-type">O/X</span> 인간 유전체는 전부 단백질을 암호화하는 부위로만 이루어져 있다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 단백질의 아미노산 서열을 직접 암호화하는 구간은 인간 유전체의 약 1~2%입니다. 나머지 비암호화 DNA에는 유전자 발현 조절 부위와 인트론 등이 포함됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q21">
+      <p class="clist-q"><span class="clist-type">O/X</span> 사람의 정상적인 정자와 난자는 전형적인 이배체 체세포 핵의 절반인 23개의 염색체를 가진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 사람에서는 감수분열을 거쳐 반수체인 정자와 난자가 형성됩니다. 각각 23개의 염색체를 가지며, 수정으로 두 세트가 합쳐져 46개가 됩니다.</p></details>
+    </li>
+    <li class="clist-item" id="q22">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 단백질을 이루는 기본 구성단위는?</p><ol class="clist-choices"><li>뉴클레오타이드</li><li>포도당</li><li>지방산</li><li>아미노산</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 4. 아미노산</p><p class="clist-expl"><b>해설</b> 단백질은 아미노산이 이어진 사슬로 이루어집니다. 일반적으로 쓰이는 20종 아미노산의 배열 순서는 단백질의 구조와 기능에 영향을 줍니다.</p></details>
+    </li>
+    <li class="clist-item" id="q23">
+      <p class="clist-q"><span class="clist-type">O/X</span> 대장균 같은 원핵생물에는 리보솜이 전혀 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 대장균 같은 원핵생물에도 리보솜이 있으며, 리보솜에서 mRNA 정보를 읽어 단백질을 합성합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q24">
+      <p class="clist-q"><span class="clist-type">O/X</span> 세균 같은 원핵세포에는 핵막으로 둘러싸인 뚜렷한 핵이 없다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 원핵세포의 염색체 DNA는 핵막으로 둘러싸이지 않은 핵양체 영역에 있습니다. 진핵세포의 핵은 핵막으로 둘러싸여 있습니다.</p></details>
+    </li>
+    <li class="clist-item" id="q25">
+      <p class="clist-q"><span class="clist-type">주관식</span> 유전자를 자르고 붙여 생물의 유전정보를 인위적으로 바꾸는 기술을 통틀어 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 유전자 재조합 <span class="also">(함께 인정: 유전자재조합, 유전공학, 유전자 조작, genetic engineering)</span></p><p class="clist-expl"><b>해설</b> 유전공학은 실험 기술로 생물의 DNA를 바꾸는 분야입니다. DNA 조각을 이어 붙이는 유전자 재조합은 그 방법 중 하나이며, 의약품 생산과 작물 개발 등에 쓰입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q26">
+      <p class="clist-q"><span class="clist-type">O/X</span> mRNA의 코돈은 아미노산만 지정할 뿐, 번역을 끝내라는 종결 신호는 존재하지 않는다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> UAA·UAG·UGA 같은 종결 코돈은 아미노산을 지정하지 않고 번역을 멈추게 합니다. 개시 코돈(AUG)은 번역의 시작을 알립니다.</p></details>
+    </li>
+    <li class="clist-item" id="q27">
+      <p class="clist-q"><span class="clist-type">O/X</span> PCR(중합효소 연쇄반응)은 특정 DNA 구간을 대량으로 증폭하는 기술이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> PCR은 가열과 냉각을 반복하며 DNA를 지수적으로 늘려, 극소량의 DNA로도 분석·검사가 가능하게 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q28">
+      <p class="clist-q"><span class="clist-type">O/X</span> DNA와 RNA는 모두 항상 두 가닥의 이중나선 구조를 이룬다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> DNA는 보통 이중나선이지만, RNA는 대개 한 가닥(단일가닥)으로 존재하며 부분적으로 접혀 다양한 구조를 만듭니다.</p></details>
+    </li>
+    <li class="clist-item" id="q29">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 세포에서 단백질 합성(번역)이 실제로 일어나는 장소는?</p><ol class="clist-choices"><li>리보솜</li><li>핵</li><li>골지체</li><li>리소좀</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 1. 리보솜</p><p class="clist-expl"><b>해설</b> 리보솜은 mRNA의 코돈을 읽어 아미노산을 이어 붙이는 단백질 합성 공장입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q30">
+      <p class="clist-q"><span class="clist-type">O/X</span> 하나의 아미노산을 지정하는 코돈이 여러 개일 수 있어, 유전부호는 중복성(축퇴성)을 가진다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 예를 들어 류신은 여러 코돈으로 지정됩니다. 이 중복성 덕분에 일부 염기 돌연변이가 아미노산을 바꾸지 않기도 합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q31">
+      <p class="clist-q"><span class="clist-type">주관식</span> 안내 RNA가 Cas9 효소를 표적 DNA 서열로 유도해 절단하도록 하는, 대표적인 &#x27;유전자 가위&#x27; 기술의 이름은?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 크리스퍼 <span class="also">(함께 인정: CRISPR, 크리스퍼 카스9, 크리스퍼-카스9, CRISPR-Cas9)</span></p><p class="clist-expl"><b>해설</b> CRISPR-Cas9는 안내 RNA와 Cas9 효소를 이용해 표적 DNA를 절단하는 유전자 편집 기술입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q32">
+      <p class="clist-q"><span class="clist-type">O/X</span> 세포막은 어떤 물질도 통과시키지 않는 완전히 막힌 벽이다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 세포막은 선택적 투과성을 가지며, 물질의 성질과 수송 단백질 등에 따라 통과 정도가 달라집니다. 물질 이동의 조절은 세포 내부 환경 유지에 기여합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q33">
+      <p class="clist-q"><span class="clist-type">O/X</span> 진핵세포에서 전사는 주로 핵 안에서, 번역은 세포질의 리보솜에서 일어난다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> O</p><p class="clist-expl"><b>해설</b> 진핵세포는 핵에서 만든 mRNA가 세포질로 나와 리보솜에서 번역됩니다. 원핵세포는 핵이 없어 전사와 번역이 같은 공간에서 이어집니다.</p></details>
+    </li>
+    <li class="clist-item" id="q34">
+      <p class="clist-q"><span class="clist-type">4지선다</span> 중심원리(central dogma)에서 설명하는, DNA의 단백질 암호화 정보가 발현되는 대표적인 흐름은?</p><ol class="clist-choices"><li>DNA → 단백질 → RNA</li><li>DNA → RNA → 단백질</li><li>단백질 → RNA → DNA</li><li>RNA → DNA → 단백질</li></ol>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 2. DNA → RNA → 단백질</p><p class="clist-expl"><b>해설</b> DNA의 정보가 RNA로 전사되고, mRNA의 정보가 단백질로 번역되는 흐름입니다.</p></details>
+    </li>
+    <li class="clist-item" id="q35">
+      <p class="clist-q"><span class="clist-type">O/X</span> 광합성은 동물 세포의 미토콘드리아에서 일어난다.</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> X</p><p class="clist-expl"><b>해설</b> 광합성을 하는 식물·조류의 세포에서는 엽록체가 광합성을 담당합니다. 미토콘드리아는 세포호흡 과정에서 영양소의 화학 에너지를 ATP 합성에 이용합니다.</p></details>
+    </li>
+    <li class="clist-item" id="q36">
+      <p class="clist-q"><span class="clist-type">주관식</span> DNA에서 특정 형질과 관련된 정보를 담은 기본 단위이자 염기서열 구간을 무엇이라 하나요?</p>
+      <details class="clist-ans"><summary>정답 보기</summary><p><b>정답</b> 유전자 <span class="also">(함께 인정: gene, 유전인자)</span></p><p class="clist-expl"><b>해설</b> 유전자는 단백질이나 기능성 RNA를 만드는 정보를 담은 DNA 구간으로, 유전의 기본 단위입니다. 하나의 유전자에서 서로 다른 RNA나 단백질이 만들어질 수도 있습니다.</p></details>
+    </li>
+    </ol>
   </section>
   <section class="content-trust" aria-label="콘텐츠 확인 상태">
     <h2>콘텐츠 확인 상태</h2>
